@@ -40,8 +40,9 @@
       "source": "ASCEND plan / installed skill catalog",
       "audit": {
         "date": "2026-12-23",
-        "status": "AVAILABLE",
-        "reason": "Installed. Its rule, no claim without a fresh run, was followed; the skill itself was not called."
+        "status": "INVOKED",
+        "version": "7.1.0",
+        "evidence": "superpowers:verification-before-completion, 23:13 UTC. Output: docs/reports/directive.md in the app, every requirement with its proof."
       }
     },
     {

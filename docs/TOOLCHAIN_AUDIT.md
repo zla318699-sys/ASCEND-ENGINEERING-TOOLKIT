@@ -36,7 +36,7 @@ The record of each task, with what went in and what came out, is in the app repo
 
 | Name | Status | Version | Licence | Evidence, or why not |
 |---|---|---|---|---|
-| obra/superpowers | INVOKED | 7.1.0 | MIT | Skill calls: brainstorming, writing-plans, test-driven-development. Installed as a plugin, not from this list. |
+| obra/superpowers | INVOKED | 7.1.0 | MIT | Skill calls: brainstorming, writing-plans, test-driven-development, verification-before-completion. Installed as a plugin, not from this list. |
 | vercel-labs/agent-skills | DISCOVERED |  |  | Not opened. The react-best-practices skill was taken from the Vercel plugin (Apache-2.0). |
 | anthropics/skills | DISCOVERED |  |  | Not opened. The host already carries its own skills. |
 | facebook/react | VERIFIED | 19.3.1 | MIT | The web app: unit and browser tests pass. |
@@ -81,7 +81,7 @@ The record of each task, with what went in and what came out, is in the app repo
 | writing-plans | INVOKED | 7.1.0 |  | superpowers:writing-plans, 17:01 UTC. Output: docs/superpowers/plans in the app. |
 | test-driven-development | INVOKED | 7.1.0 |  | superpowers:test-driven-development, 17:01 UTC. Tests written and seen failing first. |
 | systematic-debugging | AVAILABLE |  |  | Installed. Its steps were followed from the plan, but the skill itself was not called. |
-| verification-before-completion | AVAILABLE |  |  | Installed. Its rule, no claim without a fresh run, was followed; the skill itself was not called. |
+| verification-before-completion | INVOKED | 7.1.0 |  | superpowers:verification-before-completion, 23:13 UTC. Output: docs/reports/directive.md in the app, every requirement with its proof. |
 | figma-use | INVOKED | 2.2.211 |  | figma:figma-use, 17:08 UTC, before every write to the Figma file. |
 | figma-generate-design | INVOKED | 2.2.211 |  | figma:figma-generate-design, 17:08 UTC. Output: the phone and desktop screens. |
 | figma-design-to-code | AVAILABLE |  |  | Not needed: the Figma file and the code were written from the same ADE tokens, not one from the other. |
@@ -112,7 +112,7 @@ The record of each task, with what went in and what came out, is in the app repo
 
 | Name | Status | Version | Licence | Evidence, or why not |
 |---|---|---|---|---|
-| Context7 | VERIFIED |  |  | Documentation read for Vite PWA, Tailwind CSS, Motion, React Router, React Flow, SQLAlchemy, FastAPI, PDF.js, Recharts, React Three Fiber, n8n, Vite and Rolldown. |
+| Context7 | VERIFIED |  |  | Documentation read for Vite PWA, Tailwind CSS, Motion, React Router, React Flow, SQLAlchemy, FastAPI, PDF.js, Recharts, React Three Fiber, Drei, n8n, Vite and Rolldown. |
 | Figma | VERIFIED |  |  | File psPCqa0x8PyhvFvDJDfbpw: variables, components, screens, prototype. One version saved by name. |
 | GitHub | AVAILABLE |  |  | The gh command did the same work; the server was not called. |
 | Playwright | AVAILABLE |  |  | Its server was listed and not called. Playwright itself ran every browser test. |
