@@ -15,9 +15,12 @@
 - `docs/MASTER_BUILD_PLAN.md`: sequential phase/task blueprint.
 - `skills/`: four original project-specific skill documents.
 - `scripts/`: conservative, opt-in PowerShell utilities.
+- `agents/engineering/`: fourteen role definitions, each with its responsibilities, inputs, outputs, tools, model needs, failure handling, evaluation and handoff.
+- `docs/TOOLCHAIN_AUDIT.md`: what of all this was really available, called and proven on 2026-12-23. The same facts are in the `audit` part of each registry entry.
+- `scripts/verify.py`: checks the registries, the agents and the absence of secrets with Python alone (read-only).
 
 ## Workflow
-Run `powershell -File scripts/verify.ps1` to validate registry JSON and file presence (read-only). `scripts/install.ps1` defaults to dry-run and never installs network dependencies. For actual deployment, review each catalog item, licenses and official instructions separately.
+Run `powershell -File scripts/verify.ps1` to validate registry JSON and file presence (read-only). Where there is no PowerShell, `python3 scripts/verify.py` does the same and also refuses an entry that claims to be used without evidence. `scripts/install.ps1` defaults to dry-run and never installs network dependencies. For actual deployment, review each catalog item, licenses and official instructions separately.
 
 ## Astryx
 `meta/astryx` is included in the upstream registry as a **MIT-licensed optional React 19 design-system candidate**, not automatically installed. Compare its StyleX styling with our Tailwind v4 and ADE constraints before adoption. Reference: https://github.com/meta/astryx
