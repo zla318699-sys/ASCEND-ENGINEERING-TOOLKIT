@@ -30,3 +30,12 @@ Run `powershell -File scripts/verify.ps1` to validate registry JSON and file pre
 - Keep user-uploaded media private: this repo documents video themes but intentionally does not publish original uploaded recordings or images.
 
 The six-theme interactive preview is an **original reference mockup** with sample data. It is not the completed ASCEND application.
+
+## Optional Astryx submodule
+The pinned Git submodule now lives at `external/astryx` (upstream `meta/astryx` commit `451e6df8ff6cb5f3d0a2627bbdf8fb2922cde01b`). It is **not downloaded by default**. This upstream repository is large; check disk space, RAM, upstream license and compatibility before optionally running:
+
+```bash
+git submodule update --init external/astryx
+```
+
+Do not run `--recursive` or initialize all 37 upstream references automatically. The toolkit is intended to stay lightweight.
