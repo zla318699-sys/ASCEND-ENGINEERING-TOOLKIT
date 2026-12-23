@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "count": 15,
+  "entries": [
+    {
+      "name": "writing-plans",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "test-driven-development",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "systematic-debugging",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "verification-before-completion",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "figma-use",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "figma-generate-design",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "figma-design-to-code",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "figma-code-connect",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "arabic-ux-microcopy",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "educational-motion-review",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "react-best-practices",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "figma-3d-transforms",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "control-browser",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "composio",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    },
+    {
+      "name": "create-plugin",
+      "status": "catalogued; external skill must be installed/verified in target host",
+      "source": "ASCEND plan / installed skill catalog"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "count": 11,
+  "entries": [
+    {
+      "name": "Context7",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "Figma",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "GitHub",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "Playwright",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "Chrome DevTools",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "DeepWiki",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "Microsoft Learn",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "tldraw",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "Google Drive",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "Wolfram",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    },
+    {
+      "name": "Supabase",
+      "enabled": false,
+      "note": "reference only; no token or live credentials included"
+    }
+  ]
+}

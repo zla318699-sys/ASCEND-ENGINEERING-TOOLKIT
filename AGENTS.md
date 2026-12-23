@@ -1,0 +1,12 @@
+# AGENTS.md — ASCEND
+
+1. Read README and docs/MASTER_BUILD_PLAN.md before work.
+2. Never change another ASCEND repository without explicit authorization.
+3. Keep credentials out of source, logs, screenshots and Git history.
+4. Do not claim an external plugin/skill/MCP is installed merely because it appears in a registry.
+5. Plan -> red test -> minimal implementation -> green test -> verify and document -> commit.
+6. No paid APIs or unattended upgrades; audit licensing first.
+7. ADE owns tokens, rules and motion; Figma owns layout and flows; resolve conflicts in Figma.
+8. Treat original media from users as private; do not redistribute it.
+9. Responsive RTL, keyboard accessible and prefers-reduced-motion modes must be tested.
+10. GitHub repo stays private until approved otherwise.

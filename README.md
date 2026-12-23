@@ -1,2 +1,32 @@
-# ASCEND-ENGINEERING-TOOLKIT
-Private ASCEND engineering toolkit: skills, MCP registry, plugins, AI agents, design tokens and video references.
+# ASCEND Engineering Toolkit
+
+> Private tooling repository for **ASCEND STUDY** (Botanical Luxury / Quiet Premium UI, Arabic RTL, Web + PWA).
+
+**Owner:** zla318699-sys  ·  **Created:** 2026-12-23  ·  **Status:** bootstrap configuration and design reference — **not an installed toolchain**.
+
+## Contents
+- `registries/repositories.json`: 37 curated upstream repository references; **not forks or vendored source**.
+- `registries/skills.json`: 15 candidate skills; host-specific installation required.
+- `registries/plugins.json`: 9 plugin references, never copied access tokens.
+- `registries/mcp-servers.json`: 11 MCP references (disabled until individually configured).
+- `design-tokens/palettes.json`: six user-supplied palette systems.
+- `design-preview/index.html`: interactive standalone **concept**, not application runtime.
+- `docs/VIDEO_DESIGN_NOTES.md`: analysis of six uploaded inspiration videos.
+- `docs/MASTER_BUILD_PLAN.md`: sequential phase/task blueprint.
+- `skills/`: four original project-specific skill documents.
+- `scripts/`: conservative, opt-in PowerShell utilities.
+
+## Workflow
+Run `powershell -File scripts/verify.ps1` to validate registry JSON and file presence (read-only). `scripts/install.ps1` defaults to dry-run and never installs network dependencies. For actual deployment, review each catalog item, licenses and official instructions separately.
+
+## Astryx
+`meta/astryx` is included in the upstream registry as a **MIT-licensed optional React 19 design-system candidate**, not automatically installed. Compare its StyleX styling with our Tailwind v4 and ADE constraints before adoption. Reference: https://github.com/meta/astryx
+
+## Engineering rules
+- Keep existing React 19, TS, Vite, Tailwind v4, FastAPI, SQLAlchemy, Alembic, PostgreSQL 17, Vitest and Pytest stack unchanged unless approved.
+- No paid subscriptions, paid API use, automatic downloads, tracking secrets, or unauthorized changes.
+- Test-first, evidence-first and small scoped commits; default no code execution or network from registry files.
+- Preserve Arabic RTL, accessibility and reduced-motion support; 110–240ms UI transitions only when appropriate.
+- Keep user-uploaded media private: this repo documents video themes but intentionally does not publish original uploaded recordings or images.
+
+The six-theme interactive preview is an **original reference mockup** with sample data. It is not the completed ASCEND application.

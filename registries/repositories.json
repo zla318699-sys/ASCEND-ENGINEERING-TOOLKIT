@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "count": 37,
+  "entries": [
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "category": "engineering",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "category": "skills",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "skills",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "facebook/react",
+      "url": "https://github.com/facebook/react",
+      "category": "frontend",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "vitejs/vite",
+      "url": "https://github.com/vitejs/vite",
+      "category": "frontend",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "tailwindlabs/tailwindcss",
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "category": "frontend",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "motiondivision/motion",
+      "url": "https://github.com/motiondivision/motion",
+      "category": "motion",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "category": "3d",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "pmndrs/react-three-fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "category": "3d",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "pmndrs/drei",
+      "url": "https://github.com/pmndrs/drei",
+      "category": "3d",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "pmndrs/react-spring",
+      "url": "https://github.com/pmndrs/react-spring",
+      "category": "motion",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "xyflow/xyflow",
+      "url": "https://github.com/xyflow/xyflow",
+      "category": "education",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "mermaid-js/mermaid",
+      "url": "https://github.com/mermaid-js/mermaid",
+      "category": "education",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "shadcn-ui/ui",
+      "url": "https://github.com/shadcn-ui/ui",
+      "category": "design",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "lucide-icons/lucide",
+      "url": "https://github.com/lucide-icons/lucide",
+      "category": "design",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "recharts/recharts",
+      "url": "https://github.com/recharts/recharts",
+      "category": "analytics",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "vite-pwa/vite-plugin-pwa",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa",
+      "category": "pwa",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "GoogleChrome/workbox",
+      "url": "https://github.com/GoogleChrome/workbox",
+      "category": "pwa",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "fastapi/fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "category": "backend",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "sqlalchemy/sqlalchemy",
+      "url": "https://github.com/sqlalchemy/sqlalchemy",
+      "category": "backend",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "sqlalchemy/alembic",
+      "url": "https://github.com/sqlalchemy/alembic",
+      "category": "backend",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "postgres/postgres",
+      "url": "https://github.com/postgres/postgres",
+      "category": "database",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "pgvector/pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "category": "database",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "mozilla/pdf.js",
+      "url": "https://github.com/mozilla/pdf.js",
+      "category": "pdf",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "py-pdf/pypdf",
+      "url": "https://github.com/py-pdf/pypdf",
+      "category": "pdf",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "tesseract-ocr/tesseract",
+      "url": "https://github.com/tesseract-ocr/tesseract",
+      "category": "ocr",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "vitest-dev/vitest",
+      "url": "https://github.com/vitest-dev/vitest",
+      "category": "testing",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "pytest-dev/pytest",
+      "url": "https://github.com/pytest-dev/pytest",
+      "category": "testing",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "category": "testing",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "dequelabs/axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "category": "accessibility",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "GoogleChrome/lighthouse",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "category": "performance",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "automation",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "category": "ai-router",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "category": "desktop-optional",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "category": "security",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "semgrep/semgrep",
+      "url": "https://github.com/semgrep/semgrep",
+      "category": "security",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "pending audit"
+    },
+    {
+      "name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "category": "design-system-optional",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "MIT verified 2026-12-23"
+    }
+  ]
+}

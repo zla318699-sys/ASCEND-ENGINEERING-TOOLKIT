@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "count": 9,
+  "entries": [
+    {
+      "name": "Zain GitHub Skills",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "Zain Antigravity Port",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "Context7",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "Figma",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "GitHub",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "Google Drive",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "Supabase",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "Composio",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    },
+    {
+      "name": "Mobbin",
+      "connected": false,
+      "note": "Availability, authorization and free tier must be checked on destination machine"
+    }
+  ]
+}
