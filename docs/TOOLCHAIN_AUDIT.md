@@ -112,7 +112,7 @@ The record of each task, with what went in and what came out, is in the app repo
 
 | Name | Status | Version | Licence | Evidence, or why not |
 |---|---|---|---|---|
-| Context7 | VERIFIED |  |  | Documentation read for Vite PWA, Tailwind CSS, Motion, React Router, React Flow, SQLAlchemy, FastAPI, PDF.js, Recharts, React Three Fiber, Drei, n8n, Vite and Rolldown. |
+| Context7 | VERIFIED |  |  | Documentation read for Vite PWA, Tailwind CSS, Motion, React Router, React Flow, SQLAlchemy, FastAPI, PDF.js, Recharts, React Three Fiber, Drei, n8n, Vite, Rolldown, Psycopg and Schemathesis. |
 | Figma | VERIFIED |  |  | File psPCqa0x8PyhvFvDJDfbpw: variables, components, screens, prototype. One version saved by name. |
 | GitHub | AVAILABLE |  |  | The gh command did the same work; the server was not called. |
 | Playwright | AVAILABLE |  |  | Its server was listed and not called. Playwright itself ran every browser test. |

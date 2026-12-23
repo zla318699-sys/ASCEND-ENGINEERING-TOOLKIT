@@ -9,7 +9,7 @@
       "audit": {
         "date": "2026-12-23",
         "status": "VERIFIED",
-        "evidence": "Documentation read for Vite PWA, Tailwind CSS, Motion, React Router, React Flow, SQLAlchemy, FastAPI, PDF.js, Recharts, React Three Fiber, Drei, n8n, Vite and Rolldown."
+        "evidence": "Documentation read for Vite PWA, Tailwind CSS, Motion, React Router, React Flow, SQLAlchemy, FastAPI, PDF.js, Recharts, React Three Fiber, Drei, n8n, Vite, Rolldown, Psycopg and Schemathesis."
       }
     },
     {
