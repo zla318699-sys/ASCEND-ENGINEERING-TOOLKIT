@@ -108,9 +108,9 @@
       "enabled": false,
       "note": "reference only; no token or live credentials included",
       "audit": {
-        "date": "2026-12-23",
-        "status": "NOT APPLICABLE",
-        "reason": "See the plugin."
+        "date": "2026-12-24",
+        "status": "VERIFIED",
+        "evidence": "At the owner's request it made one free project, ascend-study, ran ASCEND's set-up there and checked it: no table can be read with the public key, and no security advice is open. Two older projects were read and not changed."
       }
     }
   ]

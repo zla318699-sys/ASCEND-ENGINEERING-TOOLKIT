@@ -28,6 +28,7 @@ The record of each task, with what went in and what came out, is in the app repo
 
 - **Development tools stay here.** Nothing from this repository is copied into the app, except the values of the palettes.
 - **One tool for one job.** Where the list offers two (Motion and React Spring, React Flow and Mermaid), one was chosen and the other is marked NOT APPLICABLE.
+- **On the internet, for a trial (2026-12-24).** The owner asked to try the app on Supabase and Vercel. Both are on their free plans. Supabase holds one new project. So does Vercel, and an empty one is left in the owner's other account there, where the work began. Vercel is not in the owner's list; its command and its server were used for this alone, after the owner approved the sign-in. The results are in the app repository, `docs/reports/testing.md`.
 - **Cost.** Nothing paid was used. Firecrawl was available and is billed per request, so it was left alone. n8n is free for internal use under its own licence, which is not an open-source licence.
 - **Permissions.** GitHub writes went to the two ASCEND repositories only. In Google Drive, only searches were made. In Figma, one new file was created and no other was opened.
 - **Agents.** The fourteen engineering agents in `agents/engineering` describe roles. The work itself was done by one session that followed those roles in turn; they were not run as separate workers.
@@ -104,7 +105,7 @@ The record of each task, with what went in and what came out, is in the app repo
 | Figma | INVOKED | 2.2.211 |  | Four of its skills were called, and its server wrote the file. |
 | GitHub | INVOKED |  |  | Pushes, the pull request and CI through the gh command, limited to the two ASCEND repositories. |
 | Google Drive | CONNECTED |  |  | Three searches through its server; see mcp-servers.json. |
-| Supabase | NOT APPLICABLE |  |  | PostgreSQL runs on the owner's computer. A hosted database would send student data away. |
+| Supabase | INVOKED |  |  | 2026-12-24. Its skill was read before the set-up was written. PostgreSQL still runs on the owner's computer; Supabase is for the trial that the owner asked for. |
 | Composio | BLOCKED |  |  | Not on the host. |
 | Mobbin | NOT APPLICABLE |  |  | Its server was listed and not used: the visual direction came from the owner's own files. |
 
@@ -122,4 +123,4 @@ The record of each task, with what went in and what came out, is in the app repo
 | tldraw | BLOCKED |  |  | No server of this name in the session. The flows are in the Figma file. |
 | Google Drive | INVOKED |  |  | Three searches. The approved study folders were not found, so nothing was read or downloaded. The owner has to share or name the folder. |
 | Wolfram | BLOCKED |  |  | No server of this name in the session. Arithmetic is checked by code. |
-| Supabase | NOT APPLICABLE |  |  | See the plugin. |
+| Supabase | VERIFIED |  |  | 2026-12-24. At the owner's request it made one free project, ascend-study, ran ASCEND's set-up there and checked it: no table can be read with the public key, and no security advice is open. Two older projects were read and not changed. |
