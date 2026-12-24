@@ -69,9 +69,9 @@
       "connected": false,
       "note": "Availability, authorization and free tier must be checked on destination machine",
       "audit": {
-        "date": "2026-12-23",
-        "status": "NOT APPLICABLE",
-        "reason": "PostgreSQL runs on the owner's computer. A hosted database would send student data away."
+        "date": "2026-12-24",
+        "status": "INVOKED",
+        "evidence": "Its skill was read before the set-up was written. PostgreSQL still runs on the owner's computer; Supabase is for the trial that the owner asked for."
       }
     },
     {
