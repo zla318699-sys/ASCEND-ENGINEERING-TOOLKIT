@@ -8,7 +8,14 @@
       "category": "engineering",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "INVOKED",
+        "version": "7.1.0",
+        "license": "MIT",
+        "evidence": "Skill calls: brainstorming, writing-plans, test-driven-development, verification-before-completion. Installed as a plugin, not from this list."
+      }
     },
     {
       "name": "vercel-labs/agent-skills",
@@ -16,7 +23,12 @@
       "category": "skills",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "DISCOVERED",
+        "reason": "Not opened. The react-best-practices skill was taken from the Vercel plugin (Apache-2.0)."
+      }
     },
     {
       "name": "anthropics/skills",
@@ -24,7 +36,12 @@
       "category": "skills",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "DISCOVERED",
+        "reason": "Not opened. The host already carries its own skills."
+      }
     },
     {
       "name": "facebook/react",
@@ -32,7 +49,14 @@
       "category": "frontend",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "19.3.1",
+        "license": "MIT",
+        "evidence": "The web app: unit and browser tests pass."
+      }
     },
     {
       "name": "vitejs/vite",
@@ -40,7 +64,14 @@
       "category": "frontend",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "8.4.5",
+        "license": "MIT",
+        "evidence": "Production build and its size check."
+      }
     },
     {
       "name": "tailwindlabs/tailwindcss",
@@ -48,7 +79,14 @@
       "category": "frontend",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "4.3.5",
+        "license": "MIT",
+        "evidence": "Every page. Its own palette is switched off in favour of ADE."
+      }
     },
     {
       "name": "motiondivision/motion",
@@ -56,7 +94,14 @@
       "category": "motion",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "15.0.3",
+        "license": "MIT",
+        "evidence": "The frame that travels in the switching diagrams, loaded only there."
+      }
     },
     {
       "name": "mrdoob/three.js",
@@ -64,7 +109,14 @@
       "category": "3d",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "0.188.0",
+        "license": "MIT",
+        "evidence": "The 3D plant, with a drawing as fallback."
+      }
     },
     {
       "name": "pmndrs/react-three-fiber",
@@ -72,7 +124,14 @@
       "category": "3d",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "9.8.2",
+        "license": "MIT",
+        "evidence": "The 3D plant."
+      }
     },
     {
       "name": "pmndrs/drei",
@@ -80,7 +139,14 @@
       "category": "3d",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "10.7.9",
+        "license": "MIT",
+        "evidence": "The computer that turns in Computer Services: its controls, rounded parts and adaptive sharpness. Seen on a phone and a desktop size, by day and by night."
+      }
     },
     {
       "name": "pmndrs/react-spring",
@@ -88,7 +154,12 @@
       "category": "motion",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "NOT APPLICABLE",
+        "reason": "Motion is the motion library of the stack. Two would do one job."
+      }
     },
     {
       "name": "xyflow/xyflow",
@@ -96,7 +167,14 @@
       "category": "education",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "13.1.0",
+        "license": "MIT",
+        "evidence": "The concept map, with the same concepts as a list."
+      }
     },
     {
       "name": "mermaid-js/mermaid",
@@ -104,7 +182,12 @@
       "category": "education",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "NOT APPLICABLE",
+        "reason": "Teaching diagrams need steps, right-to-left labels and a still version. They are drawn in the app."
+      }
     },
     {
       "name": "shadcn-ui/ui",
@@ -112,7 +195,12 @@
       "category": "design",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "NOT APPLICABLE",
+        "reason": "Native elements carry the behaviour and ADE carries the look. Copying a second set would need the same restyling as writing them."
+      }
     },
     {
       "name": "lucide-icons/lucide",
@@ -120,7 +208,14 @@
       "category": "design",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "ISC, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "1.96.0",
+        "license": "ISC",
+        "evidence": "Icons on every page."
+      }
     },
     {
       "name": "recharts/recharts",
@@ -128,7 +223,14 @@
       "category": "analytics",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "3.11.3",
+        "license": "MIT",
+        "evidence": "Two charts, each with a table."
+      }
     },
     {
       "name": "vite-pwa/vite-plugin-pwa",
@@ -136,7 +238,14 @@
       "category": "pwa",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "2.0.0",
+        "license": "MIT",
+        "evidence": "Install and offline tests."
+      }
     },
     {
       "name": "GoogleChrome/workbox",
@@ -144,7 +253,14 @@
       "category": "pwa",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "7.4.1",
+        "license": "MIT",
+        "evidence": "The service worker."
+      }
     },
     {
       "name": "fastapi/fastapi",
@@ -152,7 +268,14 @@
       "category": "backend",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "0.168.1",
+        "license": "MIT",
+        "evidence": "132 operations."
+      }
     },
     {
       "name": "sqlalchemy/sqlalchemy",
@@ -160,7 +283,14 @@
       "category": "backend",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "2.1.10",
+        "license": "MIT",
+        "evidence": "Every table and query."
+      }
     },
     {
       "name": "sqlalchemy/alembic",
@@ -168,7 +298,14 @@
       "category": "backend",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "1.20.1",
+        "license": "MIT",
+        "evidence": "Two migrations; CI compares them with the models."
+      }
     },
     {
       "name": "postgres/postgres",
@@ -176,7 +313,14 @@
       "category": "database",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "PostgreSQL, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "17.12",
+        "license": "PostgreSQL",
+        "evidence": "Row-level policies tested with a role that owns nothing."
+      }
     },
     {
       "name": "pgvector/pgvector",
@@ -184,7 +328,14 @@
       "category": "database",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "PostgreSQL, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "1.0.0",
+        "license": "PostgreSQL",
+        "evidence": "Meaning search, off by default."
+      }
     },
     {
       "name": "mozilla/pdf.js",
@@ -192,7 +343,14 @@
       "category": "pdf",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "Apache-2.0, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "6.5.438",
+        "license": "Apache-2.0",
+        "evidence": "The page reader."
+      }
     },
     {
       "name": "py-pdf/pypdf",
@@ -200,7 +358,14 @@
       "category": "pdf",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "BSD-3-Clause, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "7.4.0",
+        "license": "BSD-3-Clause",
+        "evidence": "Arabic text with its places on the page."
+      }
     },
     {
       "name": "tesseract-ocr/tesseract",
@@ -208,7 +373,14 @@
       "category": "ocr",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "Apache-2.0, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "5.3.4",
+        "license": "Apache-2.0",
+        "evidence": "A scanned Arabic page read in a clean Ubuntu."
+      }
     },
     {
       "name": "vitest-dev/vitest",
@@ -216,7 +388,14 @@
       "category": "testing",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "5.1.2",
+        "license": "MIT",
+        "evidence": "Unit tests of the web app."
+      }
     },
     {
       "name": "pytest-dev/pytest",
@@ -224,7 +403,14 @@
       "category": "testing",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "9.2.0",
+        "license": "MIT",
+        "evidence": "Tests of the API."
+      }
     },
     {
       "name": "microsoft/playwright",
@@ -232,7 +418,14 @@
       "category": "testing",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "Apache-2.0, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "1.63.0",
+        "license": "Apache-2.0",
+        "evidence": "Every journey on a phone and a desktop."
+      }
     },
     {
       "name": "dequelabs/axe-core",
@@ -240,7 +433,14 @@
       "category": "accessibility",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "MPL-2.0, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "4.14.1",
+        "license": "MPL-2.0",
+        "evidence": "Every page, and contrast in twelve looks."
+      }
     },
     {
       "name": "GoogleChrome/lighthouse",
@@ -248,7 +448,14 @@
       "category": "performance",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "Apache-2.0, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "13.9.1",
+        "license": "Apache-2.0",
+        "evidence": "Performance report of the app."
+      }
     },
     {
       "name": "n8n-io/n8n",
@@ -256,7 +463,14 @@
       "category": "automation",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "Sustainable Use License: free for internal use, not open source, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "2.50.19",
+        "license": "Sustainable Use License: free for internal use, not open source",
+        "evidence": "Three workflows imported, published and run against the app."
+      }
     },
     {
       "name": "BerriAI/litellm",
@@ -264,7 +478,12 @@
       "category": "ai-router",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "NOT APPLICABLE",
+        "reason": "The app talks to five free services through one small client. A proxy would cost memory a 7 GB computer needs."
+      }
     },
     {
       "name": "walidboulanouar/freefall",
@@ -272,7 +491,12 @@
       "category": "desktop-optional",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "DISCOVERED",
+        "reason": "Not opened. Nothing in the app needs it."
+      }
     },
     {
       "name": "gitleaks/gitleaks",
@@ -280,7 +504,13 @@
       "category": "security",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "8.30.1",
+        "evidence": "History scanned: no leaks. Part of CI."
+      }
     },
     {
       "name": "semgrep/semgrep",
@@ -288,7 +518,12 @@
       "category": "security",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit"
+      "license_status": "pending audit",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "evidence": "Six rule sets over both languages. Part of CI."
+      }
     },
     {
       "name": "meta/astryx",
@@ -296,7 +531,14 @@
       "category": "design-system-optional",
       "mode": "external-reference",
       "install": false,
-      "license_status": "MIT verified 2026-12-23"
+      "license_status": "MIT, read from the installed copy 2026-12-23",
+      "audit": {
+        "date": "2026-12-23",
+        "status": "VERIFIED",
+        "version": "451e6df",
+        "license": "MIT",
+        "evidence": "Built into a test copy of the app and measured: +159.5 KB of script and +51 KB of styles, compressed. Kept as a reference (decision 4 in the app)."
+      }
     }
   ]
 }
