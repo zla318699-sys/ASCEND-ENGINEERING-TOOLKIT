@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "count": 15,
+  "date": "2026-12-24",
+  "purpose": "Visual repair and adaptive learning engineering; catalogue only. No installed/activated implication.",
+  "application_manifest": {
+    "repository": "zla318699-sys/Ascend-",
+    "path": "apps/web/package.json",
+    "blob_sha": "49b87240806d49b26a36736fb6ec881787a4eb99",
+    "observed": {
+      "react": "^19.3.1",
+      "vite": "^8.4.5",
+      "typescript": "~5.9",
+      "node": ">=22.18"
+    },
+    "scope": "Read-only manifest inspection; declared ranges, not installed versions or runtime verification."
+  },
+  "entries": [
+    {
+      "name": "Motion",
+      "repository": "motiondivision/motion",
+      "url": "https://github.com/motiondivision/motion",
+      "package": "motion",
+      "category": "motion",
+      "adoption": "reuse-existing",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/motiondivision/motion/blob/main/LICENSE.md",
+        "blob_sha": "81110442c72270dd317667cc52181522647401f2",
+        "default_branch": "main"
+      },
+      "declared_in_application": "^15.0.3",
+      "dependency_scope": "dependencies",
+      "purpose": "2D transitions, shared elements, state feedback",
+      "compatibility_gate": "ADE motion tokens; 110–240 ms; reduced-motion, no duplicate motion runtime; test bundle and trace.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.06",
+        "03.05",
+        "05.03",
+        "11.04"
+      ],
+      "skills": [
+        "ascend-design-system",
+        "ascend-motion-review"
+      ],
+      "agents": [
+        "animation-engineer",
+        "frontend-engineer",
+        "qa-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/motiondivision/motion/blob/main/packages/motion/package.json",
+        "blob_sha": "a7ad49f07d5c65a32066660a4cf95ff9739bf55f",
+        "observed_version": "15.0.3",
+        "license": "MIT",
+        "peer_dependencies": {
+          "react": "^18.0.0 || ^19.0.0",
+          "react-dom": "^18.0.0 || ^19.0.0",
+          "remix": "^3.1.0"
+        },
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "Three.js",
+      "repository": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "package": "three",
+      "category": "3d",
+      "adoption": "reuse-existing",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+        "blob_sha": "8ada2a5f982916b0ba4b7a0aa7de347587e745d7",
+        "default_branch": "dev"
+      },
+      "declared_in_application": "^0.188.0",
+      "dependency_scope": "dependencies",
+      "purpose": "Original educational models, seed/pot, and subject simulation geometry",
+      "compatibility_gate": "Lazy chunks; WebGL2 optional; demand render; dispose resources; no continuous idle draw.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.06",
+        "05.03",
+        "11.05"
+      ],
+      "skills": [
+        "ascend-motion-review",
+        "ascend-learning-engine"
+      ],
+      "agents": [
+        "three-d-engineer",
+        "animation-engineer",
+        "performance-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/mrdoob/three.js/blob/dev/package.json",
+        "blob_sha": "cccf4de140f89207f86fcb766395bb925417dc1e",
+        "observed_version": "0.188.0",
+        "license": "MIT",
+        "peer_dependencies": {},
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "React Three Fiber",
+      "repository": "pmndrs/react-three-fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "package": "@react-three/fiber",
+      "category": "3d",
+      "adoption": "reuse-existing",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/pmndrs/react-three-fiber/blob/master/LICENSE",
+        "blob_sha": "493cfb3c8335c31bea327e0e27a8cb22004111d7",
+        "default_branch": "master"
+      },
+      "declared_in_application": "^9.8.2",
+      "dependency_scope": "dependencies",
+      "purpose": "React canvas integration for interactive subject and memory palace scenes",
+      "compatibility_gate": "React 19 / three peer range must match pinned release; existing app uses v9.8.2; do not infer release from default-branch v9.8.1.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.06",
+        "05.03",
+        "11.05"
+      ],
+      "skills": [
+        "ascend-motion-review",
+        "ascend-learning-engine"
+      ],
+      "agents": [
+        "three-d-engineer",
+        "frontend-engineer",
+        "performance-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/pmndrs/react-three-fiber/blob/master/packages/fiber/package.json",
+        "blob_sha": "98861a99704cb0f18a6dfd0397da429a2a40ea68",
+        "observed_version": "9.8.1",
+        "license": "MIT",
+        "peer_dependencies": {
+          "expo": ">=43.0",
+          "expo-asset": ">=8.4",
+          "expo-file-system": ">=11.0",
+          "expo-gl": ">=11.0",
+          "react": ">=19 <19.4",
+          "react-dom": ">=19 <19.4",
+          "react-native": ">=0.78",
+          "three": ">=0.156"
+        },
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "Drei",
+      "repository": "pmndrs/drei",
+      "url": "https://github.com/pmndrs/drei",
+      "package": "@react-three/drei",
+      "category": "3d",
+      "adoption": "reuse-existing",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/pmndrs/drei/blob/master/LICENSE",
+        "blob_sha": "55e1bd7f9a4bcd86361e735f17d740ee35757c7b",
+        "default_branch": "master"
+      },
+      "declared_in_application": "^10.7.9",
+      "dependency_scope": "dependencies",
+      "purpose": "Opt-in camera controls, loaders and scene helpers",
+      "compatibility_gate": "Tree-shake imports; avoid extra environments and continuous effects; verify against fiber 9 and three version.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.06",
+        "05.03",
+        "11.05"
+      ],
+      "skills": [
+        "ascend-motion-review",
+        "ascend-learning-engine"
+      ],
+      "agents": [
+        "three-d-engineer",
+        "performance-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/pmndrs/drei/blob/master/package.json",
+        "blob_sha": "59f228229f86a66129544d9ad7d18fb4b17b7ea8",
+        "observed_version": "0.0.0-semantic-release",
+        "license": "MIT",
+        "peer_dependencies": {
+          "@react-three/fiber": "^9.0.0",
+          "react": "^19",
+          "react-dom": "^19",
+          "three": ">=0.159"
+        },
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "React Spring",
+      "repository": "pmndrs/react-spring",
+      "url": "https://github.com/pmndrs/react-spring",
+      "package": "@react-spring/web",
+      "category": "motion",
+      "adoption": "optional-alternative",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/pmndrs/react-spring/blob/next/LICENSE",
+        "blob_sha": "a926771a85a09870f8799e988d8f191ef00ae44a",
+        "default_branch": "next"
+      },
+      "declared_in_application": null,
+      "dependency_scope": "not-directly-declared",
+      "purpose": "Physics motion only where Motion cannot meet a measured requirement",
+      "compatibility_gate": "Use React 19-compatible stable release; do not use v9 or beta by default, do not duplicate Motion for same feature.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.06",
+        "05.03",
+        "11.05"
+      ],
+      "skills": [
+        "ascend-motion-review",
+        "ascend-toolkit-governance"
+      ],
+      "agents": [
+        "animation-engineer",
+        "performance-engineer",
+        "code-reviewer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/pmndrs/react-spring/blob/next/targets/web/package.json",
+        "blob_sha": "b34daf7d692995908e0fb430f6d11f3f4ccee42e",
+        "observed_version": "11.0.0-beta.3",
+        "license": "MIT",
+        "peer_dependencies": {
+          "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+          "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+        },
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "Lottie",
+      "repository": "airbnb/lottie-web",
+      "url": "https://github.com/airbnb/lottie-web",
+      "package": "lottie-web",
+      "category": "motion",
+      "adoption": "optional-candidate",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/airbnb/lottie-web/blob/master/LICENSE.md",
+        "blob_sha": "9c1cd7cb84357f4aa3d57ff961cd37d993055ef5",
+        "default_branch": "master"
+      },
+      "declared_in_application": null,
+      "dependency_scope": "not-directly-declared",
+      "purpose": "Lightweight original vector animation for onboarding and educational feedback",
+      "compatibility_gate": "Evaluate SVG/canvas renderer and file size, stop offscreen, destroy instances, local original JSON only; no remote asset or music licensing assumption.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.06",
+        "03.04",
+        "05.03",
+        "11.04"
+      ],
+      "skills": [
+        "ascend-motion-review",
+        "ascend-design-system"
+      ],
+      "agents": [
+        "animation-engineer",
+        "ui-ux-designer",
+        "performance-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/airbnb/lottie-web/blob/master/package.json",
+        "blob_sha": "05491030fdc45d7d1c47743b6d9d6e8d6b81a284",
+        "observed_version": "5.13.0",
+        "license": "MIT",
+        "peer_dependencies": {},
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "React Flow",
+      "repository": "xyflow/xyflow",
+      "url": "https://github.com/xyflow/xyflow",
+      "package": "@xyflow/react",
+      "category": "education",
+      "adoption": "reuse-existing",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/xyflow/xyflow/blob/main/LICENSE",
+        "blob_sha": "072ff46d7c23dd8e18ccba11aa6563f14e524312",
+        "default_branch": "main"
+      },
+      "declared_in_application": "^13.1.0",
+      "dependency_scope": "dependencies",
+      "purpose": "Interactive concept map, prerequisites and learning links",
+      "compatibility_gate": "Existing React 19 peer-compatible on inspected default branch; preserve keyboard/list fallback, lazy render large maps.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "05.06",
+        "07.02",
+        "11.04"
+      ],
+      "skills": [
+        "ascend-learning-engine",
+        "ascend-design-system"
+      ],
+      "agents": [
+        "frontend-engineer",
+        "product-architect",
+        "qa-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/xyflow/xyflow/blob/main/packages/react/package.json",
+        "blob_sha": "c9370a1321f0037200da46f19278e698bcaa8e62",
+        "observed_version": "13.1.0",
+        "license": "MIT",
+        "peer_dependencies": {
+          "@types/react": ">=18",
+          "@types/react-dom": ">=18",
+          "react": ">=18",
+          "react-dom": ">=18"
+        },
+        "engines": {
+          "node": ">=20"
+        },
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "Apache ECharts",
+      "repository": "apache/echarts",
+      "url": "https://github.com/apache/echarts",
+      "package": "echarts",
+      "category": "analytics",
+      "adoption": "optional-alternative",
+      "install": false,
+      "license": "Apache-2.0",
+      "license_evidence": {
+        "url": "https://github.com/apache/echarts/blob/master/LICENSE",
+        "blob_sha": "c633765305b658c2b42837d2b72071d73c0379c5",
+        "default_branch": "master"
+      },
+      "declared_in_application": null,
+      "dependency_scope": "not-directly-declared",
+      "purpose": "Charts for exam patterns, progress and mastery if Recharts cannot serve",
+      "compatibility_gate": "No React wrapper required; modular imports and disposal; do not ship both chart libraries for same task; accessible tables.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "06.05",
+        "07.04",
+        "08.06",
+        "09.04"
+      ],
+      "skills": [
+        "ascend-design-system",
+        "ascend-learning-engine"
+      ],
+      "agents": [
+        "frontend-engineer",
+        "performance-engineer",
+        "qa-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/apache/echarts/blob/master/package.json",
+        "blob_sha": "ca0c9a3596771b759761f244702dba83152f2ed6",
+        "observed_version": "6.1.0",
+        "license": "Apache-2.0",
+        "peer_dependencies": {},
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "TipTap",
+      "repository": "ueberdosis/tiptap",
+      "url": "https://github.com/ueberdosis/tiptap",
+      "package": "@tiptap/react",
+      "category": "editor",
+      "adoption": "optional-candidate",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/ueberdosis/tiptap/blob/main/LICENSE.md",
+        "blob_sha": "4b28a553b563cc04587a3768c11755512ad42638",
+        "default_branch": "main"
+      },
+      "declared_in_application": null,
+      "dependency_scope": "not-directly-declared",
+      "purpose": "Technical reports and study notes editing",
+      "compatibility_gate": "Core OSS only; align @tiptap/core, @tiptap/pm and selected extensions; sanitize output and verify keyboard/RTL; no paid Pro extensions/cloud/collaboration.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "05.02",
+        "05.05",
+        "11.03",
+        "11.04"
+      ],
+      "skills": [
+        "ascend-learning-engine",
+        "ascend-design-system",
+        "ascend-toolkit-governance"
+      ],
+      "agents": [
+        "frontend-engineer",
+        "security-engineer",
+        "qa-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/ueberdosis/tiptap/blob/main/packages/react/package.json",
+        "blob_sha": "1350857481f6d2e05b84fb618ed5e2f47959440d",
+        "observed_version": "3.30.3",
+        "license": "MIT",
+        "peer_dependencies": {
+          "@tiptap/core": "workspace:*",
+          "@tiptap/pm": "workspace:*",
+          "@types/react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+          "@types/react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
+          "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+          "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0"
+        },
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "MiniSearch",
+      "repository": "lucaong/minisearch",
+      "url": "https://github.com/lucaong/minisearch",
+      "package": "minisearch",
+      "category": "local-search",
+      "adoption": "optional-candidate",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/lucaong/minisearch/blob/master/LICENSE.txt",
+        "blob_sha": "30922d0947fbb0be92af59f0f0a7340a222b9eb8",
+        "default_branch": "master"
+      },
+      "declared_in_application": null,
+      "dependency_scope": "not-directly-declared",
+      "purpose": "Local full-text search for approved study content",
+      "compatibility_gate": "No React runtime peer declared in inspected manifest; evaluate Arabic normalization, memory, indexing scope and tenant isolation; do not replace semantic retrieval.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "04.06",
+        "04.07",
+        "11.05"
+      ],
+      "skills": [
+        "ascend-learning-engine",
+        "ascend-toolkit-governance"
+      ],
+      "agents": [
+        "frontend-engineer",
+        "backend-engineer",
+        "performance-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/lucaong/minisearch/blob/master/package.json",
+        "blob_sha": "0fffa449ddf446ab8510dae2d5a19e1ff2926b74",
+        "observed_version": "7.3.0",
+        "license": "MIT",
+        "peer_dependencies": {},
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "Dexie",
+      "repository": "dexie/Dexie.js",
+      "url": "https://github.com/dexie/Dexie.js",
+      "package": "dexie",
+      "category": "offline",
+      "adoption": "optional-candidate",
+      "install": false,
+      "license": "Apache-2.0",
+      "license_evidence": {
+        "url": "https://github.com/dexie/Dexie.js/blob/master/LICENSE",
+        "blob_sha": "e06d2081865a766a8668acc12878f98b27fc9ea0",
+        "default_branch": "master"
+      },
+      "declared_in_application": null,
+      "dependency_scope": "not-directly-declared",
+      "purpose": "Typed IndexedDB access for offline review queue and notes",
+      "compatibility_gate": "Use local Dexie only; preserve Workbox/current storage and migrations; clear on sign-out and test per-user isolation, quota and sync; no Dexie Cloud.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "03.06",
+        "05.07",
+        "07.03",
+        "11.06"
+      ],
+      "skills": [
+        "ascend-learning-engine",
+        "ascend-toolkit-governance"
+      ],
+      "agents": [
+        "frontend-engineer",
+        "database-engineer",
+        "security-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/dexie/Dexie.js/blob/master/package.json",
+        "blob_sha": "2402fe7aa7b45a81d19ee8d938753cd9688b9e8a",
+        "observed_version": "4.4.7",
+        "license": "Apache-2.0",
+        "peer_dependencies": {},
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    },
+    {
+      "name": "Playwright",
+      "repository": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "package": "@playwright/test",
+      "category": "testing",
+      "adoption": "reuse-existing-dev",
+      "install": false,
+      "license": "Apache-2.0",
+      "license_evidence": {
+        "url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
+        "blob_sha": "df112373eb2e23e459bf93ec412be1764dc5a38b",
+        "default_branch": "main"
+      },
+      "declared_in_application": "^1.63.0",
+      "dependency_scope": "devDependencies",
+      "purpose": "Browser journey, mobile/RTL, animation and fallback visual evidence",
+      "compatibility_gate": "Dev-only; use current browser binaries; no live production writes; verify integration against configured environment.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "03.07",
+        "11.02",
+        "11.04",
+        "11.05"
+      ],
+      "skills": [
+        "ascend-toolkit-governance",
+        "ascend-motion-review"
+      ],
+      "agents": [
+        "qa-engineer",
+        "performance-engineer"
+      ]
+    },
+    {
+      "name": "Vitest",
+      "repository": "vitest-dev/vitest",
+      "url": "https://github.com/vitest-dev/vitest",
+      "package": "vitest",
+      "category": "testing",
+      "adoption": "reuse-existing-dev",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
+        "blob_sha": "0e5771dddf4e96ebc77c349f53fc763b910e63c0",
+        "default_branch": "main"
+      },
+      "declared_in_application": "^5.1.2",
+      "dependency_scope": "devDependencies",
+      "purpose": "Unit and component regression tests",
+      "compatibility_gate": "Reuse Vite-aligned existing suite; no second runner; run failing test then passing test in authorized project.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "00.05",
+        "05.07",
+        "06.06",
+        "11.01"
+      ],
+      "skills": [
+        "ascend-toolkit-governance",
+        "ascend-learning-engine"
+      ],
+      "agents": [
+        "qa-engineer",
+        "frontend-engineer",
+        "code-reviewer"
+      ]
+    },
+    {
+      "name": "axe-core",
+      "repository": "dequelabs/axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "package": "@axe-core/playwright",
+      "category": "accessibility",
+      "adoption": "reuse-existing-dev",
+      "install": false,
+      "license": "MPL-2.0",
+      "license_evidence": {
+        "url": "https://github.com/dequelabs/axe-core/blob/develop/LICENSE",
+        "blob_sha": "be2cc4dfb609fb6c38f6365ec345bded3350dd63",
+        "default_branch": "develop"
+      },
+      "declared_in_application": "^4.14.1",
+      "dependency_scope": "devDependencies",
+      "purpose": "Automated accessibility scans; core through existing Playwright adapter",
+      "compatibility_gate": "MPL-2.0 root: respect file-level obligations for covered modifications; complement with manual keyboard/contrast checks; not an accessibility guarantee.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.04",
+        "11.04"
+      ],
+      "skills": [
+        "ascend-design-system",
+        "ascend-toolkit-governance"
+      ],
+      "agents": [
+        "qa-engineer",
+        "ui-ux-designer"
+      ]
+    },
+    {
+      "name": "Storybook",
+      "repository": "storybookjs/storybook",
+      "url": "https://github.com/storybookjs/storybook",
+      "package": "@storybook/react-vite",
+      "category": "component-development",
+      "adoption": "optional-dev",
+      "install": false,
+      "license": "MIT",
+      "license_evidence": {
+        "url": "https://github.com/storybookjs/storybook/blob/next/LICENSE",
+        "blob_sha": "c471193f579c9932de81221ec10008b5c68b2260",
+        "default_branch": "next"
+      },
+      "declared_in_application": null,
+      "dependency_scope": "not-directly-declared",
+      "purpose": "Isolated stories for 8 styles, six palettes, empty/error/loading states and motion",
+      "compatibility_gate": "Dev-only; inspect stable peer range for Vite 8, React 19 and TS 5.9; observed next branch alpha is not an installation recommendation; no Chromatic paid/cloud requirement.",
+      "validation_state": "metadata-reviewed; runtime not tested in this change",
+      "tasks": [
+        "02.04",
+        "02.07",
+        "11.01",
+        "11.04"
+      ],
+      "skills": [
+        "ascend-design-system",
+        "ascend-motion-review",
+        "ascend-toolkit-governance"
+      ],
+      "agents": [
+        "ui-ux-designer",
+        "figma-specialist",
+        "frontend-engineer",
+        "qa-engineer"
+      ],
+      "upstream_manifest": {
+        "url": "https://github.com/storybookjs/storybook/blob/next/code/frameworks/react-vite/package.json",
+        "blob_sha": "bb1fd5a71a4adc0101c10f37f258729624cb80b0",
+        "observed_version": "11.2.0-alpha.1",
+        "license": "MIT",
+        "peer_dependencies": {
+          "@joshwooding/vite-plugin-react-docgen-typescript": "^0.7.0",
+          "react": "^18.0.0 || ^19.0.0",
+          "react-docgen": "^8.0.2",
+          "react-docgen-typescript": "^2.2.2",
+          "react-dom": "^18.0.0 || ^19.0.0",
+          "storybook": "workspace:^",
+          "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0",
+          "vite": "^6.3.0 || ^7.0.0 || ^8.0.0"
+        },
+        "engines": {},
+        "note": "Default-branch source snapshot, not a guaranteed published stable release."
+      }
+    }
+  ]
+}

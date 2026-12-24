@@ -124,3 +124,7 @@ The record of each task, with what went in and what came out, is in the app repo
 | Google Drive | INVOKED |  |  | Three searches. The approved study folders were not found, so nothing was read or downloaded. The owner has to share or name the folder. |
 | Wolfram | BLOCKED |  |  | No server of this name in the session. Arithmetic is checked by code. |
 | Supabase | VERIFIED |  |  | 2026-12-24. At the owner's request it made one free project, ascend-study, ran ASCEND's set-up there and checked it: no table can be read with the public key, and no security advice is open. Two older projects were read and not changed. |
+
+## 2026-12-24 — technical catalog supplement
+
+The historical execution audit above is unchanged. The requested 15 entries are indexed in [technical-tools.json](../registries/technical-tools.json); nine references were already in the upstream registry, six are new. The root licence and canonical GitHub repository were read for all 15, and the existing app manifest was read without edits. This is metadata review, NOT proof of installation or runtime integration. No historical `VERIFIED` or `NOT APPLICABLE` status has been changed. React Spring now has current MIT licence evidence, but the reason for preferring Motion remains. All optional candidates are disabled for automatic install. See [detailed evidence and compatibility gates](TECHNICAL_TOOLCHAIN.md).
