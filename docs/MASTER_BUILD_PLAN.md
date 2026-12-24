@@ -153,3 +153,7 @@
 **Totals:** 12 phases; 75 tasks. **State:** plan only; none of these tasks may be reported as implemented by this file.
 
 **Upstream references:** see registries/*.json. No tool is installed just because a reference is catalogued.
+
+## Technical library routing (catalogue extension, 2026-12-24)
+
+The original 75 task IDs and all approval gates remain unchanged. For each task, select only relevant tools from [technical-tools.json](../registries/technical-tools.json) and [the adoption guide](TECHNICAL_TOOLCHAIN.md), which map exact task IDs to package names, existing ASCEND skills and agent roles. Review applicability, deduplication and stable peer ranges before any isolated installation. Do not mark a phase or task complete based on this catalogue update. Optional Storybook is a development-only component lab; variants and motion require screenshot, RTL, reduced-motion and fallback evidence. Existing production application remains untouched.

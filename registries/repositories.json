@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 37,
+  "count": 43,
   "entries": [
     {
       "name": "obra/superpowers",
@@ -101,7 +101,9 @@
         "version": "15.0.3",
         "license": "MIT",
         "evidence": "The frame that travels in the switching diagrams, loaded only there."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "motion"
     },
     {
       "name": "mrdoob/three.js",
@@ -116,7 +118,9 @@
         "version": "0.188.0",
         "license": "MIT",
         "evidence": "The 3D plant, with a drawing as fallback."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "three"
     },
     {
       "name": "pmndrs/react-three-fiber",
@@ -131,7 +135,9 @@
         "version": "9.8.2",
         "license": "MIT",
         "evidence": "The 3D plant."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@react-three/fiber"
     },
     {
       "name": "pmndrs/drei",
@@ -146,7 +152,9 @@
         "version": "10.7.9",
         "license": "MIT",
         "evidence": "The computer that turns in Computer Services: its controls, rounded parts and adaptive sharpness. Seen on a phone and a desktop size, by day and by night."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@react-three/drei"
     },
     {
       "name": "pmndrs/react-spring",
@@ -154,12 +162,14 @@
       "category": "motion",
       "mode": "external-reference",
       "install": false,
-      "license_status": "pending audit",
+      "license_status": "MIT, upstream root license read 2026-12-24; historical non-use decision retained",
       "audit": {
         "date": "2026-12-23",
         "status": "NOT APPLICABLE",
         "reason": "Motion is the motion library of the stack. Two would do one job."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@react-spring/web"
     },
     {
       "name": "xyflow/xyflow",
@@ -174,7 +184,9 @@
         "version": "13.1.0",
         "license": "MIT",
         "evidence": "The concept map, with the same concepts as a list."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@xyflow/react"
     },
     {
       "name": "mermaid-js/mermaid",
@@ -395,7 +407,9 @@
         "version": "5.1.2",
         "license": "MIT",
         "evidence": "Unit tests of the web app."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "vitest"
     },
     {
       "name": "pytest-dev/pytest",
@@ -425,7 +439,9 @@
         "version": "1.63.0",
         "license": "Apache-2.0",
         "evidence": "Every journey on a phone and a desktop."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@playwright/test"
     },
     {
       "name": "dequelabs/axe-core",
@@ -440,7 +456,9 @@
         "version": "4.14.1",
         "license": "MPL-2.0",
         "evidence": "Every page, and contrast in twelve looks."
-      }
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@axe-core/playwright"
     },
     {
       "name": "GoogleChrome/lighthouse",
@@ -539,6 +557,96 @@
         "license": "MIT",
         "evidence": "Built into a test copy of the app and measured: +159.5 KB of script and +51 KB of styles, compressed. Kept as a reference (decision 4 in the app)."
       }
+    },
+    {
+      "name": "airbnb/lottie-web",
+      "url": "https://github.com/airbnb/lottie-web",
+      "category": "motion",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "MIT, upstream root license read 2026-12-24; package/transitive review pending before install",
+      "audit": {
+        "date": "2026-12-24",
+        "status": "DISCOVERED",
+        "reason": "New reference; upstream repository and licence inspected; package not installed, invoked or runtime-tested."
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "lottie-web"
+    },
+    {
+      "name": "apache/echarts",
+      "url": "https://github.com/apache/echarts",
+      "category": "analytics",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "Apache-2.0, upstream root license read 2026-12-24; package/transitive review pending before install",
+      "audit": {
+        "date": "2026-12-24",
+        "status": "DISCOVERED",
+        "reason": "New reference; upstream repository and licence inspected; package not installed, invoked or runtime-tested."
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "echarts"
+    },
+    {
+      "name": "ueberdosis/tiptap",
+      "url": "https://github.com/ueberdosis/tiptap",
+      "category": "editor",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "MIT, upstream root license read 2026-12-24; package/transitive review pending before install",
+      "audit": {
+        "date": "2026-12-24",
+        "status": "DISCOVERED",
+        "reason": "New reference; upstream repository and licence inspected; package not installed, invoked or runtime-tested."
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@tiptap/react"
+    },
+    {
+      "name": "lucaong/minisearch",
+      "url": "https://github.com/lucaong/minisearch",
+      "category": "local-search",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "MIT, upstream root license read 2026-12-24; package/transitive review pending before install",
+      "audit": {
+        "date": "2026-12-24",
+        "status": "DISCOVERED",
+        "reason": "New reference; upstream repository and licence inspected; package not installed, invoked or runtime-tested."
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "minisearch"
+    },
+    {
+      "name": "dexie/Dexie.js",
+      "url": "https://github.com/dexie/Dexie.js",
+      "category": "offline",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "Apache-2.0, upstream root license read 2026-12-24; package/transitive review pending before install",
+      "audit": {
+        "date": "2026-12-24",
+        "status": "DISCOVERED",
+        "reason": "New reference; upstream repository and licence inspected; package not installed, invoked or runtime-tested."
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "dexie"
+    },
+    {
+      "name": "storybookjs/storybook",
+      "url": "https://github.com/storybookjs/storybook",
+      "category": "component-development",
+      "mode": "external-reference",
+      "install": false,
+      "license_status": "MIT, upstream root license read 2026-12-24; package/transitive review pending before install",
+      "audit": {
+        "date": "2026-12-24",
+        "status": "DISCOVERED",
+        "reason": "New reference; upstream repository and licence inspected; package not installed, invoked or runtime-tested."
+      },
+      "technical_catalog": "registries/technical-tools.json",
+      "technical_catalog_package": "@storybook/react-vite"
     }
   ]
 }

@@ -4,6 +4,7 @@
 import json
 import re
 import sys
+from verify_technical_tools import technical_tools
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,6 +70,6 @@ def secrets() -> list[str]:
 
 
 if __name__ == "__main__":
-    all_problems = agents() + registries() + secrets()
-    print("\n".join(all_problems) or "PASS: 14 agents, four registries, no secret. This does not prove that an outside service is connected.")
+    all_problems = agents() + registries() + technical_tools(ROOT) + secrets()
+    print("\n".join(all_problems) or "PASS: 14 agents, five registries, 15 technical tools, no secret. This does not prove that an outside service is connected.")
     sys.exit(bool(all_problems))
