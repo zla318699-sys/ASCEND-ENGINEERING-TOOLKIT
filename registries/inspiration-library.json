@@ -1,0 +1,650 @@
+{
+  "version": "1.0",
+  "count": 54,
+  "scope": "All 54 named references in prior response (previous total 52 was a counting error). No installation or asset reuse.",
+  "entries": [
+    {
+      "name": "Headspace",
+      "url": "https://www.headspace.com/",
+      "principle": "calm illustrations",
+      "category": "Design",
+      "screens": "Today, Settings, Break",
+      "tools": "Motion; Storybook",
+      "skills": "ascend-design-system; figma-generate-design",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Endel",
+      "url": "https://endel.io/",
+      "principle": "optional ambient focus",
+      "category": "Design",
+      "screens": "Today, Settings, Break",
+      "tools": "Motion; Storybook",
+      "skills": "ascend-design-system; figma-generate-design",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Apple Fitness+",
+      "url": "https://www.apple.com/apple-fitness-plus/",
+      "principle": "progress hierarchy",
+      "category": "Design",
+      "screens": "Today, Settings, Break",
+      "tools": "Motion; Storybook",
+      "skills": "ascend-design-system; figma-generate-design",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Things 3",
+      "url": "https://culturedcode.com/things/",
+      "principle": "clear daily actions",
+      "category": "Design",
+      "screens": "Today, Settings, Break",
+      "tools": "Motion; Storybook",
+      "skills": "ascend-design-system; figma-generate-design",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Linear",
+      "url": "https://linear.app/",
+      "principle": "fast navigation",
+      "category": "Design",
+      "screens": "Today, Settings, Break",
+      "tools": "Motion; Storybook",
+      "skills": "ascend-design-system; figma-generate-design",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Finch",
+      "url": "https://finchcare.com/",
+      "principle": "growth feedback",
+      "category": "Design",
+      "screens": "Today, Settings, Break",
+      "tools": "Motion; Storybook",
+      "skills": "ascend-design-system; figma-generate-design",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Brilliant",
+      "url": "https://brilliant.org/",
+      "principle": "interactive explanations",
+      "category": "Learning",
+      "screens": "Study, Lesson, Learning Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
+      "skills": "ascend-learning-engine; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Labster",
+      "url": "https://www.labster.com/",
+      "principle": "virtual labs",
+      "category": "Learning",
+      "screens": "Study, Lesson, Learning Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
+      "skills": "ascend-learning-engine; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "PhET",
+      "url": "https://phet.colorado.edu/",
+      "principle": "variable manipulation",
+      "category": "Learning",
+      "screens": "Study, Lesson, Learning Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
+      "skills": "ascend-learning-engine; educational-motion-review",
+      "source_status": "official licensing page reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Cisco Packet Tracer",
+      "url": "https://www.netacad.com/",
+      "principle": "network simulation",
+      "category": "Learning",
+      "screens": "Study, Lesson, Learning Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
+      "skills": "ascend-learning-engine; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Duolingo",
+      "url": "https://www.duolingo.com/",
+      "principle": "short feedback loops",
+      "category": "Learning",
+      "screens": "Study, Lesson, Learning Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
+      "skills": "ascend-learning-engine; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Complete Anatomy",
+      "url": "https://3d4medical.com/",
+      "principle": "exploded models",
+      "category": "Learning",
+      "screens": "Study, Lesson, Learning Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
+      "skills": "ascend-learning-engine; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "NotebookLM",
+      "url": "https://notebooklm.google.com/",
+      "principle": "source citations",
+      "category": "AI",
+      "screens": "Ask, Lesson, Review, Exams",
+      "tools": "minisearch; @tiptap/react; vitest",
+      "skills": "ascend-learning-engine; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "StudyFetch",
+      "url": "https://www.studyfetch.com/",
+      "principle": "contextual tutor",
+      "category": "AI",
+      "screens": "Ask, Lesson, Review, Exams",
+      "tools": "minisearch; @tiptap/react; vitest",
+      "skills": "ascend-learning-engine; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "RemNote",
+      "url": "https://www.remnote.com/",
+      "principle": "linked recall",
+      "category": "AI",
+      "screens": "Ask, Lesson, Review, Exams",
+      "tools": "minisearch; @tiptap/react; vitest",
+      "skills": "ascend-learning-engine; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Gizmo",
+      "url": "https://gizmo.ai/",
+      "principle": "retrieval questions",
+      "category": "AI",
+      "screens": "Ask, Lesson, Review, Exams",
+      "tools": "minisearch; @tiptap/react; vitest",
+      "skills": "ascend-learning-engine; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Knowt",
+      "url": "https://knowt.com/",
+      "principle": "practice tests",
+      "category": "AI",
+      "screens": "Ask, Lesson, Review, Exams",
+      "tools": "minisearch; @tiptap/react; vitest",
+      "skills": "ascend-learning-engine; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Khanmigo",
+      "url": "https://www.khanacademy.org/khan-labs",
+      "principle": "guided hints",
+      "category": "AI",
+      "screens": "Ask, Lesson, Review, Exams",
+      "tools": "minisearch; @tiptap/react; vitest",
+      "skills": "ascend-learning-engine; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Obsidian",
+      "url": "https://obsidian.md/",
+      "principle": "concept links",
+      "category": "Knowledge",
+      "screens": "Library, Concept Map, Memory Palace",
+      "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
+      "skills": "ascend-learning-engine; ascend-design-system",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Heptabase",
+      "url": "https://heptabase.com/",
+      "principle": "visual cards",
+      "category": "Knowledge",
+      "screens": "Library, Concept Map, Memory Palace",
+      "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
+      "skills": "ascend-learning-engine; ascend-design-system",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Muse",
+      "url": "https://museapp.com/",
+      "principle": "nested canvases",
+      "category": "Knowledge",
+      "screens": "Library, Concept Map, Memory Palace",
+      "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
+      "skills": "ascend-learning-engine; ascend-design-system",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Milanote",
+      "url": "https://milanote.com/",
+      "principle": "visual boards",
+      "category": "Knowledge",
+      "screens": "Library, Concept Map, Memory Palace",
+      "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
+      "skills": "ascend-learning-engine; ascend-design-system",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Anki",
+      "url": "https://apps.ankiweb.net/",
+      "principle": "spaced retrieval",
+      "category": "Knowledge",
+      "screens": "Library, Concept Map, Memory Palace",
+      "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
+      "skills": "ascend-learning-engine; ascend-design-system",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Structured",
+      "url": "https://structured.app/",
+      "principle": "timeline",
+      "category": "Planning",
+      "screens": "Week Plan, Today, Break",
+      "tools": "motion; dexie; vitest",
+      "skills": "ascend-design-system; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Sunsama",
+      "url": "https://www.sunsama.com/",
+      "principle": "capacity planning",
+      "category": "Planning",
+      "screens": "Week Plan, Today, Break",
+      "tools": "motion; dexie; vitest",
+      "skills": "ascend-design-system; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Forest",
+      "url": "https://www.forestapp.cc/",
+      "principle": "focus growth",
+      "category": "Planning",
+      "screens": "Week Plan, Today, Break",
+      "tools": "motion; dexie; vitest",
+      "skills": "ascend-design-system; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Motion (planner)",
+      "url": "https://www.usemotion.com/",
+      "principle": "rescheduling",
+      "category": "Planning",
+      "screens": "Week Plan, Today, Break",
+      "tools": "motion; dexie; vitest",
+      "skills": "ascend-design-system; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "LifeAt",
+      "url": "https://lifeat.io/",
+      "principle": "focus workspace",
+      "category": "Planning",
+      "screens": "Week Plan, Today, Break",
+      "tools": "motion; dexie; vitest",
+      "skills": "ascend-design-system; test-driven-development",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "visionOS",
+      "url": "https://developer.apple.com/visionos/",
+      "principle": "layered depth",
+      "category": "Spatial",
+      "screens": "Memory Palace, Look Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
+      "skills": "ascend-motion-review; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Spline",
+      "url": "https://spline.design/",
+      "principle": "scene interaction",
+      "category": "Spatial",
+      "screens": "Memory Palace, Look Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
+      "skills": "ascend-motion-review; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Rive",
+      "url": "https://rive.app/",
+      "principle": "state-driven animation",
+      "category": "Spatial",
+      "screens": "Memory Palace, Look Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
+      "skills": "ascend-motion-review; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Monument Valley",
+      "url": "https://www.monumentvalleygame.com/",
+      "principle": "spatial puzzles",
+      "category": "Spatial",
+      "screens": "Memory Palace, Look Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
+      "skills": "ascend-motion-review; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Townscaper",
+      "url": "https://www.townscapergame.com/",
+      "principle": "incremental world growth",
+      "category": "Spatial",
+      "screens": "Memory Palace, Look Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
+      "skills": "ascend-motion-review; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Rooms",
+      "url": "https://rooms.xyz/",
+      "principle": "interactive rooms",
+      "category": "Spatial",
+      "screens": "Memory Palace, Look Studio, Simulation",
+      "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
+      "skills": "ascend-motion-review; educational-motion-review",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Notion",
+      "url": "https://notion.so/",
+      "principle": "workspace organization",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Craft",
+      "url": "https://www.craft.do/",
+      "principle": "editorial notes",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Readwise Reader",
+      "url": "https://readwise.io/read",
+      "principle": "source highlights",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Goodnotes",
+      "url": "https://www.goodnotes.com/",
+      "principle": "PDF annotation",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Quizlet",
+      "url": "https://quizlet.com/",
+      "principle": "practice modes",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Kahoot",
+      "url": "https://kahoot.com/",
+      "principle": "class quizzes",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Wayground",
+      "url": "https://wayground.com/",
+      "principle": "class assessment",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Moodle",
+      "url": "https://moodle.org/",
+      "principle": "role-based courses",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "principle": "source presentation",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "principle": "dialogue",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Calm",
+      "url": "https://www.calm.com/",
+      "principle": "quiet focus",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Stoic",
+      "url": "https://www.getstoic.com/",
+      "principle": "minimal reflection",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Arc",
+      "url": "https://arc.net/",
+      "principle": "workspace switching",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Raycast",
+      "url": "https://www.raycast.com/",
+      "principle": "command palette",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Mimo",
+      "url": "https://mimo.org/",
+      "principle": "code practice",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Figma",
+      "url": "https://www.figma.com/",
+      "principle": "design controls",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "LottieFiles",
+      "url": "https://lottiefiles.com/",
+      "principle": "animation references",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Habitica",
+      "url": "https://habitica.com/",
+      "principle": "progress milestones",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Focus To-Do",
+      "url": "https://www.focustodo.cn/",
+      "principle": "focus timer",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    },
+    {
+      "name": "Todoist",
+      "url": "https://todoist.com/",
+      "principle": "task priorities",
+      "category": "Additional",
+      "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
+      "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
+      "skills": "ascend-design-system; ascend-learning-engine",
+      "source_status": "candidate official URL; live verification pending",
+      "reuse": "reference only; no asset/code redistribution authorized"
+    }
+  ],
+  "design_sources": [
+    {
+      "url": "https://mobbin.com/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://www.awwwards.com/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://refero.design/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://godly.website/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://land-book.com/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://dribbble.com/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://www.behance.net/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://ui.aceternity.com/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://magicui.design/",
+      "status": "candidate; terms and asset licenses pending"
+    },
+    {
+      "url": "https://21st.dev/",
+      "status": "candidate; terms and asset licenses pending"
+    }
+  ],
+  "license_evidence": [
+    {
+      "name": "PhET",
+      "url": "https://phet.colorado.edu/en/licensing/",
+      "finding": "Regular HTML simulations CC BY-NC 4.0; commercial/institutional distribution may require separate license. No embedding approved."
+    }
+  ]
+}
