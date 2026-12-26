@@ -269,6 +269,17 @@ LifeAt's terms navigation returned HTTP 429 in the cloud browser; its terms rema
 - The official Recent info page https://recent.design/info confirms the successor identity, but no authoritative license for its gallery or displayed assets was located.
 - For both, do not copy or ingest gallery images, branding, media or designs unless rights are independently established.
 
+## Outstanding items — concrete resolution paths
+
+These entries remain reference-only. No permission requests were sent, and no screenshot, asset or proprietary interface reuse is authorized by this record.
+
+| Reference | Evidence found | What is still needed | Next verification source |
+|---|---|---|---|
+| RemNote | Official help describes rights surrounding content shared publicly; service terms routes returned HTTP 404. | Obtain the current service terms and confirm permissions for the exact UI or material, distinct from permissions for a user's own notes. | [Official help](https://help.remnote.com/en/articles/8766549-can-i-sell-content-i-ve-created-in-remnote), which gives a support contact. |
+| Focus To-Do | The [App Store listing](https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213) identifies Shenzhen Tomato Software Technology Co., Ltd. as developer and states copyright © 2015 SuperElement Inc.; it separately identifies the Pomodoro trademark owner. | Obtain developer terms and permission for any exact item; app-store listing and privacy policy do not provide a blanket reuse grant. | [Developer contact](https://www.focustodo.cn/contact-us). |
+| LifeAt | Official terms link returned HTTP 200 without substantive text to the non-interactive client; prior cloud-browser navigation returned HTTP 429. | Obtain the actual currently applicable terms through an authorized normal access route or directly from the provider; do not circumvent access restrictions. | https://lifeat.io/terms |
+| Recent (formerly Godly) | Official Recent page identifies its role as successor to Godly. | Obtain gallery terms and individual creator rights for any specific resource; the identity/redirect alone does not convey reuse rights. | https://recent.design/info and the original creator's own asset page. |
+
 ## Rights review status
 
 - official_terms_or_rights_evidence_reviewed: 51
