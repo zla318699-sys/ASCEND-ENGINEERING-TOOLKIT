@@ -277,7 +277,7 @@
         "retrieved_title": "Finch - Your New Self-Care Best Friend (https://finchcare.com/)",
         "retrieved_lines": 14,
         "canonical_or_specific_url": "https://finchcare.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://finchcare.com/terms",
@@ -293,9 +293,14 @@
             "url": "https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
             "page_title": "Supplemental official evidence",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e",
+            "page_title": "live browser render of official terms, last updated 2025-10-29",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Finch app listing names this terms URL; page could not be retrieved, so its actual grant and restrictions remain unverified.",
+        "rights_finding": "Terms provide a limited personal-use mobile-app license, reserve rights in software and service content, and require express authorization to copy service content or use company trademarks. User content is addressed separately.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://finchcare.com/",
@@ -333,6 +338,12 @@
               "note": "Contents not yet verified."
             }
           ]
+        },
+        "rights_followup_latest": {
+          "url": "https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e",
+          "method": "live browser render of official terms, last updated 2025-10-29",
+          "finding": "Terms provide a limited personal-use mobile-app license, reserve rights in software and service content, and require express authorization to copy service content or use company trademarks. User content is addressed separately.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -1295,7 +1306,7 @@
         "retrieved_title": "Structured — Daily Planner (https://structured.app/)",
         "retrieved_lines": 195,
         "canonical_or_specific_url": "https://structured.app/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://structured.app/terms",
@@ -1306,9 +1317,14 @@
             "url": "https://strct.app/tos",
             "page_title": "official homepage footer + direct HTTP GET",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://structured-app.notion.site/Terms-and-Conditions-of-the-Structured-App-9febd49e64e747ecbc158758e80b9803?pvs=4",
+            "page_title": "live browser render of terms linked from official structured.app, effective 2024-05-14",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Official structured.app homepage links Terms of Service to strct.app/tos; direct GET returns 200 and redirects to the Structured Notion terms page, but its legal text was not available in the non-interactive response. Exact IP reuse rights remain unverified.",
+        "rights_finding": "Section 2.4 grants a personal, limited, non-exclusive, non-transferable license to install and use the app as permitted, reserves further usage rights and does not transfer ownership. English page identifies itself as a translation; consult original German and current terms for authoritative interpretation.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://structured.app/",
@@ -1333,6 +1349,12 @@
             "finding": "Official structured.app homepage links Terms of Service to strct.app/tos; direct GET returns 200 and redirects to the Structured Notion terms page, but its legal text was not available in the non-interactive response. Exact IP reuse rights remain unverified.",
             "method": "official homepage footer + direct HTTP GET"
           }
+        },
+        "rights_followup_latest": {
+          "url": "https://structured-app.notion.site/Terms-and-Conditions-of-the-Structured-App-9febd49e64e747ecbc158758e80b9803?pvs=4",
+          "method": "live browser render of terms linked from official structured.app, effective 2024-05-14",
+          "finding": "Section 2.4 grants a personal, limited, non-exclusive, non-transferable license to install and use the app as permitted, reserves further usage rights and does not transfer ownership. English page identifies itself as a translation; consult original German and current terms for authoritative interpretation.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -3492,9 +3514,9 @@
     "reference_count": 64,
     "followup_report": "docs/inspiration/SOURCE_AUDIT_FOLLOWUP_2026-12-26.md",
     "current_summary": {
-      "official_terms_or_rights_evidence_reviewed": 48,
-      "partial_official_evidence": 5,
+      "official_terms_or_rights_evidence_reviewed": 50,
       "scoped_license_identified": 9,
+      "partial_official_evidence": 3,
       "unresolved": 2
     },
     "direct_http_report": "docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md",
