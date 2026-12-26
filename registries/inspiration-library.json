@@ -2986,7 +2986,7 @@
         "latest_audit": {
           "source": "https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213",
           "retrieval": "official App Store listing and developer contact page",
-          "finding": "The App Store lists Shenzhen Tomato Software Technology Co., Ltd. as developer and displays copyright © 2015 SuperElement Inc. The listing also notes the Pomodoro trademark owner. No general license to reuse the interface or content was established; the developer's official contact page is https://www.focustodo.cn/contact-us. Apple's Standard EULA may apply to App Store app use unless a custom EULA applies; it does not establish rights to reuse ASCEND assets."
+          "finding": "The App Store lists Shenzhen Tomato Software Technology Co., Ltd. as developer and displays copyright © 2015 SuperElement Inc. The listing also notes the Pomodoro trademark owner. No general license to reuse the interface or content was established; the developer's official contact page is https://www.focustodo.cn/contact-us. Apple's Standard EULA may apply to App Store app use unless a custom EULA applies; it does not establish rights to reuse Focus To-Do assets in ASCEND."
         }
       }
     },
