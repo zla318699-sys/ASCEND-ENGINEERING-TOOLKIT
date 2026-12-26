@@ -2956,6 +2956,11 @@
             "url": "https://www.focustodo.cn/contact-us",
             "page_title": "Developer official contact page; not a reuse license",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+            "page_title": "Apple Standard EULA conditional on no applicable custom EULA; applicability and asset permissions unverified",
+            "retrieved_lines": null
           }
         ],
         "rights_finding": "Privacy policy only, not a reuse license.",
@@ -2981,7 +2986,7 @@
         "latest_audit": {
           "source": "https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213",
           "retrieval": "official App Store listing and developer contact page",
-          "finding": "The App Store lists Shenzhen Tomato Software Technology Co., Ltd. as developer and displays copyright © 2015 SuperElement Inc. The listing also notes the Pomodoro trademark owner. No general license to reuse the interface or content was established; the developer's official contact page is https://www.focustodo.cn/contact-us."
+          "finding": "The App Store lists Shenzhen Tomato Software Technology Co., Ltd. as developer and displays copyright © 2015 SuperElement Inc. The listing also notes the Pomodoro trademark owner. No general license to reuse the interface or content was established; the developer's official contact page is https://www.focustodo.cn/contact-us. Apple's Standard EULA may apply to App Store app use unless a custom EULA applies; it does not establish rights to reuse ASCEND assets."
         }
       }
     },
@@ -3550,6 +3555,7 @@
       "unresolved": 2
     },
     "direct_http_report": "docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md",
-    "last_rights_review": "2026-12-26"
+    "last_rights_review": "2026-12-26",
+    "inquiry_drafts": "docs/inspiration/RIGHTS_INQUIRY_DRAFTS.md"
   }
 }
