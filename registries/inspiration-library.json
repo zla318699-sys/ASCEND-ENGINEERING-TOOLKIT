@@ -2356,15 +2356,20 @@
         "retrieved_title": "Refero — UI/UX Design Inspiration for Your Next Project (https://refero.design/)",
         "retrieved_lines": 0,
         "canonical_or_specific_url": "https://refero.design/",
-        "rights_status": "unresolved",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://refero.design/terms",
             "page_title": "Refero — UI/UX Design Inspiration for Your Next Project (https://refero.design/terms)",
             "retrieved_lines": 0
+          },
+          {
+            "url": "https://doc.refero.design/legal/terms-of-use",
+            "page_title": "directly retrieved official Refero terms",
+            "retrieved_lines": 182
           }
         ],
-        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "rights_finding": "Refero permits specified reference/inspiration and internal research uses but does not grant third-party rights; forbids unauthorized scraping, standalone dataset redistribution, competing service and model training/fine-tuning. Check clauses and plan limits before use.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://refero.design/",
@@ -2373,7 +2378,12 @@
           "retrieved_lines": 0,
           "observed_title": "Refero — UI/UX Design Inspiration for Your Next Project (https://refero.design/)",
           "observed_redirect": null,
-          "rights_review": null
+          "rights_review": {
+            "status": "official_terms_or_rights_evidence_reviewed",
+            "url": "https://doc.refero.design/legal/terms-of-use",
+            "method": "directly retrieved official Refero terms",
+            "finding": "Refero permits specified reference/inspiration and internal research uses but does not grant third-party rights; forbids unauthorized scraping, standalone dataset redistribution, competing service and model training/fine-tuning. Check clauses and plan limits before use."
+          }
         }
       }
     },
@@ -2657,11 +2667,11 @@
     "followup_report": "docs/inspiration/SOURCE_AUDIT_FOLLOWUP_2026-12-26.md",
     "current_summary": {
       "content_retrieved": 51,
-      "official_terms_or_rights_evidence_reviewed": 28,
+      "official_terms_or_rights_evidence_reviewed": 29,
       "partial_official_evidence": 23,
       "scoped_license_identified": 8,
       "minimal_or_empty": 7,
-      "unresolved": 5,
+      "unresolved": 4,
       "retrieval_error": 6
     }
   }
