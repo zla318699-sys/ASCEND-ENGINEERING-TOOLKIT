@@ -563,7 +563,7 @@
         "retrieved_title": "Duolingo (https://www.duolingo.com/)",
         "retrieved_lines": 1,
         "canonical_or_specific_url": "https://www.duolingo.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://api.duolingo.com/terms",
@@ -584,9 +584,14 @@
             "url": "https://www.duolingo.com/terms?wantsPlainInfo=1",
             "page_title": "official indexed terms excerpt; direct retrieval minimal",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://ios-api-cf.duolingo.com/terms",
+            "page_title": "official indexed terms excerpt; full direct rendering unavailable",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Indexed terms require respect for third-party copyright, trademarks and proprietary rights; app assets do not receive blanket reuse permission.",
+        "rights_finding": "Indexed terms identify designs, graphics, images, software and audio as Duolingo/licensor property and do not grant general rights to reproduce trademarks or logos. Verify current terms and exact asset before use.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.duolingo.com/",
@@ -610,6 +615,12 @@
           "content_type": "text/html; charset=UTF-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "rights_followup_latest": {
+          "url": "https://ios-api-cf.duolingo.com/terms",
+          "method": "official indexed terms excerpt; full direct rendering unavailable",
+          "finding": "Indexed terms identify designs, graphics, images, software and audio as Duolingo/licensor property and do not grant general rights to reproduce trademarks or logos. Verify current terms and exact asset before use.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -679,15 +690,20 @@
         "retrieved_title": "Gemini Notebook (https://notebooklm.google.com/ ; rewritten summary of https://notebook.google.com/)",
         "retrieved_lines": 21,
         "canonical_or_specific_url": "https://notebook.google.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://policies.google.com/terms",
             "page_title": "Google Terms of Service – Privacy & Terms – Google (https://policies.google.com/terms)",
             "retrieved_lines": 566
+          },
+          {
+            "url": "https://support.google.com/gemininotebook/answer/17004255?hl=en",
+            "page_title": "official product-specific terms and copyright help, retrieved",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Google general terms retain service IP; product-specific permission unverified.",
+        "rights_finding": "Google's Gemini Notebook help identifies applicable terms by account and says copyrighted material must not be shared without required rights. Product-generated output ownership and third-party source rights must be assessed separately; this is not a UI asset license.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://notebooklm.google.com/",
@@ -706,6 +722,12 @@
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "rights_followup_latest": {
+          "url": "https://support.google.com/gemininotebook/answer/17004255?hl=en",
+          "method": "official product-specific terms and copyright help, retrieved",
+          "finding": "Google's Gemini Notebook help identifies applicable terms by account and says copyrighted material must not be shared without required rights. Product-generated output ownership and third-party source rights must be assessed separately; this is not a UI asset license.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -949,7 +971,7 @@
         "retrieved_title": "Meet Khanmigo: Khan Academy's AI-powered teaching assistant & tutor (https://www.khanacademy.org/khan-labs ; rewritten summary of https://khanmigo.ai/)",
         "retrieved_lines": 176,
         "canonical_or_specific_url": "https://khanmigo.ai/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.khanacademy.org/about/tos",
@@ -970,9 +992,14 @@
             "url": "https://en.khanacademy.org/about/docs/khan-academy-terms-of-service",
             "page_title": "official indexed terms excerpt; direct retrieval empty",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://de.khanacademy.org/about/docs/khan-academy-terms-of-service?continue=%2Fv%2Fusing-the-quadratic-formula",
+            "page_title": "official indexed Khan Academy terms; rendering limited",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Indexed Khan Academy terms discuss evaluation services; Khanmigo-specific content and reuse permissions remain unverified.",
+        "rights_finding": "Indexed Khan Academy terms restrict downloading or distributing licensed educational content unless alternate terms apply and prohibit commercial exploitation absent prior written agreement. Individual content and Khanmigo-specific terms must be checked.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.khanacademy.org/khan-labs",
@@ -996,6 +1023,12 @@
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "rights_followup_latest": {
+          "url": "https://de.khanacademy.org/about/docs/khan-academy-terms-of-service?continue=%2Fv%2Fusing-the-quadratic-formula",
+          "method": "official indexed Khan Academy terms; rendering limited",
+          "finding": "Indexed Khan Academy terms restrict downloading or distributing licensed educational content unless alternate terms apply and prohibit commercial exploitation absent prior written agreement. Individual content and Khanmigo-specific terms must be checked.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -1530,15 +1563,20 @@
         "retrieved_title": "visionOS - Apple Developer (https://developer.apple.com/visionos/)",
         "retrieved_lines": 209,
         "canonical_or_specific_url": "https://developer.apple.com/visionos/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "scoped_license_identified",
         "legal_sources": [
           {
             "url": "https://developer.apple.com/support/terms/",
             "page_title": "Agreements and Guidelines - Support - Apple Developer (https://developer.apple.com/support/terms/)",
             "retrieved_lines": 439
+          },
+          {
+            "url": "https://developer.apple.com/support/downloads/terms/apple-design-resources/Apple-Design-Resources-License-20230621-English.pdf",
+            "page_title": "official Apple Design Resources license PDF dated 2023, directly retrieved",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Developer agreement index only; asset rights unresolved.",
+        "rights_finding": "This specific license limits covered Apple Design Resources to creating UI mockups for software running only on named Apple operating systems including visionOS. It is not permission to use those assets in ASCEND's web product. Verify current applicable license and exact resource.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://developer.apple.com/visionos/",
@@ -1557,6 +1595,12 @@
           "content_type": "text/html; charset=UTF-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "rights_followup_latest": {
+          "url": "https://developer.apple.com/support/downloads/terms/apple-design-resources/Apple-Design-Resources-License-20230621-English.pdf",
+          "method": "official Apple Design Resources license PDF dated 2023, directly retrieved",
+          "finding": "This specific license limits covered Apple Design Resources to creating UI mockups for software running only on named Apple operating systems including visionOS. It is not permission to use those assets in ASCEND's web product. Verify current applicable license and exact resource.",
+          "status": "scoped_license_identified"
         }
       }
     },
@@ -1833,7 +1877,7 @@
         "retrieved_title": "A shared brain for your team and agents | Notion (https://notion.so/ ; rewritten summary of https://www.notion.com/)",
         "retrieved_lines": 407,
         "canonical_or_specific_url": "https://www.notion.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.notion.com/terms",
@@ -1844,9 +1888,14 @@
             "url": "https://notion.notion.site/Terms-Conditions-4e1c5dd3e3de45dfa4a8ed60f1a43da0",
             "page_title": "official indexed Master Subscription Agreement; direct retrieval failed",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://www.notion.com/help/template-gallery-guidelines-and-terms",
+            "page_title": "official Notion Marketplace guidelines and terms, retrieved",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "The agreement distinguishes organization use and personal-use terms. Its scope does not establish rights to copy Notion UI or user templates.",
+        "rights_finding": "Creators retain rights in their template user content; Notion retains service functionality rights. Marketplace/template terms do not grant blanket rights to copy Notion's interface or any individual template.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://notion.so/",
@@ -1870,6 +1919,12 @@
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "rights_followup_latest": {
+          "url": "https://www.notion.com/help/template-gallery-guidelines-and-terms",
+          "method": "official Notion Marketplace guidelines and terms, retrieved",
+          "finding": "Creators retain rights in their template user content; Notion retains service functionality rights. Marketplace/template terms do not grant blanket rights to copy Notion's interface or any individual template.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -1891,7 +1946,7 @@
         "retrieved_title": "Craft — Productivity App for Notes, Tasks, and Docs (https://www.craft.do/)",
         "retrieved_lines": 839,
         "canonical_or_specific_url": "https://www.craft.do/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.craft.do/terms",
@@ -1902,9 +1957,14 @@
             "url": "https://www.craft.do/terms",
             "page_title": "official indexed service terms; direct retrieval minimal",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://www.craft.do/terms",
+            "page_title": "official indexed terms excerpt; direct response requires JavaScript",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Indexed terms govern the service and include feedback and user-content provisions. Full asset reuse rights remain unverified.",
+        "rights_finding": "Indexed Craft terms reserve service and non-user content rights to Craft. The full live terms could not be rendered by the retrieval tool, so confirm current wording and any specific resource license before reuse.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.craft.do/",
@@ -1928,6 +1988,12 @@
           "content_type": "text/html",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "rights_followup_latest": {
+          "url": "https://www.craft.do/terms",
+          "method": "official indexed terms excerpt; direct response requires JavaScript",
+          "finding": "Indexed Craft terms reserve service and non-user content rights to Craft. The full live terms could not be rendered by the retrieval tool, so confirm current wording and any specific resource license before reuse.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -2285,15 +2351,20 @@
         "retrieved_title": "Perplexity (https://www.perplexity.ai/)",
         "retrieved_lines": 1,
         "canonical_or_specific_url": "https://www.perplexity.ai/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
             "page_title": "Perplexity Terms of Service (https://www.perplexity.ai/en-GB/hub/legal/terms-of-service)",
             "retrieved_lines": 330
+          },
+          {
+            "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+            "page_title": "official terms retrieved by web service; direct automated GET received 403",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Terms prohibit infringing third-party IP.",
+        "rights_finding": "Terms grant limited access/display rights and restrict copying and use of service marks or images, subject to stated exceptions, law and written permission. Do not assume rights to reproduce the interface or output from third parties.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.perplexity.ai/",
@@ -2312,6 +2383,12 @@
           "content_type": null,
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 403; request refused; not evidence that site is broken"
+        },
+        "rights_followup_latest": {
+          "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+          "method": "official terms retrieved by web service; direct automated GET received 403",
+          "finding": "Terms grant limited access/display rights and restrict copying and use of service marks or images, subject to stated exceptions, law and written permission. Do not assume rights to reproduce the interface or output from third parties.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -2603,15 +2680,20 @@
         "retrieved_title": "Learn to Code in Python, JavaScript, HTML, CSS, & more | Mimo (https://mimo.org/)",
         "retrieved_lines": 1128,
         "canonical_or_specific_url": "https://mimo.org/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://mimo.org/terms",
             "page_title": "Learn more about Mimo's Terms of Service (https://mimo.org/terms)",
             "retrieved_lines": 247
+          },
+          {
+            "url": "https://mimo.org/terms",
+            "page_title": "official terms directly retrieved, section 3",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "rights_finding": "Terms reserve service learning material, designs, graphics and software to Mimo or licensors; copying and distributing material beyond the stated service-use license requires prior written consent. Marks are separately reserved.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://mimo.org/",
@@ -2630,6 +2712,12 @@
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "rights_followup_latest": {
+          "url": "https://mimo.org/terms",
+          "method": "official terms directly retrieved, section 3",
+          "finding": "Terms reserve service learning material, designs, graphics and software to Mimo or licensors; copying and distributing material beyond the stated service-use license requires prior written consent. Marks are separately reserved.",
+          "status": "official_terms_or_rights_evidence_reviewed"
         }
       }
     },
@@ -3404,11 +3492,12 @@
     "reference_count": 64,
     "followup_report": "docs/inspiration/SOURCE_AUDIT_FOLLOWUP_2026-12-26.md",
     "current_summary": {
-      "official_terms_or_rights_evidence_reviewed": 41,
-      "partial_official_evidence": 13,
-      "scoped_license_identified": 8,
+      "official_terms_or_rights_evidence_reviewed": 48,
+      "partial_official_evidence": 5,
+      "scoped_license_identified": 9,
       "unresolved": 2
     },
-    "direct_http_report": "docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md"
+    "direct_http_report": "docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md",
+    "last_rights_review": "2026-12-26"
   }
 }
