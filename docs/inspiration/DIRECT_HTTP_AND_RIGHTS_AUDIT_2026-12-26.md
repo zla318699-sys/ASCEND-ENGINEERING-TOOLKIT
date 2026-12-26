@@ -246,15 +246,38 @@ Results: 60 HTTP 200, one HTTP 202 (Dribbble), three HTTP 403 (Moodle, Perplexit
 
 LifeAt's terms navigation returned HTTP 429 in the cloud browser; its terms remain unresolved. No access control or challenge was bypassed.
 
+## Final outstanding-reference review
+
+### Arc — historical official evidence
+
+- Source: https://start.arc.net/terms-of-use — official indexed terms effective 2023-03-16; the live URL redirects to Arc's farewell page.
+- Finding: Indexed terms require users to respect copyright notices and obtain the owner's permission for use of content owned by others, subject to their stated terms. The old terms' current applicability is not verified. Arc remains a historical inspiration reference, not a dependency.
+
+### RemNote — partial
+
+- Official source: https://help.remnote.com/en/articles/8766549-can-i-sell-content-i-ve-created-in-remnote
+- Finding: Official help discusses publicly shared user-generated content and copyright complaints. Earlier service terms paths returned HTTP 404. Full service terms and permissions to reuse platform assets remain unverified. The RemNote forum terms apply to the forum only and are not a substitute.
+
+### Focus To-Do — partial
+
+- Official sources: https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213 and https://www.focustodo.cn/privacy
+- Finding: App Store listing identifies the developer and notes the Pomodoro trademark owner. The privacy policy is not a content reuse license. Developer service and asset terms remain unverified.
+
+### LifeAt and Recent (formerly Godly) — unresolved
+
+- LifeAt's official terms URL https://lifeat.io/terms did not yield substantive terms in the direct GET and the prior cloud-browser navigation returned HTTP 429. No access controls or rate limits were bypassed.
+- The official Recent info page https://recent.design/info confirms the successor identity, but no authoritative license for its gallery or displayed assets was located.
+- For both, do not copy or ingest gallery images, branding, media or designs unless rights are independently established.
+
 ## Rights review status
 
-- official_terms_or_rights_evidence_reviewed: 50
-- partial_official_evidence: 3
+- official_terms_or_rights_evidence_reviewed: 51
+- partial_official_evidence: 2
 - scoped_license_identified: 9
 - unresolved: 2
 
 Partial and unresolved categories identify evidence gaps; see the registry for each reference. The categories do not grant permission to copy an interface, trademark, screenshot, media, code or user content. Source terms can change; verify the exact rights and version of any asset before reuse. Original ASCEND design only. No implicit authorization to ingest material into an AI pipeline.
 
-Remaining: resolve each partial entry's specific asset rights and the two unresolved rights assessments (LifeAt and Godly/Recent); verify whether later Structured terms apply and consult the original German text as needed. Review 403 and 202 results in a normal browser where appropriate, without bypassing restrictions; verify behavior beyond the HTTP response. This audit does not certify legal compliance or paid/free plan availability.
+Remaining: resolve RemNote and Focus To-Do service terms and each partial entry's specific asset rights and the two unresolved rights assessments (LifeAt and Godly/Recent); verify whether later Structured terms apply and consult the original German text as needed. Review 403 and 202 results in a normal browser where appropriate, without bypassing restrictions; verify behavior beyond the HTTP response. This audit does not certify legal compliance or paid/free plan availability.
 
 The earlier [retrieval audit](SOURCE_AUDIT_2026-12-26.md) and [follow-up](SOURCE_AUDIT_FOLLOWUP_2026-12-26.md) are preserved as historical snapshots; this report supersedes their incomplete HTTP testing status.
