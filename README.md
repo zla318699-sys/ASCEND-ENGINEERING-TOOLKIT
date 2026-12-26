@@ -48,3 +48,7 @@ git submodule update --init external/astryx
 ```
 
 Do not run `--recursive` or initialize all 37 upstream references automatically. The toolkit is intended to stay lightweight.
+
+## ASCEND Inspiration Analysis Library
+
+- [Original reference analysis, 54 applications + 10 design sources](docs/inspiration-analysis/README.md): public documentary evidence, 22 screen opportunities, evidence limits, rights safeguards, library and skill mapping and proposed acceptance tests. No app change or installed tooling implied.

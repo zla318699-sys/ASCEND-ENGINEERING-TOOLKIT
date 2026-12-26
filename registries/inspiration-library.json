@@ -3572,4 +3572,659 @@
       "provider_outreach": "Not requested; inquiry drafts are historical and unsent."
     }
   }
+,
+  "analysis_2026_12_26": {
+    "review_date": "2026-12-26",
+    "base_commit": "a6924023a790fdd8e05355363321404aeab6e492",
+    "index": "docs/inspiration-analysis/README.md",
+    "application_count": 54,
+    "design_source_count": 10,
+    "landing_documentary_count": 53,
+    "official_fallback_count": 11,
+    "live_application_tests": 0,
+    "visual_motion_measurements": 0,
+    "scope": "Public documentary evidence only, not tested functionality or copy permission. Preserve original registry names, URLs and verification.",
+    "entries": [
+      {
+        "kind": "application",
+        "registry_index": 1,
+        "original_url": "https://www.headspace.com/",
+        "name": "Headspace",
+        "analysis_path": "docs/inspiration-analysis/applications/01-headspace.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 2,
+        "original_url": "https://endel.io/",
+        "name": "Endel",
+        "analysis_path": "docs/inspiration-analysis/applications/02-endel.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 3,
+        "original_url": "https://www.apple.com/apple-fitness-plus/",
+        "name": "Apple Fitness+",
+        "analysis_path": "docs/inspiration-analysis/applications/03-apple-fitness-plus.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 4,
+        "original_url": "https://culturedcode.com/things/",
+        "name": "Things 3",
+        "analysis_path": "docs/inspiration-analysis/applications/04-things-3.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 5,
+        "original_url": "https://linear.app/",
+        "name": "Linear",
+        "analysis_path": "docs/inspiration-analysis/applications/05-linear.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 6,
+        "original_url": "https://finchcare.com/",
+        "name": "Finch",
+        "analysis_path": "docs/inspiration-analysis/applications/06-finch.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 7,
+        "original_url": "https://brilliant.org/",
+        "name": "Brilliant",
+        "analysis_path": "docs/inspiration-analysis/applications/07-brilliant.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 8,
+        "original_url": "https://www.labster.com/",
+        "name": "Labster",
+        "analysis_path": "docs/inspiration-analysis/applications/08-labster.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 9,
+        "original_url": "https://phet.colorado.edu/",
+        "name": "PhET",
+        "analysis_path": "docs/inspiration-analysis/applications/09-phet.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 10,
+        "original_url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US",
+        "name": "Cisco Packet Tracer",
+        "analysis_path": "docs/inspiration-analysis/applications/10-cisco-packet-tracer.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 11,
+        "original_url": "https://www.duolingo.com/",
+        "name": "Duolingo",
+        "analysis_path": "docs/inspiration-analysis/applications/11-duolingo.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 12,
+        "original_url": "https://3d4medical.com/",
+        "name": "Complete Anatomy",
+        "analysis_path": "docs/inspiration-analysis/applications/12-complete-anatomy.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 13,
+        "original_url": "https://notebook.google.com/",
+        "name": "NotebookLM",
+        "analysis_path": "docs/inspiration-analysis/applications/13-notebooklm.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 14,
+        "original_url": "https://www.studyfetch.com/",
+        "name": "StudyFetch",
+        "analysis_path": "docs/inspiration-analysis/applications/14-studyfetch.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 15,
+        "original_url": "https://www.remnote.com/",
+        "name": "RemNote",
+        "analysis_path": "docs/inspiration-analysis/applications/15-remnote.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 16,
+        "original_url": "https://gizmo.ai/",
+        "name": "Gizmo",
+        "analysis_path": "docs/inspiration-analysis/applications/16-gizmo.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 17,
+        "original_url": "https://knowt.com/",
+        "name": "Knowt",
+        "analysis_path": "docs/inspiration-analysis/applications/17-knowt.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 18,
+        "original_url": "https://khanmigo.ai/",
+        "name": "Khanmigo",
+        "analysis_path": "docs/inspiration-analysis/applications/18-khanmigo.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 19,
+        "original_url": "https://obsidian.md/",
+        "name": "Obsidian",
+        "analysis_path": "docs/inspiration-analysis/applications/19-obsidian.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 20,
+        "original_url": "https://heptabase.com/",
+        "name": "Heptabase",
+        "analysis_path": "docs/inspiration-analysis/applications/20-heptabase.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 21,
+        "original_url": "https://allume.com/",
+        "name": "Muse",
+        "analysis_path": "docs/inspiration-analysis/applications/21-muse.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 22,
+        "original_url": "https://milanote.com/",
+        "name": "Milanote",
+        "analysis_path": "docs/inspiration-analysis/applications/22-milanote.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 23,
+        "original_url": "https://apps.ankiweb.net/",
+        "name": "Anki",
+        "analysis_path": "docs/inspiration-analysis/applications/23-anki.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 24,
+        "original_url": "https://structured.app/",
+        "name": "Structured",
+        "analysis_path": "docs/inspiration-analysis/applications/24-structured.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 25,
+        "original_url": "https://www.sunsama.com/",
+        "name": "Sunsama",
+        "analysis_path": "docs/inspiration-analysis/applications/25-sunsama.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 26,
+        "original_url": "https://www.forestapp.cc/",
+        "name": "Forest",
+        "analysis_path": "docs/inspiration-analysis/applications/26-forest.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 27,
+        "original_url": "https://www.usemotion.com/",
+        "name": "Motion (planner)",
+        "analysis_path": "docs/inspiration-analysis/applications/27-motion-planner.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 28,
+        "original_url": "https://lifeat.io/",
+        "name": "LifeAt",
+        "analysis_path": "docs/inspiration-analysis/applications/28-lifeat.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 29,
+        "original_url": "https://developer.apple.com/visionos/",
+        "name": "visionOS",
+        "analysis_path": "docs/inspiration-analysis/applications/29-visionos.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 30,
+        "original_url": "https://spline.design/",
+        "name": "Spline",
+        "analysis_path": "docs/inspiration-analysis/applications/30-spline.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 31,
+        "original_url": "https://rive.app/",
+        "name": "Rive",
+        "analysis_path": "docs/inspiration-analysis/applications/31-rive.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 32,
+        "original_url": "https://www.monumentvalleygame.com/",
+        "name": "Monument Valley",
+        "analysis_path": "docs/inspiration-analysis/applications/32-monument-valley.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 33,
+        "original_url": "https://www.townscapergame.com/",
+        "name": "Townscaper",
+        "analysis_path": "docs/inspiration-analysis/applications/33-townscaper.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 34,
+        "original_url": "https://rooms.xyz/",
+        "name": "Rooms",
+        "analysis_path": "docs/inspiration-analysis/applications/34-rooms.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 35,
+        "original_url": "https://www.notion.com/",
+        "name": "Notion",
+        "analysis_path": "docs/inspiration-analysis/applications/35-notion.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 36,
+        "original_url": "https://www.craft.do/",
+        "name": "Craft",
+        "analysis_path": "docs/inspiration-analysis/applications/36-craft.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 37,
+        "original_url": "https://readwise.io/read",
+        "name": "Readwise Reader",
+        "analysis_path": "docs/inspiration-analysis/applications/37-readwise-reader.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 38,
+        "original_url": "https://www.goodnotes.com/",
+        "name": "Goodnotes",
+        "analysis_path": "docs/inspiration-analysis/applications/38-goodnotes.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 39,
+        "original_url": "https://quizlet.com/",
+        "name": "Quizlet",
+        "analysis_path": "docs/inspiration-analysis/applications/39-quizlet.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 40,
+        "original_url": "https://kahoot.com/",
+        "name": "Kahoot",
+        "analysis_path": "docs/inspiration-analysis/applications/40-kahoot.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 41,
+        "original_url": "https://wayground.com/",
+        "name": "Wayground",
+        "analysis_path": "docs/inspiration-analysis/applications/41-wayground.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 42,
+        "original_url": "https://moodle.org/",
+        "name": "Moodle",
+        "analysis_path": "docs/inspiration-analysis/applications/42-moodle.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 43,
+        "original_url": "https://www.perplexity.ai/",
+        "name": "Perplexity",
+        "analysis_path": "docs/inspiration-analysis/applications/43-perplexity.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 44,
+        "original_url": "https://chatgpt.com/",
+        "name": "ChatGPT",
+        "analysis_path": "docs/inspiration-analysis/applications/44-chatgpt.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 45,
+        "original_url": "https://www.calm.com/",
+        "name": "Calm",
+        "analysis_path": "docs/inspiration-analysis/applications/45-calm.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 46,
+        "original_url": "https://www.getstoic.com/",
+        "name": "Stoic",
+        "analysis_path": "docs/inspiration-analysis/applications/46-stoic.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 47,
+        "original_url": "https://arc.net/",
+        "name": "Arc",
+        "analysis_path": "docs/inspiration-analysis/applications/47-arc.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 48,
+        "original_url": "https://www.raycast.com/",
+        "name": "Raycast",
+        "analysis_path": "docs/inspiration-analysis/applications/48-raycast.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 49,
+        "original_url": "https://mimo.org/",
+        "name": "Mimo",
+        "analysis_path": "docs/inspiration-analysis/applications/49-mimo.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 50,
+        "original_url": "https://www.figma.com/",
+        "name": "Figma",
+        "analysis_path": "docs/inspiration-analysis/applications/50-figma.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 51,
+        "original_url": "https://lottiefiles.com/",
+        "name": "LottieFiles",
+        "analysis_path": "docs/inspiration-analysis/applications/51-lottiefiles.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 52,
+        "original_url": "https://habitica.com/",
+        "name": "Habitica",
+        "analysis_path": "docs/inspiration-analysis/applications/52-habitica.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 53,
+        "original_url": "https://www.focustodo.cn/",
+        "name": "Focus To-Do",
+        "analysis_path": "docs/inspiration-analysis/applications/53-focus-to-do.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "application",
+        "registry_index": 54,
+        "original_url": "https://www.todoist.com/",
+        "name": "Todoist",
+        "analysis_path": "docs/inspiration-analysis/applications/54-todoist.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 1,
+        "original_url": "https://mobbin.com/",
+        "name": "Mobbin",
+        "analysis_path": "docs/inspiration-analysis/design-sources/01-mobbin.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 2,
+        "original_url": "https://www.awwwards.com/",
+        "name": "Awwwards",
+        "analysis_path": "docs/inspiration-analysis/design-sources/02-awwwards.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 3,
+        "original_url": "https://refero.design/",
+        "name": "Refero",
+        "analysis_path": "docs/inspiration-analysis/design-sources/03-refero.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 4,
+        "original_url": "https://recent.design/",
+        "name": "Recent",
+        "analysis_path": "docs/inspiration-analysis/design-sources/04-recent.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 5,
+        "original_url": "https://land-book.com/",
+        "name": "Land-book",
+        "analysis_path": "docs/inspiration-analysis/design-sources/05-land-book.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 6,
+        "original_url": "https://dribbble.com/",
+        "name": "Dribbble",
+        "analysis_path": "docs/inspiration-analysis/design-sources/06-dribbble.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 7,
+        "original_url": "https://www.behance.net/",
+        "name": "Behance",
+        "analysis_path": "docs/inspiration-analysis/design-sources/07-behance.md",
+        "public_evidence": "official-fallback",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 8,
+        "original_url": "https://ui.aceternity.com/",
+        "name": "Aceternity UI",
+        "analysis_path": "docs/inspiration-analysis/design-sources/08-aceternity-ui.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 9,
+        "original_url": "https://magicui.design/",
+        "name": "Magic UI",
+        "analysis_path": "docs/inspiration-analysis/design-sources/09-magic-ui.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      },
+      {
+        "kind": "design_source",
+        "registry_index": 10,
+        "original_url": "https://21st.dev/",
+        "name": "21st.dev",
+        "analysis_path": "docs/inspiration-analysis/design-sources/10-21st-dev.md",
+        "public_evidence": "landing",
+        "runtime": "UNVERIFIED",
+        "rights_classification": "unchanged"
+      }
+    ]
+  }
 }

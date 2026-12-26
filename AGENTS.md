@@ -12,3 +12,4 @@
 10. GitHub repo stays private until approved otherwise.
 11. For design research, consult docs/inspiration/README.md and registries/inspiration-library.json; treat screen mappings as proposals, not tested app behavior.
 12. Preserve original references and rights findings. Inspiration does not grant permission to reproduce proprietary interfaces or assets; verify individual licenses before reuse, including the four documented exceptions.
+13. Read [ASCEND Inspiration Analysis Library](docs/inspiration-analysis/README.md) for screen-specific evidence and original proposals. Distinguish public documentary evidence from tested runtime; respect all application/design-source rights, including no AI ingestion of restricted third-party galleries or copied assets. Select only justified, verified, free dependencies; preserve the current app and obtain separate implementation/release approval.

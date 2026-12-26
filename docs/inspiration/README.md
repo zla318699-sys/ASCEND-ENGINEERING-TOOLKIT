@@ -44,3 +44,7 @@ The owner chose to complete this review without waiting for provider replies. Re
 
 ## Global acceptance gates
 ADE owns tokens and motion; Figma owns layout/flows. Botanical Luxury default; six palettes and nine style previews. Arabic RTL and English LTR; 320–1440px responsive, no horizontal overflow; WCAG AA contrast, keyboard access, reduced motion. Motion 110–240ms typical, pause/replay educational motion; lazy 3D and static fallback. Verify no idle render and no regression in measured bundle; initial JS target 180KB gzip subject to baseline and approval. Free-only, source-grounded learning, no fabricated stats, isolated demo, tenant isolation. Run Vitest, Pytest, Playwright, axe-core and record actual outputs; measure mobile PWA and low-RAM performance. Preserve existing architecture and approval gates. No deployment or merge without owner approval.
+
+## Comparative research extension
+
+See [ASCEND Inspiration Analysis Library](../inspiration-analysis/README.md) for 64 individual documentary analyses, exact evidence/limitations, the expanded [22 screen matrix](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md), and original, unimplemented proposals. This supplements the prior rows and rights audit without replacing them.
