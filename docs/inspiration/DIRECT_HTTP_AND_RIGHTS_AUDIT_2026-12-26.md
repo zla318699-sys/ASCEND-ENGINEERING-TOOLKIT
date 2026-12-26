@@ -282,6 +282,10 @@ These entries remain reference-only. No permission requests were sent, and no sc
 | LifeAt | Official terms link returned HTTP 200 without substantive text to the non-interactive client; prior cloud-browser navigation returned HTTP 429. | Obtain the actual currently applicable terms through an authorized normal access route or directly from the provider; do not circumvent access restrictions. | https://lifeat.io/terms |
 | Recent (formerly Godly) | Official Recent page identifies its role as successor to Godly. | Obtain gallery terms and individual creator rights for any specific resource; the identity/redirect alone does not convey reuse rights. | https://recent.design/info and the original creator's own asset page. |
 
+## Review closure — accepted exceptions
+
+The owner requested proceeding without waiting for provider responses. This review is complete within that scope, with four documented exceptions: RemNote and Focus To-Do remain partial; LifeAt and Recent remain unresolved. These are evidence limitations, not rights clearances. The four references remain reference-only, and their assets must not be copied or incorporated without separately verified rights. Inquiry drafts are preserved as historical unsent material; no outreach is pending as a prerequisite to closing this review. The 202 and 403 results remain recorded as client-specific HTTP outcomes; they do not prove a site is broken or its functionality works.
+
 ## Rights review status
 
 - official_terms_or_rights_evidence_reviewed: 51
@@ -291,6 +295,6 @@ These entries remain reference-only. No permission requests were sent, and no sc
 
 Partial and unresolved categories identify evidence gaps; see the registry for each reference. The categories do not grant permission to copy an interface, trademark, screenshot, media, code or user content. Source terms can change; verify the exact rights and version of any asset before reuse. Original ASCEND design only. No implicit authorization to ingest material into an AI pipeline.
 
-Remaining: resolve RemNote and Focus To-Do service terms and each partial entry's specific asset rights and the two unresolved rights assessments (LifeAt and Godly/Recent); verify whether later Structured terms apply and consult the original German text as needed. Review 403 and 202 results in a normal browser where appropriate, without bypassing restrictions; verify behavior beyond the HTTP response. This audit does not certify legal compliance or paid/free plan availability.
+If a specific asset is proposed for reuse later, first verify its current license, rights holder and intended use; no such reuse is approved here. The owner chose not to wait for providers to resolve the four gaps. The 202 and 403 responses and Structured terms version remain limitations, not release clearances. This audit does not certify legal compliance or paid/free plan availability.
 
 The earlier [retrieval audit](SOURCE_AUDIT_2026-12-26.md) and [follow-up](SOURCE_AUDIT_FOLLOWUP_2026-12-26.md) are preserved as historical snapshots; this report supersedes their incomplete HTTP testing status.
