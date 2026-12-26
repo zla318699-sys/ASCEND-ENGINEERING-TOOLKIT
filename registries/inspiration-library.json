@@ -3556,6 +3556,20 @@
     },
     "direct_http_report": "docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md",
     "last_rights_review": "2026-12-26",
-    "inquiry_drafts": "docs/inspiration/RIGHTS_INQUIRY_DRAFTS.md"
+    "inquiry_drafts": "docs/inspiration/RIGHTS_INQUIRY_DRAFTS.md",
+    "closure": {
+      "status": "review_complete_with_documented_exceptions",
+      "decision_date": "2026-12-26",
+      "decision": "Owner requested proceeding without waiting for provider replies.",
+      "exceptions": [
+        "RemNote: partial official evidence",
+        "Focus To-Do: partial official evidence",
+        "LifeAt: unresolved",
+        "Recent (formerly Godly): unresolved"
+      ],
+      "usage": "Reference only; no reuse of assets or copying proprietary interfaces without asset-specific clearance.",
+      "http_note": "64 GET requests; 60 HTTP 200, 1 HTTP 202, 3 HTTP 403; content and functionality not fully verified.",
+      "provider_outreach": "Not requested; inquiry drafts are historical and unsent."
+    }
   }
 }
