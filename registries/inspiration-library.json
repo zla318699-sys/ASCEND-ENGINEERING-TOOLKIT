@@ -865,6 +865,11 @@
               "note": "Official help on user content only; not a replacement for full service terms."
             }
           ]
+        },
+        "latest_audit": {
+          "source": "https://help.remnote.com/en/articles/8766549-can-i-sell-content-i-ve-created-in-remnote",
+          "retrieval": "official help directly retrieved; service terms endpoint returned 404",
+          "finding": "Official help addresses publicly shared user-created content and copyright complaints; this does not establish license terms for the interface or privately shared content. Full service terms remain unverified."
         }
       }
     },
@@ -2593,7 +2598,7 @@
         "retrieved_title": "Thank you for using Arc (https://arc.net/)",
         "retrieved_lines": 481,
         "canonical_or_specific_url": "https://arc.net/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://arc.net/terms",
@@ -2604,9 +2609,14 @@
             "url": "https://start.arc.net/terms-of-use",
             "page_title": "Thank you for using Arc (https://start.arc.net/terms-of-use ; rewritten summary of https://arc.net/)",
             "retrieved_lines": 481
+          },
+          {
+            "url": "https://start.arc.net/terms-of-use",
+            "page_title": "Official 2023 terms available in search index; live URL now redirects",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Arc farewell homepage; historic reference; terms redirect to homepage.",
+        "rights_finding": "The Browser Company's official March 16, 2023 terms remain available as an indexed historical excerpt: users must respect copyright notices and cannot exploit others' content without authorization. The live legacy terms URL redirects to Arc's farewell page; the current applicability of the old terms is unverified, and Arc is a historical reference.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://arc.net/",
@@ -2633,6 +2643,11 @@
               "note": "Observed for this automated client; preserved as historical evidence."
             }
           ]
+        },
+        "latest_audit": {
+          "source": "https://start.arc.net/terms-of-use",
+          "retrieval": "official search index, historical 2023 text; live URL redirects",
+          "finding": "The Browser Company's official March 16, 2023 terms remain available as an indexed historical excerpt: users must respect copyright notices and cannot exploit others' content without authorization. The live legacy terms URL redirects to Arc's farewell page; the current applicability of the old terms is unverified, and Arc is a historical reference."
         }
       }
     },
@@ -2931,6 +2946,11 @@
             "url": "https://www.focustodo.cn/privacy",
             "page_title": "Privacy Policy (https://www.focustodo.cn/privacy)",
             "retrieved_lines": 124
+          },
+          {
+            "url": "https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213",
+            "page_title": "Official App Store listing, trademark attribution; full service terms not verified",
+            "retrieved_lines": null
           }
         ],
         "rights_finding": "Privacy policy only, not a reuse license.",
@@ -2952,6 +2972,11 @@
           "content_type": "text/html;charset=UTF-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
           "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+        },
+        "latest_audit": {
+          "source": "https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213",
+          "retrieval": "official App Store listing",
+          "finding": "The listing identifies the developer and notes the Pomodoro trademark belongs to Francesco Cirillo; it does not provide a blanket content or interface reuse license. Developer terms remain unverified."
         }
       }
     },
@@ -3514,9 +3539,9 @@
     "reference_count": 64,
     "followup_report": "docs/inspiration/SOURCE_AUDIT_FOLLOWUP_2026-12-26.md",
     "current_summary": {
-      "official_terms_or_rights_evidence_reviewed": 50,
+      "official_terms_or_rights_evidence_reviewed": 51,
       "scoped_license_identified": 9,
-      "partial_official_evidence": 3,
+      "partial_official_evidence": 2,
       "unresolved": 2
     },
     "direct_http_report": "docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md",
