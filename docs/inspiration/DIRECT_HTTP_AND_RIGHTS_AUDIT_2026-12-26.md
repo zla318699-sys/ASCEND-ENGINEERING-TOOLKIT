@@ -163,6 +163,14 @@ Results: 60 HTTP 200, one HTTP 202 (Dribbble), three HTTP 403 (Moodle, Perplexit
 - Source: https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance (direct GET HTTP 200).
 - Finding: Official copyright guidance covers rights in work posted by creators. Assess the individual creator's explicit license or obtain permission.
 
+## Legal-link corrections and limits
+
+- Finch: the prior guessed legal path https://finchcare.com/terms returned HTTP 404. The official homepage points to https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e; its terms text has not been verified.
+- RemNote: https://www.remnote.com/terms and the homepage-linked https://www.remnote.com/terms_of_service returned HTTP 404 to this client. [Official content guidance](https://help.remnote.com/en/articles/8766549-can-i-sell-content-i-ve-created-in-remnote) was available but is not equivalent to the full service terms. Do not infer asset permissions.
+- Arc: https://arc.net/terms returned HTTP 404 to this client; the prior terms endpoint redirected to Arc's homepage in earlier retrieval. Arc remains a historical reference.
+- Structured: its official homepage points to https://strct.app/tos, which returned HTTP 200 after redirecting to a Notion page. The legal text did not appear in the non-interactive response.
+- LifeAt: its homepage confirms https://lifeat.io/terms as its terms link, but the GET returned no substantive terms text. Do not confuse a 200 response with a rights review.
+
 ## Rights review status
 
 - official_terms_or_rights_evidence_reviewed: 41
