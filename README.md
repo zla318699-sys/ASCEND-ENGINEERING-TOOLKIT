@@ -19,6 +19,12 @@
 - `docs/TOOLCHAIN_AUDIT.md`: what of all this was really available, called and proven on 2026-12-23. The same facts are in the `audit` part of each registry entry.
 - `scripts/verify.py`: checks the registries, the agents and the absence of secrets with Python alone (read-only).
 
+## ASCEND Inspiration Library
+
+The [Inspiration Library](docs/inspiration/README.md) catalogs 54 product references and 10 design sources, with screen-to-reference mappings and proposed acceptance criteria. The machine-readable [registry](registries/inspiration-library.json) preserves original URLs, source checks, rights findings, and documented exceptions. See the [direct HTTP and rights audit](docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md) for evidence and limitations.
+
+Use the catalog for design research and original ASCEND work; it does not grant rights to copy proprietary interfaces, screenshots, branding, code, audio, or other assets. The owner accepted four unresolved or partial rights reviews as reference-only exceptions. Verify the exact asset and license before any reuse. Technical tools referenced by the library are candidates, not automatically installed or merged.
+
 ## Workflow
 Run `powershell -File scripts/verify.ps1` to validate registry JSON and file presence (read-only). Where there is no PowerShell, `python3 scripts/verify.py` does the same and also refuses an entry that claims to be used without evidence. `scripts/install.ps1` defaults to dry-run and never installs network dependencies. For actual deployment, review each catalog item, licenses and official instructions separately.
 
