@@ -318,7 +318,21 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "legal_link_checks": [
+            {
+              "url": "https://finchcare.com/terms",
+              "status": 404,
+              "method": "GET",
+              "note": "Observed for this automated client; preserved as historical evidence."
+            },
+            {
+              "url": "https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e",
+              "status": null,
+              "method": "link found on official homepage",
+              "note": "Contents not yet verified."
+            }
+          ]
         }
       }
     },
@@ -797,7 +811,27 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "legal_link_checks": [
+            {
+              "url": "https://www.remnote.com/terms",
+              "status": 404,
+              "method": "GET",
+              "note": "Observed for this automated client; preserved as historical evidence."
+            },
+            {
+              "url": "https://www.remnote.com/terms_of_service",
+              "status": 404,
+              "method": "GET",
+              "note": "Observed for this automated client; preserved as historical evidence."
+            },
+            {
+              "url": "https://help.remnote.com/en/articles/8766549-can-i-sell-content-i-ve-created-in-remnote",
+              "status": 200,
+              "method": "GET",
+              "note": "Official help on user content only; not a replacement for full service terms."
+            }
+          ]
         }
       }
     },
@@ -2491,7 +2525,15 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "legal_link_checks": [
+            {
+              "url": "https://arc.net/terms",
+              "status": 404,
+              "method": "GET",
+              "note": "Observed for this automated client; preserved as historical evidence."
+            }
+          ]
         }
       }
     },
