@@ -9,7 +9,8 @@
 - `registries/skills.json`: 15 candidate skills; host-specific installation required.
 - `registries/plugins.json`: 9 plugin references, never copied access tokens.
 - `registries/mcp-servers.json`: 11 MCP references (disabled until individually configured).
-- `design-tokens/palettes.json`: six user-supplied palette systems.
+- `design-tokens/palettes.json`: six original user-supplied palette systems (unchanged).
+- [Owner Color Reference Library](docs/OWNER_COLOR_REFERENCE_LIBRARY.md): 33 source references (32 additional candidates), HEX values in [JSON](design-tokens/owner-color-references-2026-12-26.json) and [offline swatch preview](design-preview/owner-color-references.html). Reference-only for a future explicitly authorized redesign, not app implementation.
 - `design-preview/index.html`: interactive standalone **concept**, not application runtime.
 - `docs/VIDEO_DESIGN_NOTES.md`: analysis of six uploaded inspiration videos.
 - `docs/MASTER_BUILD_PLAN.md`: sequential phase/task blueprint.
