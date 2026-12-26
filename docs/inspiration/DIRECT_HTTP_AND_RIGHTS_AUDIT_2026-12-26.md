@@ -271,6 +271,8 @@ LifeAt's terms navigation returned HTTP 429 in the cloud browser; its terms rema
 
 ## Outstanding items — concrete resolution paths
 
+Prepared [provider inquiry drafts](RIGHTS_INQUIRY_DRAFTS.md) identify exact remaining questions and verified contact channels where available. Nothing has been sent. Apple's [Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies conditionally when no custom EULA is provided; its applicability to Focus To-Do and any individual asset reuse are not established.
+
 These entries remain reference-only. No permission requests were sent, and no screenshot, asset or proprietary interface reuse is authorized by this record.
 
 | Reference | Evidence found | What is still needed | Next verification source |
