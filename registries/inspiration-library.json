@@ -11,8 +11,27 @@
       "screens": "Today, Settings, Break",
       "tools": "Motion; Storybook",
       "skills": "ascend-design-system; figma-generate-design",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.headspace.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Mental Health App for Meditation & Sleep - Headspace (https://www.headspace.com/)",
+        "retrieved_lines": 392,
+        "canonical_or_specific_url": "https://www.headspace.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.headspace.com/terms-and-conditions",
+            "page_title": "Headspace Terms & Conditions (https://www.headspace.com/terms-and-conditions)",
+            "retrieved_lines": 542
+          }
+        ],
+        "rights_finding": "Personal noncommercial use license; no design/audio reuse.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Endel",
@@ -22,8 +41,27 @@
       "screens": "Today, Settings, Break",
       "tools": "Motion; Storybook",
       "skills": "ascend-design-system; figma-generate-design",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://endel.io/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Endel - Focus, Relax and Sleep (https://endel.io/)",
+        "retrieved_lines": 316,
+        "canonical_or_specific_url": "https://endel.io/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://endel.io/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Apple Fitness+",
@@ -33,8 +71,27 @@
       "screens": "Today, Settings, Break",
       "tools": "Motion; Storybook",
       "skills": "ascend-design-system; figma-generate-design",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.apple.com/apple-fitness-plus/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Apple Fitness+ - Apple (https://www.apple.com/apple-fitness-plus/)",
+        "retrieved_lines": 381,
+        "canonical_or_specific_url": "https://www.apple.com/apple-fitness-plus/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
+            "page_title": "Legal - Apple Media Services - Apple (https://www.apple.com/legal/internet-services/itunes/us/terms.html)",
+            "retrieved_lines": 374
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Things 3",
@@ -44,8 +101,27 @@
       "screens": "Today, Settings, Break",
       "tools": "Motion; Storybook",
       "skills": "ascend-design-system; figma-generate-design",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://culturedcode.com/things/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Things - To-Do List App for Mac & iOS (https://culturedcode.com/things/)",
+        "retrieved_lines": 151,
+        "canonical_or_specific_url": "https://culturedcode.com/things/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://culturedcode.com/terms/",
+            "page_title": "Things Cloud Terms of Service - Cultured Code (https://culturedcode.com/terms/)",
+            "retrieved_lines": 111
+          }
+        ],
+        "rights_finding": "Access conveys no ownership.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Linear",
@@ -55,8 +131,27 @@
       "screens": "Today, Settings, Break",
       "tools": "Motion; Storybook",
       "skills": "ascend-design-system; figma-generate-design",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://linear.app/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "linear.app (https://linear.app/)",
+        "retrieved_lines": 220,
+        "canonical_or_specific_url": "https://linear.app/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://linear.app/terms",
+            "page_title": "linear.app (https://linear.app/terms)",
+            "retrieved_lines": 329
+          }
+        ],
+        "rights_finding": "Linear reserves materials and technology rights.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Finch",
@@ -66,8 +161,27 @@
       "screens": "Today, Settings, Break",
       "tools": "Motion; Storybook",
       "skills": "ascend-design-system; figma-generate-design",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://finchcare.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Finch - Your New Self-Care Best Friend (https://finchcare.com/)",
+        "retrieved_lines": 14,
+        "canonical_or_specific_url": "https://finchcare.com/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://finchcare.com/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Brilliant",
@@ -77,8 +191,27 @@
       "screens": "Study, Lesson, Learning Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
       "skills": "ascend-learning-engine; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://brilliant.org/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Brilliant | Your Personal Tutor for Math and Coding (https://brilliant.org/)",
+        "retrieved_lines": 526,
+        "canonical_or_specific_url": "https://brilliant.org/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://brilliant.org/terms-of-use/",
+            "page_title": "Terms of Use | Brilliant | Your Personal Math & Coding Tutor (https://brilliant.org/terms-of-use/)",
+            "retrieved_lines": 255
+          }
+        ],
+        "rights_finding": "User submissions require underlying rights.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Labster",
@@ -88,8 +221,27 @@
       "screens": "Study, Lesson, Learning Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
       "skills": "ascend-learning-engine; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.labster.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Labster | Virtual Labs That Improve STEM Outcomes (https://www.labster.com/)",
+        "retrieved_lines": 263,
+        "canonical_or_specific_url": "https://www.labster.com/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://www.labster.com/terms-of-service-and-use",
+            "page_title": "Terms of Service and Use | Labster (https://www.labster.com/terms-of-service-and-use)",
+            "retrieved_lines": 244
+          }
+        ],
+        "rights_finding": "Third-party IP infringement prohibited.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "PhET",
@@ -99,19 +251,62 @@
       "screens": "Study, Lesson, Learning Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
       "skills": "ascend-learning-engine; educational-motion-review",
-      "source_status": "official licensing page reviewed",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; scoped_license_identified",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://phet.colorado.edu/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "PhET: Free online physics, chemistry, biology, earth science and math simulations | PhET Simulations (https://phet.colorado.edu/)",
+        "retrieved_lines": 15,
+        "canonical_or_specific_url": "https://phet.colorado.edu/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://phet.colorado.edu/en/licensing",
+            "page_title": "Licensing Information | PhET Simulations (https://phet.colorado.edu/en/licensing)",
+            "retrieved_lines": 15
+          },
+          {
+            "url": "https://phet.colorado.edu/en/licensing/",
+            "page_title": "Licensing Information | PhET Simulations (https://phet.colorado.edu/en/licensing/)",
+            "retrieved_lines": 15
+          }
+        ],
+        "rights_finding": "Regular HTML simulations CC BY-NC 4.0; attribution required; commercial/institutional uses may need separate terms. Official indexed licensing text; direct page limited.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Cisco Packet Tracer",
-      "url": "https://www.netacad.com/",
+      "url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US",
       "principle": "network simulation",
       "category": "Learning",
       "screens": "Study, Lesson, Learning Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
       "skills": "ascend-learning-engine; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "minimal_or_empty; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.netacad.com/",
+        "observed_redirect": null,
+        "link_status": "minimal_or_empty",
+        "retrieved_title": "Cisco Networking Academy: Learn Cybersecurity, Python & More (https://www.netacad.com/)",
+        "retrieved_lines": 1,
+        "canonical_or_specific_url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.netacad.com/netacad/tnc/netacad-terms-and-conditions-ar.pdf",
+            "page_title": " (https://www.netacad.com/netacad/tnc/netacad-terms-and-conditions-ar.pdf)",
+            "retrieved_lines": 744
+          }
+        ],
+        "rights_finding": "Official Arabic Cisco terms PDF rights-reserved; course page minimal.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Duolingo",
@@ -121,8 +316,37 @@
       "screens": "Study, Lesson, Learning Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
       "skills": "ascend-learning-engine; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "minimal_or_empty; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.duolingo.com/",
+        "observed_redirect": null,
+        "link_status": "minimal_or_empty",
+        "retrieved_title": "Duolingo (https://www.duolingo.com/)",
+        "retrieved_lines": 1,
+        "canonical_or_specific_url": "https://www.duolingo.com/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://api.duolingo.com/terms",
+            "page_title": "Duolingo (https://api.duolingo.com/terms)",
+            "retrieved_lines": 1
+          },
+          {
+            "url": "https://www.duolingo.com/terms?wantsPlainInfo=1",
+            "page_title": "Duolingo (https://www.duolingo.com/terms?wantsPlainInfo=1)",
+            "retrieved_lines": 1
+          },
+          {
+            "url": "https://investors.duolingo.com/static-files/f19d76fb-dee4-4f13-96ae-138ebfd0f2d3#page=14",
+            "page_title": "Additional official indexed or retrieved evidence; see finding",
+            "retrieved_lines": null
+          }
+        ],
+        "rights_finding": "Direct terms endpoints minimal; official indexed investor filing identifies protected technology and branding.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Complete Anatomy",
@@ -132,19 +356,57 @@
       "screens": "Study, Lesson, Learning Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; motion; @xyflow/react",
       "skills": "ascend-learning-engine; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://3d4medical.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Complete Anatomy - advanced 3D anatomy platform (https://3d4medical.com/)",
+        "retrieved_lines": 124,
+        "canonical_or_specific_url": "https://3d4medical.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://3d4medical.com/terms",
+            "page_title": "Terms of Use for Complete Anatomy (https://3d4medical.com/terms)",
+            "retrieved_lines": 211
+          }
+        ],
+        "rights_finding": "3D4 retains content and derivative rights; no anatomy model reuse.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "NotebookLM",
-      "url": "https://notebooklm.google.com/",
+      "url": "https://notebook.google.com/",
       "principle": "source citations",
       "category": "AI",
       "screens": "Ask, Lesson, Review, Exams",
       "tools": "minisearch; @tiptap/react; vitest",
       "skills": "ascend-learning-engine; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://notebooklm.google.com/",
+        "observed_redirect": "https://notebook.google.com/",
+        "link_status": "content_retrieved",
+        "retrieved_title": "Gemini Notebook (https://notebooklm.google.com/ ; rewritten summary of https://notebook.google.com/)",
+        "retrieved_lines": 21,
+        "canonical_or_specific_url": "https://notebook.google.com/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://policies.google.com/terms",
+            "page_title": "Google Terms of Service – Privacy & Terms – Google (https://policies.google.com/terms)",
+            "retrieved_lines": 566
+          }
+        ],
+        "rights_finding": "Google general terms retain service IP; product-specific permission unverified.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "StudyFetch",
@@ -154,8 +416,27 @@
       "screens": "Ask, Lesson, Review, Exams",
       "tools": "minisearch; @tiptap/react; vitest",
       "skills": "ascend-learning-engine; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.studyfetch.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "StudyFetch | The Top AI Learning Platform (https://www.studyfetch.com/)",
+        "retrieved_lines": 399,
+        "canonical_or_specific_url": "https://www.studyfetch.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.studyfetch.com/legal/tos",
+            "page_title": "Terms of Service | StudyFetch (https://www.studyfetch.com/legal/tos)",
+            "retrieved_lines": 427
+          }
+        ],
+        "rights_finding": "Service code, design and media proprietary.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "RemNote",
@@ -165,8 +446,27 @@
       "screens": "Ask, Lesson, Review, Exams",
       "tools": "minisearch; @tiptap/react; vitest",
       "skills": "ascend-learning-engine; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.remnote.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Study Faster with AI Flashcards, Quizzes & Summaries (https://www.remnote.com/)",
+        "retrieved_lines": 515,
+        "canonical_or_specific_url": "https://www.remnote.com/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://www.remnote.com/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Gizmo",
@@ -176,8 +476,27 @@
       "screens": "Ask, Lesson, Review, Exams",
       "tools": "minisearch; @tiptap/react; vitest",
       "skills": "ascend-learning-engine; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://gizmo.ai/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Gizmo - Get addicted to learning (https://gizmo.ai/)",
+        "retrieved_lines": 598,
+        "canonical_or_specific_url": "https://gizmo.ai/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://gizmo.ai/terms-and-conditions",
+            "page_title": "Terms & Conditions | Gizmo (https://gizmo.ai/terms-and-conditions ; rewritten summary of https://gizmo.ai/terms-and-conditions/)",
+            "retrieved_lines": 195
+          }
+        ],
+        "rights_finding": "Redistribution and removal of proprietary notices restricted.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Knowt",
@@ -187,19 +506,67 @@
       "screens": "Ask, Lesson, Review, Exams",
       "tools": "minisearch; @tiptap/react; vitest",
       "skills": "ascend-learning-engine; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://knowt.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "#1 Free Quizlet Alternative with AI Study Tools | Knowt (https://knowt.com/)",
+        "retrieved_lines": 358,
+        "canonical_or_specific_url": "https://knowt.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://knowt.com/terms",
+            "page_title": "Terms of Service | Knowt (https://knowt.com/terms)",
+            "retrieved_lines": 211
+          }
+        ],
+        "rights_finding": "Service IP and third-party rights addressed.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Khanmigo",
-      "url": "https://www.khanacademy.org/khan-labs",
+      "url": "https://khanmigo.ai/",
       "principle": "guided hints",
       "category": "AI",
       "screens": "Ask, Lesson, Review, Exams",
       "tools": "minisearch; @tiptap/react; vitest",
       "skills": "ascend-learning-engine; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.khanacademy.org/khan-labs",
+        "observed_redirect": "https://khanmigo.ai/",
+        "link_status": "content_retrieved",
+        "retrieved_title": "Meet Khanmigo: Khan Academy's AI-powered teaching assistant & tutor (https://www.khanacademy.org/khan-labs ; rewritten summary of https://khanmigo.ai/)",
+        "retrieved_lines": 176,
+        "canonical_or_specific_url": "https://khanmigo.ai/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://www.khanacademy.org/about/tos",
+            "page_title": "Khan Academy (https://www.khanacademy.org/about/tos ; rewritten summary of https://www.khanacademy.org/about/docs/khan-academy-terms-of-service)",
+            "retrieved_lines": 0
+          },
+          {
+            "url": "https://www.khanacademy.org/about/docs/khan-academy-terms-of-service",
+            "page_title": "Khan Academy (https://www.khanacademy.org/about/docs/khan-academy-terms-of-service)",
+            "retrieved_lines": 0
+          },
+          {
+            "url": "https://en.khanacademy.org/about/docs/khan-academy-terms-of-service",
+            "page_title": "Khan Academy (https://en.khanacademy.org/about/docs/khan-academy-terms-of-service)",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Obsidian",
@@ -209,8 +576,27 @@
       "screens": "Library, Concept Map, Memory Palace",
       "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
       "skills": "ascend-learning-engine; ascend-design-system",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://obsidian.md/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Obsidian - Sharpen your thinking (https://obsidian.md/)",
+        "retrieved_lines": 421,
+        "canonical_or_specific_url": "https://obsidian.md/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://obsidian.md/terms",
+            "page_title": "Terms of Service - Obsidian (https://obsidian.md/terms)",
+            "retrieved_lines": 352
+          }
+        ],
+        "rights_finding": "Company/licensor retains service content rights.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Heptabase",
@@ -220,19 +606,62 @@
       "screens": "Library, Concept Map, Memory Palace",
       "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
       "skills": "ascend-learning-engine; ascend-design-system",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://heptabase.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Heptabase (https://heptabase.com/)",
+        "retrieved_lines": 278,
+        "canonical_or_specific_url": "https://heptabase.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://heptabase.com/terms_of_service",
+            "page_title": "Terms of Service | Heptabase (https://heptabase.com/terms_of_service)",
+            "retrieved_lines": 224
+          }
+        ],
+        "rights_finding": "Limited personal/internal business use.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Muse",
-      "url": "https://museapp.com/",
+      "url": "https://allume.com/",
       "principle": "nested canvases",
       "category": "Knowledge",
       "screens": "Library, Concept Map, Memory Palace",
       "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
       "skills": "ascend-learning-engine; ascend-design-system",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://museapp.com/",
+        "observed_redirect": "https://allume.com/",
+        "link_status": "content_retrieved",
+        "retrieved_title": "Allume — dive into big ideas (https://museapp.com/ ; rewritten summary of https://allume.com/)",
+        "retrieved_lines": 219,
+        "canonical_or_specific_url": "https://allume.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://allume.com/terms",
+            "page_title": "Terms of Use — Allume (https://allume.com/terms ; rewritten summary of https://allume.com/terms/)",
+            "retrieved_lines": 168
+          },
+          {
+            "url": "https://allume.com/allume-faq/",
+            "page_title": "Additional official indexed or retrieved evidence; see finding",
+            "retrieved_lines": null
+          }
+        ],
+        "rights_finding": "Allume retains rights; official FAQ identifies Muse rename.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Milanote",
@@ -242,8 +671,27 @@
       "screens": "Library, Concept Map, Memory Palace",
       "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
       "skills": "ascend-learning-engine; ascend-design-system",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://milanote.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Milanote - the tool for organizing creative projects (https://milanote.com/)",
+        "retrieved_lines": 71,
+        "canonical_or_specific_url": "https://milanote.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://milanote.com/legal/terms-of-service",
+            "page_title": "Terms of service - Milanote (https://milanote.com/legal/terms-of-service)",
+            "retrieved_lines": 261
+          }
+        ],
+        "rights_finding": "User and service IP distinguished.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Anki",
@@ -253,8 +701,27 @@
       "screens": "Library, Concept Map, Memory Palace",
       "tools": "@xyflow/react; @tiptap/react; minisearch; dexie",
       "skills": "ascend-learning-engine; ascend-design-system",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; scoped_license_identified",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://apps.ankiweb.net/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Anki - powerful, intelligent flashcards (https://apps.ankiweb.net/)",
+        "retrieved_lines": 97,
+        "canonical_or_specific_url": "https://apps.ankiweb.net/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://github.com/ankitects/anki/blob/main/LICENSE",
+            "page_title": "anki/LICENSE at main · ankitects/anki · GitHub (https://github.com/ankitects/anki/blob/main/LICENSE)",
+            "retrieved_lines": 335
+          }
+        ],
+        "rights_finding": "Anki AGPL-3.0-or-later; BSD-3-Clause contributions, other components and logo separate terms.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Structured",
@@ -264,8 +731,27 @@
       "screens": "Week Plan, Today, Break",
       "tools": "motion; dexie; vitest",
       "skills": "ascend-design-system; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://structured.app/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Structured — Daily Planner (https://structured.app/)",
+        "retrieved_lines": 195,
+        "canonical_or_specific_url": "https://structured.app/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://structured.app/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Sunsama",
@@ -275,8 +761,27 @@
       "screens": "Week Plan, Today, Break",
       "tools": "motion; dexie; vitest",
       "skills": "ascend-design-system; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.sunsama.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Sunsama — Orchestrate your entire day from a single app (https://www.sunsama.com/)",
+        "retrieved_lines": 1029,
+        "canonical_or_specific_url": "https://www.sunsama.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.sunsama.com/terms",
+            "page_title": "Terms of Service - Sunsama (https://www.sunsama.com/terms)",
+            "retrieved_lines": 365
+          }
+        ],
+        "rights_finding": "Website content and functionality protected.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Forest",
@@ -286,8 +791,27 @@
       "screens": "Week Plan, Today, Break",
       "tools": "motion; dexie; vitest",
       "skills": "ascend-design-system; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.forestapp.cc/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Forest — The #1 Focus App for Time Well Spent (https://www.forestapp.cc/)",
+        "retrieved_lines": 547,
+        "canonical_or_specific_url": "https://www.forestapp.cc/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://forestapp.cc/terms/",
+            "page_title": "Terms and Conditions (https://forestapp.cc/terms/)",
+            "retrieved_lines": 67
+          }
+        ],
+        "rights_finding": "Copyright complaint process; no asset grant.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Motion (planner)",
@@ -297,8 +821,27 @@
       "screens": "Week Plan, Today, Break",
       "tools": "motion; dexie; vitest",
       "skills": "ascend-design-system; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.usemotion.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "The AI Powered SuperApp for Work | Motion (https://www.usemotion.com/)",
+        "retrieved_lines": 671,
+        "canonical_or_specific_url": "https://www.usemotion.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.usemotion.com/legal/terms-of-service",
+            "page_title": "Motion Terms of Service | Motion (https://www.usemotion.com/legal/terms-of-service)",
+            "retrieved_lines": 310
+          }
+        ],
+        "rights_finding": "Service IP terms; planner is not Motion animation library.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "LifeAt",
@@ -308,8 +851,27 @@
       "screens": "Week Plan, Today, Break",
       "tools": "motion; dexie; vitest",
       "skills": "ascend-design-system; test-driven-development",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://lifeat.io/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "LifeAt: Your immersive workspace for deep focus, task management, and well being (https://lifeat.io/)",
+        "retrieved_lines": 540,
+        "canonical_or_specific_url": "https://lifeat.io/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://lifeat.io/terms",
+            "page_title": "Terms of use (https://lifeat.io/terms)",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "visionOS",
@@ -319,8 +881,27 @@
       "screens": "Memory Palace, Look Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
       "skills": "ascend-motion-review; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://developer.apple.com/visionos/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "visionOS - Apple Developer (https://developer.apple.com/visionos/)",
+        "retrieved_lines": 209,
+        "canonical_or_specific_url": "https://developer.apple.com/visionos/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://developer.apple.com/support/terms/",
+            "page_title": "Agreements and Guidelines - Support - Apple Developer (https://developer.apple.com/support/terms/)",
+            "retrieved_lines": 439
+          }
+        ],
+        "rights_finding": "Developer agreement index only; asset rights unresolved.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Spline",
@@ -330,8 +911,27 @@
       "screens": "Memory Palace, Look Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
       "skills": "ascend-motion-review; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://spline.design/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Spline - Free 3D Design Tool in Your Browser (https://spline.design/)",
+        "retrieved_lines": 352,
+        "canonical_or_specific_url": "https://spline.design/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://spline.design/terms",
+            "page_title": "Terms & Conditions - Spline (https://spline.design/terms)",
+            "retrieved_lines": 324
+          }
+        ],
+        "rights_finding": "Third-party content rights retained; check asset and export permissions.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Rive",
@@ -341,8 +941,32 @@
       "screens": "Memory Palace, Look Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
       "skills": "ascend-motion-review; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; scoped_license_identified",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://rive.app/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Rive: agent-native 2D and 3D engine for games, apps, and UI (https://rive.app/)",
+        "retrieved_lines": 886,
+        "canonical_or_specific_url": "https://rive.app/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://rive.app/docs/legal/terms-of-service",
+            "page_title": "Terms of service - Rive (https://rive.app/docs/legal/terms-of-service)",
+            "retrieved_lines": 233
+          },
+          {
+            "url": "https://github.com/rive-app/rive-runtime/blob/main/LICENSE",
+            "page_title": "rive-runtime/LICENSE at main · rive-app/rive-runtime · GitHub (https://github.com/rive-app/rive-runtime/blob/main/LICENSE)",
+            "retrieved_lines": 242
+          }
+        ],
+        "rights_finding": "Rive runtime MIT; editor, community files and art separate.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Monument Valley",
@@ -352,8 +976,32 @@
       "screens": "Memory Palace, Look Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
       "skills": "ascend-motion-review; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "minimal_or_empty; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.monumentvalleygame.com/",
+        "observed_redirect": null,
+        "link_status": "minimal_or_empty",
+        "retrieved_title": "The Monument Valley game series from ustwo games (https://www.monumentvalleygame.com/)",
+        "retrieved_lines": 1,
+        "canonical_or_specific_url": "https://www.monumentvalleygame.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.ustwogames.co.uk/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          },
+          {
+            "url": "https://apps.apple.com/us/app/monument-valley/id728293409",
+            "page_title": "‎Monument Valley App - App Store (https://apps.apple.com/us/app/monument-valley/id728293409)",
+            "retrieved_lines": 597
+          }
+        ],
+        "rights_finding": "App Store credits ustwo Games copyright; no game artwork or level reuse.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Townscaper",
@@ -363,8 +1011,32 @@
       "screens": "Memory Palace, Look Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
       "skills": "ascend-motion-review; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.townscapergame.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Townscaper (https://www.townscapergame.com/)",
+        "retrieved_lines": 51,
+        "canonical_or_specific_url": "https://www.townscapergame.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.townscapergame.com/",
+            "page_title": "Townscaper (https://www.townscapergame.com/)",
+            "retrieved_lines": 51
+          },
+          {
+            "url": "https://apps.apple.com/us/app/townscaper/id1549531491",
+            "page_title": "‎Townscaper App - App Store (https://apps.apple.com/us/app/townscaper/id1549531491)",
+            "retrieved_lines": 503
+          }
+        ],
+        "rights_finding": "App Store credits Oskar Stålberg/Raw Fury, rights reserved.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Rooms",
@@ -374,19 +1046,57 @@
       "screens": "Memory Palace, Look Studio, Simulation",
       "tools": "three; @react-three/fiber; @react-three/drei; lottie-web; motion",
       "skills": "ascend-motion-review; educational-motion-review",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://rooms.xyz/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Rooms® (https://rooms.xyz/)",
+        "retrieved_lines": 40,
+        "canonical_or_specific_url": "https://rooms.xyz/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://rooms.xyz/terms",
+            "page_title": "Rooms® - Terms (https://rooms.xyz/terms)",
+            "retrieved_lines": 167
+          }
+        ],
+        "rights_finding": "Service and user creations protected.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Notion",
-      "url": "https://notion.so/",
+      "url": "https://www.notion.com/",
       "principle": "workspace organization",
       "category": "Additional",
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://notion.so/",
+        "observed_redirect": "https://www.notion.com/",
+        "link_status": "content_retrieved",
+        "retrieved_title": "A shared brain for your team and agents | Notion (https://notion.so/ ; rewritten summary of https://www.notion.com/)",
+        "retrieved_lines": 407,
+        "canonical_or_specific_url": "https://www.notion.com/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://www.notion.com/terms",
+            "page_title": "Notion (https://www.notion.com/terms ; rewritten summary of https://app.notion.com/terms)",
+            "retrieved_lines": 4
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Craft",
@@ -396,8 +1106,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.craft.do/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Craft — Productivity App for Notes, Tasks, and Docs (https://www.craft.do/)",
+        "retrieved_lines": 839,
+        "canonical_or_specific_url": "https://www.craft.do/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://www.craft.do/terms",
+            "page_title": "Terms and Conditions (https://www.craft.do/terms)",
+            "retrieved_lines": 1
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Readwise Reader",
@@ -407,8 +1136,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://readwise.io/read",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Readwise Reader | The first read-it-later app built for power readers. (https://readwise.io/read)",
+        "retrieved_lines": 434,
+        "canonical_or_specific_url": "https://readwise.io/read",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://readwise.io/terms-of-service",
+            "page_title": "Terms of Service | Readwise (https://readwise.io/terms-of-service)",
+            "retrieved_lines": 603
+          }
+        ],
+        "rights_finding": "Commercial exploitation/resale of service content restricted.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Goodnotes",
@@ -418,8 +1166,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.goodnotes.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Goodnotes | Notes Reimagined | Note-Taking App (https://www.goodnotes.com/)",
+        "retrieved_lines": 387,
+        "canonical_or_specific_url": "https://www.goodnotes.com/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://www.goodnotes.com/terms-and-conditions",
+            "page_title": "Terms and Conditions | Goodnotes (https://www.goodnotes.com/terms-and-conditions)",
+            "retrieved_lines": 483
+          }
+        ],
+        "rights_finding": "User content ownership addressed; no service design grant.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Quizlet",
@@ -429,8 +1196,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "retrieval_error; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://quizlet.com/",
+        "observed_redirect": null,
+        "link_status": "retrieval_error",
+        "retrieved_title": "Internal Error ()",
+        "retrieved_lines": null,
+        "canonical_or_specific_url": "https://quizlet.com/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://quizlet.com/tos",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Kahoot",
@@ -440,8 +1226,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://kahoot.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Kahoot! | Learning games | Make learning awesome! (https://kahoot.com/)",
+        "retrieved_lines": 287,
+        "canonical_or_specific_url": "https://kahoot.com/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://trust.kahoot.com/terms-and-conditions/",
+            "page_title": "Terms and Conditions | Kahoot! Trust Center (https://trust.kahoot.com/terms-and-conditions/)",
+            "retrieved_lines": 287
+          }
+        ],
+        "rights_finding": "User content must have underlying rights.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Wayground",
@@ -451,8 +1256,32 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "minimal_or_empty; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://wayground.com/",
+        "observed_redirect": null,
+        "link_status": "minimal_or_empty",
+        "retrieved_title": "wayground.com (https://wayground.com/)",
+        "retrieved_lines": 3,
+        "canonical_or_specific_url": "https://wayground.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://wayground.com/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          },
+          {
+            "url": "https://quizizz.com/tos",
+            "page_title": "Terms of Service | Wayground (formerly Quizizz) (https://quizizz.com/tos ; rewritten summary of https://wayground.com/tos)",
+            "retrieved_lines": 130
+          }
+        ],
+        "rights_finding": "Quizizz terms redirect to Wayground; unauthorized copying prohibited.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Moodle",
@@ -462,8 +1291,32 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; scoped_license_identified",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://moodle.org/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Home | Moodle.org (https://moodle.org/)",
+        "retrieved_lines": 244,
+        "canonical_or_specific_url": "https://moodle.org/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://github.com/moodle/moodle/blob/main/COPYING.txt",
+            "page_title": "moodle/COPYING.txt at main · moodle/moodle · GitHub (https://github.com/moodle/moodle/blob/main/COPYING.txt)",
+            "retrieved_lines": 2540
+          },
+          {
+            "url": "https://docs.moodle.org/24/en/Moodle",
+            "page_title": "Additional official indexed or retrieved evidence; see finding",
+            "retrieved_lines": null
+          }
+        ],
+        "rights_finding": "Moodle official docs GNU GPL code; retain notices, supply source and comply with derivative terms; branding/course content separate.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Perplexity",
@@ -473,8 +1326,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "minimal_or_empty; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.perplexity.ai/",
+        "observed_redirect": null,
+        "link_status": "minimal_or_empty",
+        "retrieved_title": "Perplexity (https://www.perplexity.ai/)",
+        "retrieved_lines": 1,
+        "canonical_or_specific_url": "https://www.perplexity.ai/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service",
+            "page_title": "Perplexity Terms of Service (https://www.perplexity.ai/en-GB/hub/legal/terms-of-service)",
+            "retrieved_lines": 330
+          }
+        ],
+        "rights_finding": "Terms prohibit infringing third-party IP.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "ChatGPT",
@@ -484,8 +1356,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://chatgpt.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "ChatGPT: Chat, Work, Create & Code with AI (https://chatgpt.com/)",
+        "retrieved_lines": 66,
+        "canonical_or_specific_url": "https://chatgpt.com/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://openai.com/terms",
+            "page_title": "Europe Terms of Use | OpenAI (https://openai.com/terms ; rewritten summary of https://openai.com/policies/terms-of-use/)",
+            "retrieved_lines": 278
+          }
+        ],
+        "rights_finding": "OpenAI terms retrieved; output rights do not license UI.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Calm",
@@ -495,8 +1386,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "retrieval_error; unresolved",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.calm.com/",
+        "observed_redirect": null,
+        "link_status": "retrieval_error",
+        "retrieved_title": "Internal Error ()",
+        "retrieved_lines": null,
+        "canonical_or_specific_url": "https://www.calm.com/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://www.calm.com/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Stoic",
@@ -506,8 +1416,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.getstoic.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Stoic — AI Journal for Daily Reflection (https://www.getstoic.com/)",
+        "retrieved_lines": 418,
+        "canonical_or_specific_url": "https://www.getstoic.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.getstoic.com/terms-and-conditions",
+            "page_title": "Terms (https://www.getstoic.com/terms-and-conditions)",
+            "retrieved_lines": 114
+          }
+        ],
+        "rights_finding": "Limited personal noncommercial use.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Arc",
@@ -517,8 +1446,32 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://arc.net/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Thank you for using Arc (https://arc.net/)",
+        "retrieved_lines": 481,
+        "canonical_or_specific_url": "https://arc.net/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://arc.net/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          },
+          {
+            "url": "https://start.arc.net/terms-of-use",
+            "page_title": "Thank you for using Arc (https://start.arc.net/terms-of-use ; rewritten summary of https://arc.net/)",
+            "retrieved_lines": 481
+          }
+        ],
+        "rights_finding": "Arc farewell homepage; historic reference; terms redirect to homepage.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Raycast",
@@ -528,8 +1481,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.raycast.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Raycast - Your shortcut to everything (https://www.raycast.com/)",
+        "retrieved_lines": 631,
+        "canonical_or_specific_url": "https://www.raycast.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.raycast.com/terms-of-service",
+            "page_title": "Raycast - Your shortcut to everything (https://www.raycast.com/terms-of-service)",
+            "retrieved_lines": 242
+          }
+        ],
+        "rights_finding": "Service IP section; no blanket extension permission.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Mimo",
@@ -539,8 +1511,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://mimo.org/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Learn to Code in Python, JavaScript, HTML, CSS, & more | Mimo (https://mimo.org/)",
+        "retrieved_lines": 1128,
+        "canonical_or_specific_url": "https://mimo.org/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://mimo.org/terms",
+            "page_title": "Learn more about Mimo's Terms of Service (https://mimo.org/terms)",
+            "retrieved_lines": 247
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Figma",
@@ -550,8 +1541,32 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; scoped_license_identified",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.figma.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Figma: The collaborative canvas for design, code, and AI (https://www.figma.com/)",
+        "retrieved_lines": 403,
+        "canonical_or_specific_url": "https://www.figma.com/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://www.figma.com/legal/tos/",
+            "page_title": "Terms of Service (https://www.figma.com/legal/tos/)",
+            "retrieved_lines": 350
+          },
+          {
+            "url": "https://help.figma.com/hc/en-us/articles/360042296374-Figma-Community-copyright-and-licensing",
+            "page_title": "Figma Community copyright and licensing – Figma Learn - Help Center (https://help.figma.com/hc/en-us/articles/360042296374-Figma-Community-copyright-and-licensing)",
+            "retrieved_lines": 181
+          }
+        ],
+        "rights_finding": "Figma Community free files CC BY 4.0; paid files separate; plugins/widgets and third-party rights differ.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "LottieFiles",
@@ -561,8 +1576,32 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; scoped_license_identified",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://lottiefiles.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "LottieFiles: Download Free lightweight animations for website & apps. (https://lottiefiles.com/)",
+        "retrieved_lines": 640,
+        "canonical_or_specific_url": "https://lottiefiles.com/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://lottiefiles.com/page/terms-and-conditions?via=footer_nav",
+            "page_title": "LottieFiles Terms and Conditions: Your Guide to Using Our Services (https://lottiefiles.com/page/terms-and-conditions?via=footer_nav)",
+            "retrieved_lines": 367
+          },
+          {
+            "url": "https://lottiefiles.com/page/license",
+            "page_title": "Lottie Simple License - LottieFiles (https://lottiefiles.com/page/license)",
+            "retrieved_lines": 112
+          }
+        ],
+        "rights_finding": "Lottie Simple License qualifying public downloads; modifications same terms; paid/private assets separate.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Habitica",
@@ -572,8 +1611,27 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "minimal_or_empty; scoped_license_identified",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://habitica.com/",
+        "observed_redirect": null,
+        "link_status": "minimal_or_empty",
+        "retrieved_title": "Habitica - Gamify Your Life (https://habitica.com/)",
+        "retrieved_lines": 0,
+        "canonical_or_specific_url": "https://habitica.com/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://github.com/HabitRPG/habitica/blob/develop/LICENSE",
+            "page_title": "habitica/LICENSE at develop · HabitRPG/habitica · GitHub (https://github.com/HabitRPG/habitica/blob/develop/LICENSE)",
+            "retrieved_lines": 200
+          }
+        ],
+        "rights_finding": "Habitica code GPLv3; BrowserQuest assets CC BY-SA 3.0; HabitRPG assets CC BY-NC-SA 3.0.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Focus To-Do",
@@ -583,61 +1641,304 @@
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; partial_official_evidence",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.focustodo.cn/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Focus To-Do - Pomodoro Technique & Tasks (https://www.focustodo.cn/)",
+        "retrieved_lines": 73,
+        "canonical_or_specific_url": "https://www.focustodo.cn/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://www.focustodo.cn/privacy",
+            "page_title": "Privacy Policy (https://www.focustodo.cn/privacy)",
+            "retrieved_lines": 124
+          }
+        ],
+        "rights_finding": "Privacy policy only, not a reuse license.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "name": "Todoist",
-      "url": "https://todoist.com/",
+      "url": "https://www.todoist.com/",
       "principle": "task priorities",
       "category": "Additional",
       "screens": "Library, Study, Exams, Classes, Ask, Break, Settings",
       "tools": "@tiptap/react; minisearch; motion; echarts; dexie",
       "skills": "ascend-design-system; ascend-learning-engine",
-      "source_status": "candidate official URL; live verification pending",
-      "reuse": "reference only; no asset/code redistribution authorized"
+      "source_status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "reuse": "reference only; no asset/code redistribution authorized",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://todoist.com/",
+        "observed_redirect": "https://www.todoist.com/",
+        "link_status": "content_retrieved",
+        "retrieved_title": "Todoist | A To-Do List to Organize Your Work & Life (https://todoist.com/ ; rewritten summary of https://www.todoist.com/)",
+        "retrieved_lines": 609,
+        "canonical_or_specific_url": "https://www.todoist.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.todoist.com/terms-of-service",
+            "page_title": "Terms of Service | Todoist (https://www.todoist.com/terms-of-service)",
+            "retrieved_lines": 263
+          }
+        ],
+        "rights_finding": "Product interface, graphics and code protected.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     }
   ],
   "design_sources": [
     {
       "url": "https://mobbin.com/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://mobbin.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Mobbin — UI & UX design inspiration for mobile & web apps (https://mobbin.com/)",
+        "retrieved_lines": 545,
+        "canonical_or_specific_url": "https://mobbin.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://mobbin.com/terms",
+            "page_title": "Terms of Service (https://mobbin.com/terms)",
+            "retrieved_lines": 198
+          }
+        ],
+        "rights_finding": "Commercial exploitation and infringement restricted.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://www.awwwards.com/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "retrieval_error; official_terms_or_rights_evidence_reviewed",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.awwwards.com/",
+        "observed_redirect": null,
+        "link_status": "retrieval_error",
+        "retrieved_title": "Internal Error ()",
+        "retrieved_lines": null,
+        "canonical_or_specific_url": "https://www.awwwards.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://www.awwwards.com/terms/",
+            "page_title": "Awwwards (https://www.awwwards.com/terms/)",
+            "retrieved_lines": 285
+          }
+        ],
+        "rights_finding": "Featured websites remain creators' IP.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://refero.design/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "minimal_or_empty; unresolved",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://refero.design/",
+        "observed_redirect": null,
+        "link_status": "minimal_or_empty",
+        "retrieved_title": "Refero — UI/UX Design Inspiration for Your Next Project (https://refero.design/)",
+        "retrieved_lines": 0,
+        "canonical_or_specific_url": "https://refero.design/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://refero.design/terms",
+            "page_title": "Refero — UI/UX Design Inspiration for Your Next Project (https://refero.design/terms)",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://godly.website/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "retrieval_error; unresolved",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://godly.website/",
+        "observed_redirect": null,
+        "link_status": "retrieval_error",
+        "retrieved_title": "Internal Error ()",
+        "retrieved_lines": null,
+        "canonical_or_specific_url": "https://godly.website/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://godly.website/terms",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          },
+          {
+            "url": "https://godly.design/",
+            "page_title": "Godly — Design Inspiration (https://godly.design/)",
+            "retrieved_lines": 159
+          },
+          {
+            "url": "https://godly.design/",
+            "page_title": "Additional official indexed or retrieved evidence; see finding",
+            "retrieved_lines": null
+          }
+        ],
+        "rights_finding": "Alternate godly.design retrieved; equivalence to original and rights unconfirmed.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://land-book.com/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "retrieval_error; unresolved",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://land-book.com/",
+        "observed_redirect": null,
+        "link_status": "retrieval_error",
+        "retrieved_title": "Internal Error ()",
+        "retrieved_lines": null,
+        "canonical_or_specific_url": "https://land-book.com/",
+        "rights_status": "unresolved",
+        "legal_sources": [
+          {
+            "url": "https://land-book.com/terms-of-service",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          }
+        ],
+        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://dribbble.com/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "content_retrieved; partial_official_evidence",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://dribbble.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Browse thousands of images for design inspiration | Dribbble (https://dribbble.com/)",
+        "retrieved_lines": 340,
+        "canonical_or_specific_url": "https://dribbble.com/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://dribbble.com/terms",
+            "page_title": "Terms of Service | Dribbble (https://dribbble.com/terms)",
+            "retrieved_lines": 353
+          }
+        ],
+        "rights_finding": "User and project rights differentiated; no blanket shots license.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://www.behance.net/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "retrieval_error; partial_official_evidence",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://www.behance.net/",
+        "observed_redirect": null,
+        "link_status": "retrieval_error",
+        "retrieved_title": "Internal Error ()",
+        "retrieved_lines": null,
+        "canonical_or_specific_url": "https://www.behance.net/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance",
+            "page_title": "Guide: Copyright And Posting Content On Behance – Behance Helpcenter (https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance)",
+            "retrieved_lines": 46
+          }
+        ],
+        "rights_finding": "Creator copyright guidance; individual permissions required.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://ui.aceternity.com/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "content_retrieved; official_terms_or_rights_evidence_reviewed",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://ui.aceternity.com/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Aceternity UI — React & Tailwind CSS Component Library (https://ui.aceternity.com/)",
+        "retrieved_lines": 623,
+        "canonical_or_specific_url": "https://ui.aceternity.com/",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
+        "legal_sources": [
+          {
+            "url": "https://ui.aceternity.com/terms",
+            "page_title": "Terms and Conditions | Aceternity UI (https://ui.aceternity.com/terms)",
+            "retrieved_lines": 217
+          }
+        ],
+        "rights_finding": "Site material rights reserved unless otherwise stated; check component.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://magicui.design/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "content_retrieved; scoped_license_identified",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://magicui.design/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "Magic UI (https://magicui.design/)",
+        "retrieved_lines": 42,
+        "canonical_or_specific_url": "https://magicui.design/",
+        "rights_status": "scoped_license_identified",
+        "legal_sources": [
+          {
+            "url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE",
+            "page_title": "Internal Error ()",
+            "retrieved_lines": 0
+          },
+          {
+            "url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+            "page_title": "magicui/LICENSE.md at main · magicuidesign/magicui · GitHub (https://github.com/magicuidesign/magicui/blob/main/LICENSE.md)",
+            "retrieved_lines": 176
+          }
+        ],
+        "rights_finding": "Magic UI repository MIT covered code only; Pro and third-party assets separate.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     },
     {
       "url": "https://21st.dev/",
-      "status": "candidate; terms and asset licenses pending"
+      "status": "content_retrieved; partial_official_evidence",
+      "verification": {
+        "review_date": "2026-12-26",
+        "original_url": "https://21st.dev/",
+        "observed_redirect": null,
+        "link_status": "content_retrieved",
+        "retrieved_title": "React Components, UI Screens & Taste for AI Agents | 21st (https://21st.dev/)",
+        "retrieved_lines": 225,
+        "canonical_or_specific_url": "https://21st.dev/",
+        "rights_status": "partial_official_evidence",
+        "legal_sources": [
+          {
+            "url": "https://21st.dev/terms",
+            "page_title": "Terms of Service | 21st (https://21st.dev/terms)",
+            "retrieved_lines": 217
+          }
+        ],
+        "rights_finding": "Marketplace IP terms; confirm component license.",
+        "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required."
+      }
     }
   ],
   "license_evidence": [
@@ -646,5 +1947,11 @@
       "url": "https://phet.colorado.edu/en/licensing/",
       "finding": "Regular HTML simulations CC BY-NC 4.0; commercial/institutional distribution may require separate license. No embedding approved."
     }
-  ]
+  ],
+  "source_audit": {
+    "date": "2026-12-26",
+    "report": "docs/inspiration/SOURCE_AUDIT_2026-12-26.md",
+    "method": "Public web retrieval, not raw HTTP status testing; official terms and indexed official evidence; no authenticated functionality tests.",
+    "reference_count": 64
+  }
 }
