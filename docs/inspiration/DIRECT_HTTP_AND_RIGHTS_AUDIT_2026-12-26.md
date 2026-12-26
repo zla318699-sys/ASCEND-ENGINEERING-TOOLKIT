@@ -171,11 +171,69 @@ Results: 60 HTTP 200, one HTTP 202 (Dribbble), three HTTP 403 (Moodle, Perplexit
 - Structured: its official homepage points to https://strct.app/tos, which returned HTTP 200 after redirecting to a Notion page. The legal text did not appear in the non-interactive response.
 - LifeAt: its homepage confirms https://lifeat.io/terms as its terms link, but the GET returned no substantive terms text. Do not confuse a 200 response with a rights review.
 
+## Additional official terms review
+
+### Duolingo
+
+- Official source: https://ios-api-cf.duolingo.com/terms
+- Evidence method: official indexed terms excerpt; full direct rendering unavailable.
+- Finding: Indexed terms identify designs, graphics, images, software and audio as Duolingo/licensor property and do not grant general rights to reproduce trademarks or logos. Verify current terms and exact asset before use.
+- Classification: official_terms_or_rights_evidence_reviewed.
+
+### NotebookLM
+
+- Official source: https://support.google.com/gemininotebook/answer/17004255?hl=en
+- Evidence method: official product-specific terms and copyright help, retrieved.
+- Finding: Google's Gemini Notebook help identifies applicable terms by account and says copyrighted material must not be shared without required rights. Product-generated output ownership and third-party source rights must be assessed separately; this is not a UI asset license.
+- Classification: official_terms_or_rights_evidence_reviewed.
+
+### Khanmigo
+
+- Official source: https://de.khanacademy.org/about/docs/khan-academy-terms-of-service?continue=%2Fv%2Fusing-the-quadratic-formula
+- Evidence method: official indexed Khan Academy terms; rendering limited.
+- Finding: Indexed Khan Academy terms restrict downloading or distributing licensed educational content unless alternate terms apply and prohibit commercial exploitation absent prior written agreement. Individual content and Khanmigo-specific terms must be checked.
+- Classification: official_terms_or_rights_evidence_reviewed.
+
+### visionOS
+
+- Official source: https://developer.apple.com/support/downloads/terms/apple-design-resources/Apple-Design-Resources-License-20230621-English.pdf
+- Evidence method: official Apple Design Resources license PDF dated 2023, directly retrieved.
+- Finding: This specific license limits covered Apple Design Resources to creating UI mockups for software running only on named Apple operating systems including visionOS. It is not permission to use those assets in ASCEND's web product. Verify current applicable license and exact resource.
+- Classification: scoped_license_identified.
+
+### Notion
+
+- Official source: https://www.notion.com/help/template-gallery-guidelines-and-terms
+- Evidence method: official Notion Marketplace guidelines and terms, retrieved.
+- Finding: Creators retain rights in their template user content; Notion retains service functionality rights. Marketplace/template terms do not grant blanket rights to copy Notion's interface or any individual template.
+- Classification: official_terms_or_rights_evidence_reviewed.
+
+### Craft
+
+- Official source: https://www.craft.do/terms
+- Evidence method: official indexed terms excerpt; direct response requires JavaScript.
+- Finding: Indexed Craft terms reserve service and non-user content rights to Craft. The full live terms could not be rendered by the retrieval tool, so confirm current wording and any specific resource license before reuse.
+- Classification: official_terms_or_rights_evidence_reviewed.
+
+### Perplexity
+
+- Official source: https://www.perplexity.ai/en-GB/hub/legal/terms-of-service
+- Evidence method: official terms retrieved by web service; direct automated GET received 403.
+- Finding: Terms grant limited access/display rights and restrict copying and use of service marks or images, subject to stated exceptions, law and written permission. Do not assume rights to reproduce the interface or output from third parties.
+- Classification: official_terms_or_rights_evidence_reviewed.
+
+### Mimo
+
+- Official source: https://mimo.org/terms
+- Evidence method: official terms directly retrieved, section 3.
+- Finding: Terms reserve service learning material, designs, graphics and software to Mimo or licensors; copying and distributing material beyond the stated service-use license requires prior written consent. Marks are separately reserved.
+- Classification: official_terms_or_rights_evidence_reviewed.
+
 ## Rights review status
 
-- official_terms_or_rights_evidence_reviewed: 41
-- partial_official_evidence: 13
-- scoped_license_identified: 8
+- official_terms_or_rights_evidence_reviewed: 48
+- partial_official_evidence: 5
+- scoped_license_identified: 9
 - unresolved: 2
 
 Partial and unresolved categories identify evidence gaps; see the registry for each reference. The categories do not grant permission to copy an interface, trademark, screenshot, media, code or user content. Source terms can change; verify the exact rights and version of any asset before reuse. Original ASCEND design only. No implicit authorization to ingest material into an AI pipeline.
