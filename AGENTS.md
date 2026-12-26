@@ -10,3 +10,5 @@
 8. Treat original media from users as private; do not redistribute it.
 9. Responsive RTL, keyboard accessible and prefers-reduced-motion modes must be tested.
 10. GitHub repo stays private until approved otherwise.
+11. For design research, consult docs/inspiration/README.md and registries/inspiration-library.json; treat screen mappings as proposals, not tested app behavior.
+12. Preserve original references and rights findings. Inspiration does not grant permission to reproduce proprietary interfaces or assets; verify individual licenses before reuse, including the four documented exceptions.
