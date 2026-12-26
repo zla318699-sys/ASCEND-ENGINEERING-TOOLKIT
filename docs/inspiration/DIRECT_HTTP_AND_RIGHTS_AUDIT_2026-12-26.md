@@ -115,10 +115,58 @@ Results: 60 HTTP 200, one HTTP 202 (Dribbble), three HTTP 403 (Moodle, Perplexit
 - Finding: Production terms retrieved HTTP 200. Original creators retain submitted rights; Landbook claims its own brand and database rights and requires written consent for specified machine learning, AI training and commercial reuse.
 - Status: official_terms_or_rights_evidence_reviewed.
 
+
+## Further direct rights checks
+
+### Apple Fitness+
+
+- Source: https://www.apple.com/legal/internet-services/itunes/us/terms.html (direct GET HTTP 200).
+- Finding: US Apple Media Services terms reserve Apple/licensor content and technology rights and limit service materials to personal, noncommercial use except as allowed by the agreement. Fitness+ may have additional regional and product-specific terms.
+
+### Brilliant
+
+- Source: https://brilliant.org/terms-of-use/ (direct GET HTTP 200).
+- Finding: Terms reserve site materials and design elements; copying and distribution require written authorization except as otherwise permitted, and downloaded software is limited to personal noncommercial use under stated terms.
+
+### Labster
+
+- Source: https://www.labster.com/terms-of-service-and-use (direct GET HTTP 200).
+- Finding: Terms reserve rights in simulations and other service materials except express licenses; user/instructor content and third-party software can have different rights.
+
+### Forest
+
+- Source: https://forestapp.cc/terms/ (direct GET HTTP 200).
+- Finding: Terms address user-content infringement and copyright complaints. No permission to reuse app graphics or branding identified.
+
+### Goodnotes
+
+- Source: https://www.goodnotes.com/terms-and-conditions (direct GET HTTP 200).
+- Finding: Terms address user-content ownership and an Apple-platform application license subject to App Store rules; templates and third-party material require separate review.
+
+### Kahoot
+
+- Source: https://trust.kahoot.com/terms-and-conditions/ (direct GET HTTP 200).
+- Finding: Terms distinguish user content and creator marketplace content, retaining rights with users while licensing certain uses to Kahoot. Those provisions do not grant ASCEND a blanket right to copy.
+
+### ChatGPT
+
+- Source: https://openai.com/policies/terms-of-use/ (direct GET HTTP 200).
+- Finding: OpenAI terms reserve ownership of the services to OpenAI and affiliates; separate output and branding terms do not automatically license the interface.
+
+### https://dribbble.com/
+
+- Source: https://dribbble.com/terms (direct GET HTTP 200).
+- Finding: Terms distinguish user content, designer pre-existing IP and deliverables under specific project agreements. General browsing is not a blanket license for displayed work.
+
+### https://www.behance.net/
+
+- Source: https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance (direct GET HTTP 200).
+- Finding: Official copyright guidance covers rights in work posted by creators. Assess the individual creator's explicit license or obtain permission.
+
 ## Rights review status
 
-- official_terms_or_rights_evidence_reviewed: 32
-- partial_official_evidence: 22
+- official_terms_or_rights_evidence_reviewed: 41
+- partial_official_evidence: 13
 - scoped_license_identified: 8
 - unresolved: 2
 
