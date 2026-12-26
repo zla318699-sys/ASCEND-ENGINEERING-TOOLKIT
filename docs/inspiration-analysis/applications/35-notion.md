@@ -1,5 +1,55 @@
 # 35 — Notion
 
+[A35 · سجل الفحص](../ACCESS_LEDGER.md#a35) · 2026-12-26 · [فهرس التطبيقات](../APPLICATION_INDEX.md)
+
+**Additional** · لفريق يجمع مستندات خاصة ومشتركة ومهامًا. [العنوان الأصلي](https://notion.so/) · [www.notion.com/](https://www.notion.com/)
+
+## OBSERVED · ما وصل إليه الفحص
+
+- **طلب المدخل** · 301 → [www.notion.so](https://www.notion.so/)، 307 → [www.notion.com](https://www.notion.com/) · HTTP 200 · `text/html`
+- **الدليل النصي** · أمكن قراءة وصف عام من المدخل أو وجهته. لا حكم على إتاحة المنتج الكامل أو الخطة المجانية.
+
+**Playwright** · عينة من [المسار العام](https://www.notion.com/) دون حساب.
+
+| النافذة | عرض المستند | أول عنوان مؤهّل ضمن العينة، بالبكسل | عناصر محتملة ضمن النطاق الرأسي | حركات جارية |
+|---|---:|---|---|---:|
+| 390×844 | 390px | `H1` عند (16، 104) بحجم 358×116، خط 40px، محاذاة `center`، لون `#000000` | 13 منها 4 روابط | 0 |
+| 1280×800 مع تقليل الحركة | 1280px | `H1` عند (72، 144) بحجم 1136×153، خط 80px، محاذاة `center`، لون `#000000` | 28 منها 10 روابط | 0 |
+
+- الاتجاه المحسوب `ltr`، ولغة الجذر `en-us`. لون خلفية `body` المصرّح به `#ffffff`، ولا يُستنتج منه اللون خلف النص. تساوى عرض المستند مع عرض النافذة الضيقة وقت القياس.
+- انتقل أول Tab إلى `A`، داخل حدود النافذة، وطابق `:focus-visible`.
+- لم تُلتقط حركة جارية على هدف ضمن المجال الرأسي في عينتي العرض الضيق. قد تظل هناك حركة بوسائل أخرى أو في وقت مختلف. لا يحدد العدّ غرض الحركة أو مسارها أو قيمتها التعليمية.
+
+## DOCUMENTED · المبدأ وحدوده
+
+[تقسيم سياق الفريق ووثائقه وأدواته](https://www.notion.com/)
+
+تجمع الصفحة سياق العمل في مساحة يمكن أن ترتبط بها مهام ووثائق، وتفصل أنواع الاستخدام.
+
+[دليل الحقوق أو حدود الاستعمال](https://www.notion.com/terms) · [دليل إضافي بنطاقه الخاص](https://www.notion.com/help/template-gallery-guidelines-and-terms) · تصنيف السجل السابق «مصدر حقوق». قد تختلف حقوق قالب بعينه عن حق الوصول إلى الخدمة. لم تعرض وجهة الشروط العامة نصًا كافيًا للقارئ.
+
+## PROPOSED · قرار قابل للاختبار في ASCEND
+
+[R03 المكتبة](../SCREEN_BY_SCREEN_ANALYSIS.md#r03) · [R09 الفصول والمؤسسة](../SCREEN_BY_SCREEN_ANALYSIS.md#r09) · [R23 الملاحظات](../SCREEN_BY_SCREEN_ANALYSIS.md#r23)
+
+اختار تحليل الشاشات المبدأ أيضًا في [R19 تفاصيل الفصل](../SCREEN_BY_SCREEN_ANALYSIS.md#r19).
+
+اربط تقريرًا فنيًا بمادة وفصل محددين. ضع شارة «خاص بي» على المسودة، وأنشئ معاينة مستقلة للمحتوى المراد تسليمه.
+
+- **الوسيلة** · FastAPI للتحقق من العضوية وPlaywright لاختبار تبديل الدور. مهارة ascend-toolkit-governance لنطاق المشاركة. [حالة الترشيح والبدائل والكلفة](../LIBRARY_AND_SKILLS_MAPPING.md).
+- **اختبار قبول مستقبلي** · المعلم لا يقرأ المسودة من الرابط المباشر أو نتيجة البحث. تسليم نسخة مأذونة لا يكشف سجل التحرير الخاص.
+- يشمل الاختبار [العربية واللمس ولوحة المفاتيح والبديل الساكن](../ACCESSIBILITY_AND_PERFORMANCE.md). لا يُنقل أصل من المرجع.
+
+## UNVERIFIED · ما بقي مفتوحًا
+
+قواعد عزل مساحة المؤسسة أو ترخيص أي قالب. التفاعل مع مدخل عام لا يثبت سلوك المنتج داخليًا. لم تُفحص تجربة قارئ شاشة أو هاتف فعلي أو اكتمال RTL أو أداء التحميل. لم يُتحقق من الصوت أو مشهد 3D أو دورة الفراغ والتحميل والخطأ داخل المنتج. [كيف يُقرأ القياس](../METHODOLOGY_AND_EVIDENCE.md).
+
+---
+
+<details>
+<summary>الجولة الأولى عند 9c4e878 · النتائج والحدود التالية تخص تلك الجولة فقط</summary>
+
+
 Review date: 2026-12-26. Scope: public official material only; no sign-in, paid access, account connection or external content reuse.
 
 ## Evidence and access
@@ -36,3 +86,5 @@ No sign-in, live page editing, API or search invocation. 2D/motion/3D, responsiv
 Existing registry records service ownership and template authors' rights: https://www.notion.com/terms and https://www.notion.com/help/template-gallery-guidelines-and-terms. Template terms do not license reuse of the service or individual templates.
 
 No copied visual assets, product code, audio, video or third-party screenshots. The proposal is conceptual and does not assert that ASCEND currently implements it. All runtime testing requires separate implementation scope and appropriate isolated fixtures.
+
+</details>

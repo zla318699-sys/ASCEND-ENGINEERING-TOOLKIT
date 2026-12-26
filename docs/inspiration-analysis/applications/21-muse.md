@@ -1,5 +1,44 @@
 # 21. Muse
 
+[A21 · سجل الفحص](../ACCESS_LEDGER.md#a21) · 2026-12-26 · [فهرس التطبيقات](../APPLICATION_INDEX.md)
+
+**Knowledge** · لمن يبني أفكاره تدريجيًا داخل لوحات متداخلة. [العنوان الأصلي](https://museapp.com/) · [allume.com/](https://allume.com/)
+
+## OBSERVED · ما وصل إليه الفحص
+
+- **طلب المدخل** · 301 → [allume.com](https://allume.com/) · تعذّر اكتمال الرد مرتين، عند مهلة 16 ثم 35 ثانية.
+- **الدليل النصي** · قرأ قارئ الويب وصف Allume، ويؤيد الدليل انتقال الاسم من Muse. لم يكتمل الطلب المحلي.
+
+**Playwright** · لم يكتمل القياس (`net::ERR_CONNECTION_TIMED_OUT`).
+
+## DOCUMENTED · المبدأ وحدوده
+
+[صفحة Allume ومدخل اللوحات المتداخلة بعد تغيير الاسم](https://allume.com/) · [مرجع مكمّل](https://allume.com/allume-faq/)
+
+تصف الصفحة لوحة تحتوي لوحات أخرى مع صندوق وارد للأفكار. يوضح دليل المزود أن اسم Muse تغيّر.
+
+[دليل الحقوق أو حدود الاستعمال](https://allume.com/terms) · تصنيف السجل السابق «مصدر حقوق». تغير الاسم موثق. لا تُفهم منه إحالة حقوق لوحات المستخدمين إلى مشروع آخر.
+
+## PROPOSED · قرار قابل للاختبار في ASCEND
+
+[R11 قصر الذاكرة](../SCREEN_BY_SCREEN_ANALYSIS.md#r11) · [R13 خريطة المفاهيم](../SCREEN_BY_SCREEN_ANALYSIS.md#r13)
+
+في قصر الذاكرة مثّل الحاسب كمسار من الجهاز إلى القطعة إلى سؤالها. اعرض المسار نصيًا في كل مستوى كي لا يعتمد الرجوع على التكبير.
+
+- **الوسيلة** · React Router لمسار قابل للعودة وSVG لنقاط الاختيار. مهارة ascend-design-system لمسار القراءة في RTL. [حالة الترشيح والبدائل والكلفة](../LIBRARY_AND_SKILLS_MAPPING.md).
+- **اختبار قبول مستقبلي** · من المستوى الثالث، يرجع الضغط مرة إلى القطعة نفسها. يعمل المسار بالقائمة وحدها ويُرفض رابط لا يخص الطالب.
+- يشمل الاختبار [العربية واللمس ولوحة المفاتيح والبديل الساكن](../ACCESSIBILITY_AND_PERFORMANCE.md). لا يُنقل أصل من المرجع.
+
+## UNVERIFIED · ما بقي مفتوحًا
+
+تنفيذ الإيماءات العميقة وحفظ الموضع في تطبيق حي. لم تُختبر وظيفة داخل المنتج أو تُقس مسافات الواجهة وألوانها تحت حمل كامل. لم تُفحص تجربة قارئ شاشة أو هاتف فعلي أو اكتمال RTL أو أداء التحميل. لم يُتحقق من الصوت أو مشهد 3D أو دورة الفراغ والتحميل والخطأ داخل المنتج. [كيف يُقرأ القياس](../METHODOLOGY_AND_EVIDENCE.md).
+
+---
+
+<details>
+<summary>الجولة الأولى عند 9c4e878 · النتائج والحدود التالية تخص تلك الجولة فقط</summary>
+
+
 **تحقق / verification:** 2026-12-26 · PUBLIC_LANDING_RETRIEVED · product capability DOCUMENTED, not runtime-tested.
 
 ## Evidence and provenance
@@ -49,3 +88,5 @@ Reference only. No permission to reproduce or redistribute interface screenshots
 No actual nested board UI, theme colors, transitions, MCP access, Apple device support, price or asset license validated beyond official documentation.
 
 [Registry evidence](../../../registries/inspiration-library.json) · [Direct HTTP and rights audit](../../inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md)
+
+</details>

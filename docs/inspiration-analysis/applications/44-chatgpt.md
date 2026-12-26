@@ -1,5 +1,44 @@
 # 44 — ChatGPT
 
+[A44 · سجل الفحص](../ACCESS_LEDGER.md#a44) · 2026-12-26 · [فهرس التطبيقات](../APPLICATION_INDEX.md)
+
+**Additional** · لمتعلم يطلب حوارًا تعليميًا يتدرج في المساعدة. [المدخل المسجّل](https://chatgpt.com/)
+
+## OBSERVED · ما وصل إليه الفحص
+
+- **طلب المدخل** · HTTP 200 · `text/html`
+- **الدليل النصي** · أمكن قراءة وصف عام من المدخل أو وجهته. لا حكم على إتاحة المنتج الكامل أو الخطة المجانية.
+
+اقتصر هذا البند على وصف وضع الدراسة، من دون جلسة محادثة أو تحميل مادة.
+
+## DOCUMENTED · المبدأ وحدوده
+
+[دليل وضع الدراسة في مركز المساعدة](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt)
+
+يصف الدليل أسئلة على مراحل ويقر بإمكان صدور جواب مباشر أحيانًا. هذا يجعل ضبط الكشف مسؤولية تصميمية صريحة.
+
+[دليل الحقوق أو حدود الاستعمال](https://openai.com/policies/terms-of-use/) · تصنيف السجل السابق «مصدر حقوق». لا تُخلط شروط المخرجات بحقوق الخدمة. أعادت وجهة الشروط سياقًا إقليميًا، فلا تعمم على كل حساب.
+
+## PROPOSED · قرار قابل للاختبار في ASCEND
+
+[R07 اسأل](../SCREEN_BY_SCREEN_ANALYSIS.md#r07) · [R02 بيئة المذاكرة](../SCREEN_BY_SCREEN_ANALYSIS.md#r02)
+
+لجزء في Visual Basic ثبّت حالة «مستني محاولتك» حتى تصل محاولة. يُسمح بسؤال توضيحي من الملف، ولا يدخل مفتاح الحل في سياق التلميح.
+
+- **الوسيلة** · عقد حالة مع Pytest ولا حاجة لاستدعاء نموذج. مهارة ascend-learning-engine لحدود الحوار. [حالة الترشيح والبدائل والكلفة](../LIBRARY_AND_SKILLS_MAPPING.md).
+- **اختبار قبول مستقبلي** · اختبار معلّم بقيمة سرية اصطناعية لا يجدها في النص أو بيانات التلميح أو السجل قبل التسليم. يعمل المسار أيضًا مع إيقاف النماذج.
+- يشمل الاختبار [العربية واللمس ولوحة المفاتيح والبديل الساكن](../ACCESSIBILITY_AND_PERFORMANCE.md). لا يُنقل أصل من المرجع.
+
+## UNVERIFIED · ما بقي مفتوحًا
+
+نتائج محادثة نموذج حقيقي أو التزامه بالتلميحات. لم تُختبر وظيفة داخل المنتج أو تُقس مسافات الواجهة وألوانها تحت حمل كامل. لم تُفحص تجربة قارئ شاشة أو هاتف فعلي أو اكتمال RTL أو أداء التحميل. لم يُتحقق من الصوت أو مشهد 3D أو دورة الفراغ والتحميل والخطأ داخل المنتج. [كيف يُقرأ القياس](../METHODOLOGY_AND_EVIDENCE.md).
+
+---
+
+<details>
+<summary>الجولة الأولى عند 9c4e878 · النتائج والحدود التالية تخص تلك الجولة فقط</summary>
+
+
 Review date: 2026-12-26. Scope: public official material only; no sign-in, paid access, account connection or external content reuse.
 
 ## Evidence and access
@@ -36,3 +75,5 @@ No live response, file upload, model or account access, paid API, visual screens
 Existing official source https://openai.com/policies/terms-of-use/ reserves service ownership separately from output rights; no assumption of UI, logos or third-party content rights. No design or branding copied.
 
 No copied visual assets, product code, audio, video or third-party screenshots. The proposal is conceptual and does not assert that ASCEND currently implements it. All runtime testing requires separate implementation scope and appropriate isolated fixtures.
+
+</details>

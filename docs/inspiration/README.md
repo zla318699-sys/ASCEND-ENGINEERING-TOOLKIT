@@ -48,3 +48,33 @@ ADE owns tokens and motion; Figma owns layout/flows. Botanical Luxury default; s
 ## Comparative research extension
 
 See [ASCEND Inspiration Analysis Library](../inspiration-analysis/README.md) for 64 individual documentary analyses, exact evidence/limitations, the expanded [22 screen matrix](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md), and original, unimplemented proposals. This supplements the prior rows and rights audit without replacing them.
+
+## قرارات الشاشات بعد فحص V4
+
+يتبع هذا الجدول المكمّل ترتيب الصفوف الأصلية أعلاه. يفتح رقم المسار المبادئ وتبرير الاختيار والسلوك المقترح واختبار القبول. كل أولوية **PROPOSED**، والوصول إلى مرجع أو إطار لا يثبت تشغيل ميزة. راجع [سجل الفحص](../inspiration-analysis/ACCESS_LEDGER.md) قبل استعمال دليل قديم. أُضيفت الملاحظات بعد التحقق من إطاريها في ملف التصميم.
+
+| المسار | الشاشة | المراجع الأقرب للمهمة | الأولوية |
+|---|---|---|---|
+| [R01](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r01) | اليوم · Today / Home | Things 3 · Apple Fitness+ · Finch · Todoist | P0 |
+| [R02](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r02) | بيئة المذاكرة · Study Environment | Brilliant · StudyFetch · Khanmigo · Arc | P0 |
+| [R03](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r03) | المكتبة · Library | NotebookLM · Readwise Reader · Goodnotes · Heptabase | P0 |
+| [R04](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r04) | المراجعة المتباعدة · Review | Anki · RemNote · Gizmo · Duolingo | P0 |
+| [R05](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r05) | الامتحانات · Exams | Knowt · Quizlet · Wayground · Kahoot | P0 |
+| [R06](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r06) | خطة الأسبوع · Weekly Plan | Structured · Sunsama · Motion (planner) · Things 3 | P1 |
+| [R07](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r07) | اسأل · Ask / AI Tutor | NotebookLM · Khanmigo · Perplexity · ChatGPT | P0 |
+| [R08](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r08) | مستواك · Your Level | Apple Fitness+ · Finch · Habitica · Anki | P1 |
+| [R09](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r09) | الفصول والمؤسسة · Classes | Moodle · Wayground · Notion · Kahoot | P0 |
+| [R10](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r10) | استوديو الشكل · Look Studio | Figma · visionOS · Rive · Craft | P1 |
+| [R11](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r11) | قصر الذاكرة · Memory Palace | Rooms · Muse · Monument Valley · Obsidian | P2 |
+| [R12](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r12) | إعدادات المذاكرة · Study Settings | Structured · Motion (planner) · Endel · Focus To-Do | P0 |
+| [R13](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r13) | خريطة المفاهيم · Concept Map | Obsidian · Heptabase · Milanote · NotebookLM | P1 |
+| [R14](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r14) | دروس المادة · Subject Lessons | Brilliant · Duolingo · Mimo · Moodle | P0 |
+| [R15](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r15) | الدرس · Lesson | Brilliant · Khanmigo · Mimo · Craft | P0 |
+| [R16](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r16) | دفتر الأخطاء · Mistake Notebook | RemNote · Duolingo · Gizmo · Stoic | P1 |
+| [R17](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r17) | استوديو التعلّم · Learning Studio | Labster · PhET · Complete Anatomy · Mimo | P1 |
+| [R18](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r18) | المحاكاة · Simulation | Cisco Packet Tracer · PhET · Rive · Spline | P1 |
+| [R19](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r19) | تفاصيل الفصل · Class Details | Moodle · Wayground · Kahoot · Notion | P0 |
+| [R20](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r20) | الدخول والتثبيت · Sign In / PWA | Finch · Headspace · Linear · Raycast | P0 |
+| [R21](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r21) | الاستراحة · Break | Focus To-Do · Calm · Endel · Forest | P2 |
+| [R22](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r22) | صفحة غير موجودة · 404 | Raycast · Linear · Obsidian | P0 |
+| [R23](../inspiration-analysis/SCREEN_BY_SCREEN_ANALYSIS.md#r23) | الملاحظات · Notes | Craft · Goodnotes · Readwise Reader · RemNote | P1 |

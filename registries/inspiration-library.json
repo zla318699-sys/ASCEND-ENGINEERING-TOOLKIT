@@ -4226,5 +4226,5324 @@
         "rights_classification": "unchanged"
       }
     ]
+  },
+  "analysis_followup_2026_12_26": {
+    "review_date": "2026-12-26",
+    "base_commit": "a6924023a790fdd8e05355363321404aeab6e492",
+    "prior_review_commit": "9c4e87868c2d33f677430a81766b64b38b01111c",
+    "index": "docs/inspiration-analysis/README.md",
+    "ledger": "docs/inspiration-analysis/ACCESS_LEDGER.md",
+    "method": "docs/inspiration-analysis/METHODOLOGY_AND_EVIDENCE.md",
+    "key": "A01..A54 and D01..D10 are one-based references to the two original arrays. HTTP status, document evidence, viewport measurements and product interactions have separate scopes. No asset reuse authorized.",
+    "counts": {
+      "applications": 54,
+      "design_sources": 10,
+      "http_originals_attempted": 63,
+      "public_dom_two_widths": 45,
+      "documentary_only": 19,
+      "craft_attempts": 14,
+      "craft_evidence_ids": 13,
+      "public_details_round_trips": 3,
+      "limited_simulation_products": 1,
+      "authenticated_product_tests": 0
+    },
+    "records": {
+      "A01": {
+        "registry": "entries",
+        "registry_index": 1,
+        "analysis_path": "docs/inspiration-analysis/applications/01-headspace.md",
+        "original_url": "https://www.headspace.com/",
+        "current_reference_url": "https://www.headspace.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.headspace.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.headspace.com/terms-and-conditions"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:41:57+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.headspace.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:56:52.591Z",
+          "status": 200,
+          "path_without_query": "https://www.headspace.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 13,
+            "links_y": 6,
+            "heading": {
+              "tag": "H2",
+              "x": 44,
+              "y": 167,
+              "w": 303,
+              "h": 36,
+              "font": "36.0",
+              "align": "center",
+              "fg": "#2d2c2b",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 1,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 1,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 25,
+            "links_y": 14,
+            "heading": {
+              "tag": "H2",
+              "x": 472,
+              "y": 199,
+              "w": 336,
+              "h": 44,
+              "font": "40.0",
+              "align": "center",
+              "fg": "#2d2c2b",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": true
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R01",
+          "R21"
+        ],
+        "shortlisted_by": [
+          "R20"
+        ]
+      },
+      "A02": {
+        "registry": "entries",
+        "registry_index": 2,
+        "analysis_path": "docs/inspiration-analysis/applications/02-endel.md",
+        "original_url": "https://endel.io/",
+        "current_reference_url": "https://endel.io/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://endel.io/"
+        ],
+        "rights_source_urls": [
+          "https://endel.io/terms",
+          "https://endel.zendesk.com/hc/en-us/sections/360001183999-Legal"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:08+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://endel.io/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R12",
+          "R21"
+        ],
+        "shortlisted_by": [
+          "R12",
+          "R21"
+        ]
+      },
+      "A03": {
+        "registry": "entries",
+        "registry_index": 3,
+        "analysis_path": "docs/inspiration-analysis/applications/03-apple-fitness-plus.md",
+        "original_url": "https://www.apple.com/apple-fitness-plus/",
+        "current_reference_url": "https://www.apple.com/apple-fitness-plus/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.apple.com/apple-fitness-plus/"
+        ],
+        "rights_source_urls": [
+          "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:08+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.apple.com/apple-fitness-plus/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:57:07.075Z",
+          "status": 200,
+          "path_without_query": "https://www.apple.com/apple-fitness-plus/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 8,
+            "links_y": 6,
+            "heading": {
+              "tag": "H1",
+              "x": 24,
+              "y": 628,
+              "w": 115,
+              "h": 22,
+              "font": "34.0",
+              "align": "start",
+              "fg": "#1d1d1f",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 2,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 29,
+            "links_y": 17,
+            "heading": {
+              "tag": "H1",
+              "x": 150,
+              "y": 498,
+              "w": 160,
+              "h": 30,
+              "font": "34.0",
+              "align": "start",
+              "fg": "#1d1d1f",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R01",
+          "R08"
+        ],
+        "shortlisted_by": [
+          "R01",
+          "R08"
+        ]
+      },
+      "A04": {
+        "registry": "entries",
+        "registry_index": 4,
+        "analysis_path": "docs/inspiration-analysis/applications/04-things-3.md",
+        "original_url": "https://culturedcode.com/things/",
+        "current_reference_url": "https://culturedcode.com/things/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://culturedcode.com/things/support/articles/4001304/"
+        ],
+        "rights_source_urls": [
+          "https://culturedcode.com/terms/"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:08+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://culturedcode.com/things/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:44:47+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_a6be6d89285eefc371bb8b64ca93b2bd07f48e37ef319009c5f9502e77e68c37",
+          "session_closed": true,
+          "resolved_url": "https://culturedcode.com/things/",
+          "ready": "complete",
+          "lang": "en",
+          "links": 82,
+          "forms": 1,
+          "image_tags": 39,
+          "document_box": [
+            390,
+            11574
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:48:50.270Z",
+          "status": 200,
+          "path_without_query": "https://culturedcode.com/things/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 5,
+            "heading": null,
+            "body_bg": "#f2f5f7",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 5,
+            "heading": null,
+            "body_bg": "#f2f5f7",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R01",
+          "R06"
+        ],
+        "shortlisted_by": [
+          "R01",
+          "R06"
+        ]
+      },
+      "A05": {
+        "registry": "entries",
+        "registry_index": 5,
+        "analysis_path": "docs/inspiration-analysis/applications/05-linear.md",
+        "original_url": "https://linear.app/",
+        "current_reference_url": "https://linear.app/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://linear.app/"
+        ],
+        "rights_source_urls": [
+          "https://linear.app/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:10+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://linear.app/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:57:17.466Z",
+          "status": 200,
+          "path_without_query": "https://linear.app/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 32,
+            "links_y": 7,
+            "heading": {
+              "tag": "H1",
+              "x": 23,
+              "y": 225,
+              "w": 343,
+              "h": 64,
+              "font": "24.0",
+              "align": "start",
+              "fg": "#f7f8f8",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#ffffff",
+            "running_y": 8,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 1,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 40,
+            "links_y": 12,
+            "heading": {
+              "tag": "H1",
+              "x": 40,
+              "y": 297,
+              "w": 1198,
+              "h": 88,
+              "font": "44.0",
+              "align": "start",
+              "fg": "#f7f8f8",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#ffffff",
+            "running_y": 1,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R12",
+          "R22"
+        ],
+        "shortlisted_by": [
+          "R20",
+          "R22"
+        ]
+      },
+      "A06": {
+        "registry": "entries",
+        "registry_index": 6,
+        "analysis_path": "docs/inspiration-analysis/applications/06-finch.md",
+        "original_url": "https://finchcare.com/",
+        "current_reference_url": "https://finchcare.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://help.finchcare.com/hc/en-us/articles/37779940291213-Creating-and-Completing-Goals",
+          "https://finchcare.com/"
+        ],
+        "rights_source_urls": [
+          "https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:10+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://finchcare.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:57:37.161Z",
+          "status": 200,
+          "path_without_query": "https://finchcare.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "41-300",
+            "controls_y": 4,
+            "links_y": 4,
+            "heading": {
+              "tag": "H1",
+              "x": 16,
+              "y": 139,
+              "w": 358,
+              "h": 72,
+              "font": "32.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "41-300",
+            "controls_y": 3,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 290,
+              "y": 299,
+              "w": 700,
+              "h": 117,
+              "font": "52.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R01",
+          "R20"
+        ],
+        "shortlisted_by": [
+          "R01",
+          "R08",
+          "R20"
+        ]
+      },
+      "A07": {
+        "registry": "entries",
+        "registry_index": 7,
+        "analysis_path": "docs/inspiration-analysis/applications/07-brilliant.md",
+        "original_url": "https://brilliant.org/",
+        "current_reference_url": "https://brilliant.org/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://brilliant.org/"
+        ],
+        "rights_source_urls": [
+          "https://brilliant.org/terms-of-use/"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:41:57+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://brilliant.org/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:44:59+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "timed_out",
+          "evidence_id": null,
+          "session_closed": true
+        },
+        "browser": {
+          "at": "2026-12-26T06:49:56.352Z",
+          "status": 200,
+          "path_without_query": "https://brilliant.org/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 2,
+            "heading": {
+              "tag": "H1",
+              "x": 22,
+              "y": 330,
+              "w": 347,
+              "h": 79,
+              "font": "36.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#ffffff",
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 8,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 385,
+              "y": 121,
+              "w": 509,
+              "h": 119,
+              "font": "54.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#ffffff",
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R02",
+          "R15"
+        ],
+        "shortlisted_by": [
+          "R02",
+          "R14",
+          "R15"
+        ]
+      },
+      "A08": {
+        "registry": "entries",
+        "registry_index": 8,
+        "analysis_path": "docs/inspiration-analysis/applications/08-labster.md",
+        "original_url": "https://www.labster.com/",
+        "current_reference_url": "https://www.labster.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.labster.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.labster.com/terms-of-service-and-use"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:10+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.labster.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:58:00.954Z",
+          "status": 200,
+          "path_without_query": "https://www.labster.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 15,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 19,
+              "y": 160,
+              "w": 351,
+              "h": 185,
+              "font": "38.6",
+              "align": "start",
+              "fg": "#fab40e",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 22,
+            "links_y": 8,
+            "heading": {
+              "tag": "H1",
+              "x": 60,
+              "y": 428,
+              "w": 540,
+              "h": 156,
+              "font": "52.0",
+              "align": "start",
+              "fg": "#fab40e",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R17",
+          "R18"
+        ],
+        "shortlisted_by": [
+          "R17"
+        ]
+      },
+      "A09": {
+        "registry": "entries",
+        "registry_index": 9,
+        "analysis_path": "docs/inspiration-analysis/applications/09-phet.md",
+        "original_url": "https://phet.colorado.edu/",
+        "current_reference_url": "https://phet.colorado.edu/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://phet.colorado.edu/en/about",
+          "https://phet.colorado.edu/nn/inclusive-design/features"
+        ],
+        "rights_source_urls": [
+          "https://phet.colorado.edu/en/licensing"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:11+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://phet.colorado.edu/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:45:36+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_b2fc956cd5f03b8a459ae383a39085aa9c57a5e5816cc2bb2554a3f405a2c891",
+          "session_closed": true,
+          "resolved_url": "https://phet.colorado.edu/",
+          "ready": "complete",
+          "lang": "en",
+          "links": 14,
+          "forms": 0,
+          "image_tags": 6,
+          "document_box": [
+            390,
+            1940
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:49:31.327Z",
+          "status": 200,
+          "path_without_query": "https://phet.colorado.edu/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 4,
+            "heading": null,
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 16,
+            "links_y": 10,
+            "heading": null,
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "public_sample": [
+          {
+            "at": "2026-12-26T07:09:47.939Z",
+            "lang": "en",
+            "url": "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity_en.html",
+            "status": 200,
+            "meta": {
+              "language": "en",
+              "dir": "ltr",
+              "langTitle": false,
+              "vw": 1280,
+              "scroll": 1280,
+              "main": 0,
+              "radios": 3,
+              "buttons": 14
+            },
+            "tabCount": 5,
+            "start": {
+              "tag": "INPUT",
+              "type": "radio",
+              "focusIndex": 0,
+              "active": [
+                0
+              ],
+              "arabicLabel": false
+            },
+            "forward": {
+              "tag": "INPUT",
+              "type": "radio",
+              "focusIndex": 1,
+              "active": [
+                1
+              ],
+              "arabicLabel": false
+            },
+            "descriptiveTextChanged": true,
+            "back": {
+              "tag": "INPUT",
+              "type": "radio",
+              "focusIndex": 0,
+              "active": [
+                0
+              ],
+              "arabicLabel": false
+            },
+            "selectionChanged": true,
+            "selectionRestored": true,
+            "focusSequence": [
+              "submit",
+              "submit",
+              "checkbox",
+              "submit",
+              "radio"
+            ]
+          },
+          {
+            "at": "2026-12-26T07:10:23.898Z",
+            "lang": "ar",
+            "url": "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity_ar.html",
+            "status": 200,
+            "meta": {
+              "language": "ar",
+              "dir": "ltr",
+              "langTitle": true,
+              "vw": 390,
+              "scroll": 390,
+              "main": 0,
+              "radios": 3,
+              "buttons": 14
+            },
+            "tabCount": 5,
+            "start": {
+              "tag": "INPUT",
+              "type": "radio",
+              "focusIndex": 0,
+              "active": [
+                0
+              ],
+              "arabicLabel": true
+            },
+            "forward": {
+              "tag": "INPUT",
+              "type": "radio",
+              "focusIndex": 1,
+              "active": [
+                1
+              ],
+              "arabicLabel": true
+            },
+            "descriptiveTextChanged": true,
+            "back": {
+              "tag": "INPUT",
+              "type": "radio",
+              "focusIndex": 0,
+              "active": [
+                0
+              ],
+              "arabicLabel": true
+            },
+            "selectionChanged": true,
+            "selectionRestored": true,
+            "focusSequence": [
+              "submit",
+              "submit",
+              "checkbox",
+              "submit",
+              "radio"
+            ]
+          }
+        ],
+        "product_runtime": "OBSERVED_limited_public_simulation",
+        "proposal_routes": [
+          "R17",
+          "R18"
+        ],
+        "shortlisted_by": [
+          "R17",
+          "R18"
+        ]
+      },
+      "A10": {
+        "registry": "entries",
+        "registry_index": 10,
+        "analysis_path": "docs/inspiration-analysis/applications/10-cisco-packet-tracer.md",
+        "original_url": "https://www.netacad.com/",
+        "current_reference_url": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/40750372-65f7-5d72-927c-7481011af888/en-US/assets/14.8.1-packet-tracer---tcp-and-udp-communications.pdf_en-US_f95e3558-63c4-4fd6-bea1-6d81e4f40d69.pdf#page=1"
+        ],
+        "rights_source_urls": [
+          "https://www.netacad.com/netacad/tnc/netacad-terms-and-conditions-ar.pdf"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:12+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.netacad.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:45:58+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_3a8907dc823b3175df456cf45455d1efbad78a33128a44b40ed4836cb9d8d0cc",
+          "session_closed": true,
+          "resolved_url": "https://www.netacad.com/",
+          "ready": "complete",
+          "lang": "en-US",
+          "links": 0,
+          "forms": 0,
+          "image_tags": 0,
+          "document_box": [
+            390,
+            844
+          ]
+        },
+        "initial_public_sample": {
+          "at": "2026-12-26T06:56:46.084Z",
+          "status": 200,
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "0",
+            "controls_y": 0,
+            "links_y": 0,
+            "heading": null,
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 1,
+            "reduced": false
+          }
+        },
+        "browser": {
+          "at": "2026-12-26T07:14:37.301Z",
+          "status": 200,
+          "path_without_query": "https://www.netacad.com/courses/getting-started-cisco-packet-tracer",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 10,
+            "links_y": 4,
+            "heading": null,
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 2,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 2,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 13,
+            "links_y": 5,
+            "heading": null,
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 2,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R18",
+          "R17"
+        ],
+        "shortlisted_by": [
+          "R18"
+        ]
+      },
+      "A11": {
+        "registry": "entries",
+        "registry_index": 11,
+        "analysis_path": "docs/inspiration-analysis/applications/11-duolingo.md",
+        "original_url": "https://www.duolingo.com/",
+        "current_reference_url": "https://www.duolingo.com/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://blog.duolingo.com/guide-to-duolingo-practice-hub/"
+        ],
+        "rights_source_urls": [
+          "https://ios-api-cf.duolingo.com/terms",
+          "https://www.duolingo.com/terms?wantsPlainInfo=1"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:12+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.duolingo.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:50:52.496Z",
+          "status": 200,
+          "path_without_query": "https://www.duolingo.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 3,
+            "links_y": 2,
+            "heading": {
+              "tag": "H1",
+              "x": 23,
+              "y": 472,
+              "w": 345,
+              "h": 220,
+              "font": "32.0",
+              "align": "center",
+              "fg": "#4b4b4b",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 47,
+            "links_y": 44,
+            "heading": {
+              "tag": "H1",
+              "x": 654,
+              "y": 282,
+              "w": 480,
+              "h": 74,
+              "font": "32.0",
+              "align": "center",
+              "fg": "#4b4b4b",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R04",
+          "R14"
+        ],
+        "shortlisted_by": [
+          "R04",
+          "R14",
+          "R16"
+        ]
+      },
+      "A12": {
+        "registry": "entries",
+        "registry_index": 12,
+        "analysis_path": "docs/inspiration-analysis/applications/12-complete-anatomy.md",
+        "original_url": "https://3d4medical.com/",
+        "current_reference_url": "https://3d4medical.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://3d4medical.com/"
+        ],
+        "rights_source_urls": [
+          "https://3d4medical.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:13+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://3d4medical.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:58:46.678Z",
+          "status": 200,
+          "path_without_query": "https://3d4medical.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 15,
+            "links_y": 9,
+            "heading": {
+              "tag": "H1",
+              "x": 125,
+              "y": 220,
+              "w": 140,
+              "h": 21,
+              "font": "18.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 16,
+            "links_y": 10,
+            "heading": {
+              "tag": "H1",
+              "x": 540,
+              "y": 254,
+              "w": 200,
+              "h": 30,
+              "font": "25.6",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R17",
+          "R18"
+        ],
+        "shortlisted_by": [
+          "R17"
+        ]
+      },
+      "A13": {
+        "registry": "entries",
+        "registry_index": 13,
+        "analysis_path": "docs/inspiration-analysis/applications/13-notebooklm.md",
+        "original_url": "https://notebooklm.google.com/",
+        "current_reference_url": "https://notebook.google.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://support.google.com/gemininotebook/answer/16179559?hl=en",
+          "https://support.google.com/gemininotebook/answer/16164461?hl=en"
+        ],
+        "rights_source_urls": [
+          "https://support.google.com/gemininotebook/answer/17004255?hl=en"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:13+00:00",
+          "redirects": [
+            [
+              301,
+              "https://notebook.google.com/"
+            ]
+          ],
+          "status": 200,
+          "final_url": "https://notebook.google.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:46:09+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_f51f61a9e2c2fe3c1645c3191bf21fead28215375f6b9ba84fbe840fcafb6ef5",
+          "session_closed": true,
+          "resolved_url": "https://notebook.google.com/trynow",
+          "ready": "complete",
+          "lang": "en-US",
+          "links": 6,
+          "forms": 0,
+          "image_tags": 3,
+          "document_box": [
+            390,
+            844
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:51:12.703Z",
+          "status": 200,
+          "path_without_query": "https://notebook.google.com/trynow",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "41-300",
+            "controls_y": 5,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 76,
+              "y": 266,
+              "w": 239,
+              "h": 117,
+              "font": "48.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 128,
+              "y": 200,
+              "w": 398,
+              "h": 160,
+              "font": "80.0",
+              "align": "start",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R03",
+          "R07"
+        ],
+        "shortlisted_by": [
+          "R03",
+          "R07",
+          "R13"
+        ]
+      },
+      "A14": {
+        "registry": "entries",
+        "registry_index": 14,
+        "analysis_path": "docs/inspiration-analysis/applications/14-studyfetch.md",
+        "original_url": "https://www.studyfetch.com/",
+        "current_reference_url": "https://www.studyfetch.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.studyfetch.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.studyfetch.com/legal/tos"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:14+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.studyfetch.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:55:35.754Z",
+          "status": 200,
+          "path_without_query": "https://www.studyfetch.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 12,
+            "links_y": 7,
+            "heading": {
+              "tag": "H2",
+              "x": 40,
+              "y": 309,
+              "w": 310,
+              "h": 28,
+              "font": "20.0",
+              "align": "start",
+              "fg": "#111827",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": null,
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 15,
+            "links_y": 8,
+            "heading": {
+              "tag": "H2",
+              "x": 440,
+              "y": 297,
+              "w": 400,
+              "h": 28,
+              "font": "20.0",
+              "align": "start",
+              "fg": "#111827",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R02",
+          "R07"
+        ],
+        "shortlisted_by": [
+          "R02"
+        ]
+      },
+      "A15": {
+        "registry": "entries",
+        "registry_index": 15,
+        "analysis_path": "docs/inspiration-analysis/applications/15-remnote.md",
+        "original_url": "https://www.remnote.com/",
+        "current_reference_url": "https://www.remnote.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.remnote.com/",
+          "https://www.remnote.com/feature/spaced-repetition"
+        ],
+        "rights_source_urls": [
+          "https://help.remnote.com/en/articles/8766549-can-i-sell-content-i-ve-created-in-remnote"
+        ],
+        "prior_rights_status": "partial_official_evidence",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:15+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.remnote.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:55:52.808Z",
+          "status": 200,
+          "path_without_query": "https://www.remnote.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 3,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 16,
+              "y": 198,
+              "w": 358,
+              "h": 135,
+              "font": "36.0",
+              "align": "center",
+              "fg": "#292936",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 28,
+            "links_y": 26,
+            "heading": {
+              "tag": "H1",
+              "x": 172,
+              "y": 179,
+              "w": 936,
+              "h": 50,
+              "font": "40.0",
+              "align": "center",
+              "fg": "#292936",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R04",
+          "R16",
+          "R23"
+        ],
+        "shortlisted_by": [
+          "R04",
+          "R16",
+          "R23"
+        ]
+      },
+      "A16": {
+        "registry": "entries",
+        "registry_index": 16,
+        "analysis_path": "docs/inspiration-analysis/applications/16-gizmo.md",
+        "original_url": "https://gizmo.ai/",
+        "current_reference_url": "https://gizmo.ai/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://help.gizmo.ai/en/articles/13906596-how-does-memorise-mode-work"
+        ],
+        "rights_source_urls": [
+          "https://gizmo.ai/terms-and-conditions"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:16+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://gizmo.ai/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:59:56.696Z",
+          "status": 200,
+          "path_without_query": "https://gizmo.ai/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 16,
+              "y": 176,
+              "w": 358,
+              "h": 96,
+              "font": "48.0",
+              "align": "center",
+              "fg": null,
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#2dd4c0",
+            "running_y": 3,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 3,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 7,
+            "links_y": 6,
+            "heading": {
+              "tag": "H1",
+              "x": 256,
+              "y": 176,
+              "w": 768,
+              "h": 192,
+              "font": "96.0",
+              "align": "center",
+              "fg": null,
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#2dd4c0",
+            "running_y": 5,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R04",
+          "R15"
+        ],
+        "shortlisted_by": [
+          "R04",
+          "R16"
+        ]
+      },
+      "A17": {
+        "registry": "entries",
+        "registry_index": 17,
+        "analysis_path": "docs/inspiration-analysis/applications/17-knowt.md",
+        "original_url": "https://knowt.com/",
+        "current_reference_url": "https://knowt.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://knowt.com/"
+        ],
+        "rights_source_urls": [
+          "https://knowt.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:16+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://knowt.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:56:09.933Z",
+          "status": 200,
+          "path_without_query": "https://knowt.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 4,
+            "links_y": 1,
+            "heading": {
+              "tag": "H1",
+              "x": 18,
+              "y": 98,
+              "w": 355,
+              "h": 68,
+              "font": "22.0",
+              "align": "center",
+              "fg": "#0d0d0d",
+              "bg": null
+            },
+            "body_bg": "#f7f8fa",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 10,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 398,
+              "y": 105,
+              "w": 484,
+              "h": 113,
+              "font": "44.0",
+              "align": "center",
+              "fg": "#0d0d0d",
+              "bg": null
+            },
+            "body_bg": "#f7f8fa",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R05",
+          "R04"
+        ],
+        "shortlisted_by": [
+          "R05"
+        ]
+      },
+      "A18": {
+        "registry": "entries",
+        "registry_index": 18,
+        "analysis_path": "docs/inspiration-analysis/applications/18-khanmigo.md",
+        "original_url": "https://www.khanacademy.org/khan-labs",
+        "current_reference_url": "https://khanmigo.ai/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://khanmigo.ai/"
+        ],
+        "rights_source_urls": [
+          "https://www.khanacademy.org/about/docs/khan-academy-terms-of-service",
+          "https://en.khanacademy.org/about/docs/khan-academy-terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:17+00:00",
+          "redirects": [
+            [
+              301,
+              "https://khanmigo.ai/"
+            ]
+          ],
+          "status": 200,
+          "final_url": "https://khanmigo.ai/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:46:24+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_7021a51f343028ae02eb039ffa31818ccdf11362126d781e29236950a45aa008",
+          "session_closed": true,
+          "resolved_url": "https://khanmigo.ai/",
+          "ready": "loading",
+          "lang": "en",
+          "links": 0,
+          "forms": 0,
+          "image_tags": 0,
+          "document_box": [
+            390,
+            844
+          ]
+        },
+        "initial_public_sample": {
+          "at": "2026-12-26T06:51:31.464Z",
+          "status": 200,
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "28",
+            "controls_y": 0,
+            "links_y": 0,
+            "heading": null,
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          }
+        },
+        "browser": {
+          "at": "2026-12-26T07:14:17.899Z",
+          "status": 200,
+          "path_without_query": "https://khanmigo.ai/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 460,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 9,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 50,
+              "y": 83,
+              "w": 290,
+              "h": 64,
+              "font": "28.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 12,
+            "links_y": 9,
+            "heading": {
+              "tag": "H1",
+              "x": 275,
+              "y": 181,
+              "w": 730,
+              "h": 104,
+              "font": "48.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R07",
+          "R15"
+        ],
+        "shortlisted_by": [
+          "R02",
+          "R07",
+          "R15"
+        ]
+      },
+      "A19": {
+        "registry": "entries",
+        "registry_index": 19,
+        "analysis_path": "docs/inspiration-analysis/applications/19-obsidian.md",
+        "original_url": "https://obsidian.md/",
+        "current_reference_url": "https://obsidian.md/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://obsidian.md/help/plugins/graph",
+          "https://obsidian.md/help/links"
+        ],
+        "rights_source_urls": [
+          "https://obsidian.md/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:17+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://obsidian.md/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:46:30+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_0ab0a79e0f6ebba7857a13536165c3667aaea32e0c80c8bb2f740fc7f775a860",
+          "session_closed": true,
+          "resolved_url": "https://obsidian.md/",
+          "ready": "complete",
+          "lang": "en",
+          "links": 124,
+          "forms": 0,
+          "image_tags": 5,
+          "document_box": [
+            390,
+            9127
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:49:09.287Z",
+          "status": 200,
+          "path_without_query": "https://obsidian.md/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 22,
+            "links_y": 21,
+            "heading": {
+              "tag": "H1",
+              "x": 20,
+              "y": 156,
+              "w": 351,
+              "h": 112,
+              "font": "50.7",
+              "align": "center",
+              "fg": "#eeeeee",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": "#0f0f0f",
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 11,
+            "links_y": 10,
+            "heading": {
+              "tag": "H1",
+              "x": 80,
+              "y": 186,
+              "w": 672,
+              "h": 60,
+              "font": "60.0",
+              "align": "start",
+              "fg": "#eeeeee",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": "#0f0f0f",
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": true
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R13",
+          "R16"
+        ],
+        "shortlisted_by": [
+          "R11",
+          "R13",
+          "R22"
+        ]
+      },
+      "A20": {
+        "registry": "entries",
+        "registry_index": 20,
+        "analysis_path": "docs/inspiration-analysis/applications/20-heptabase.md",
+        "original_url": "https://heptabase.com/",
+        "current_reference_url": "https://heptabase.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://heptabase.com/"
+        ],
+        "rights_source_urls": [
+          "https://heptabase.com/terms_of_service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:18+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://heptabase.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:55:28.625Z",
+          "status": 200,
+          "path_without_query": "https://heptabase.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 37,
+            "links_y": 4,
+            "heading": {
+              "tag": "H1",
+              "x": 66,
+              "y": 16,
+              "w": 90,
+              "h": 40,
+              "font": "18.0",
+              "align": "start",
+              "fg": "#2e2e2e",
+              "bg": null
+            },
+            "body_bg": "#f7f7f7",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 33,
+            "links_y": 8,
+            "heading": {
+              "tag": "H1",
+              "x": 94,
+              "y": 16,
+              "w": 90,
+              "h": 40,
+              "font": "18.0",
+              "align": "start",
+              "fg": "#2e2e2e",
+              "bg": null
+            },
+            "body_bg": "#f7f7f7",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R13",
+          "R23"
+        ],
+        "shortlisted_by": [
+          "R03",
+          "R13"
+        ]
+      },
+      "A21": {
+        "registry": "entries",
+        "registry_index": 21,
+        "analysis_path": "docs/inspiration-analysis/applications/21-muse.md",
+        "original_url": "https://museapp.com/",
+        "current_reference_url": "https://allume.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://allume.com/",
+          "https://allume.com/allume-faq/"
+        ],
+        "rights_source_urls": [
+          "https://allume.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:19+00:00",
+          "redirects": [
+            [
+              301,
+              "https://allume.com/"
+            ]
+          ],
+          "status": null,
+          "final_url": null,
+          "content_type": null,
+          "error": "timeout",
+          "followup": {
+            "at": "2026-12-26T02:43:45+00:00",
+            "mode": "retry",
+            "url": "https://museapp.com/",
+            "redirects": [
+              [
+                301,
+                "https://allume.com/"
+              ]
+            ],
+            "status": null,
+            "final_url": null,
+            "error": "timeout"
+          }
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:14:56.026Z",
+          "status": null,
+          "path_without_query": null,
+          "outcome": "incomplete",
+          "mobile": null,
+          "first_tab": null,
+          "reduced_running_y": null,
+          "desktop_reduced": null,
+          "details_round_trip": false,
+          "error": "net::ERR_CONNECTION_TIMED_OUT"
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R11",
+          "R13"
+        ],
+        "shortlisted_by": [
+          "R11"
+        ]
+      },
+      "A22": {
+        "registry": "entries",
+        "registry_index": 22,
+        "analysis_path": "docs/inspiration-analysis/applications/22-milanote.md",
+        "original_url": "https://milanote.com/",
+        "current_reference_url": "https://milanote.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://milanote.com/"
+        ],
+        "rights_source_urls": [
+          "https://milanote.com/legal/terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:20+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://milanote.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:00:06.982Z",
+          "status": 200,
+          "path_without_query": "https://milanote.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 2,
+            "links_y": 1,
+            "heading": {
+              "tag": "H1",
+              "x": 0,
+              "y": 84,
+              "w": 375,
+              "h": 152,
+              "font": "40.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#303b4b",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "BUTTON",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 3,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 0,
+              "y": 84,
+              "w": 1265,
+              "h": 133,
+              "font": "64.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#303b4b",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R13",
+          "R23"
+        ],
+        "shortlisted_by": [
+          "R13"
+        ]
+      },
+      "A23": {
+        "registry": "entries",
+        "registry_index": 23,
+        "analysis_path": "docs/inspiration-analysis/applications/23-anki.md",
+        "original_url": "https://apps.ankiweb.net/",
+        "current_reference_url": "https://apps.ankiweb.net/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://docs.ankiweb.net/manual/studying"
+        ],
+        "rights_source_urls": [
+          "https://github.com/ankitects/anki/blob/main/LICENSE"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:41:57+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://apps.ankiweb.net/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:42:48+00:00",
+          "viewport": [
+            1280,
+            800
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_c061be3ed284a9a78c974b13eff62e3716a9a6716823ef9755921eeb065cc051",
+          "session_closed": true,
+          "resolved_url": "https://apps.ankiweb.net/",
+          "ready": "complete",
+          "lang": "en",
+          "links": 28,
+          "forms": 0,
+          "image_tags": 8,
+          "document_box": [
+            1265,
+            4290
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:47:17.914Z",
+          "status": 200,
+          "path_without_query": "https://apps.ankiweb.net/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 4,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 20,
+              "y": 148,
+              "w": 350,
+              "h": 96,
+              "font": "40.0",
+              "align": "start",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 10,
+            "links_y": 10,
+            "heading": {
+              "tag": "H1",
+              "x": 147,
+              "y": 204,
+              "w": 986,
+              "h": 56,
+              "font": "48.0",
+              "align": "start",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R04",
+          "R16"
+        ],
+        "shortlisted_by": [
+          "R04",
+          "R08"
+        ]
+      },
+      "A24": {
+        "registry": "entries",
+        "registry_index": 24,
+        "analysis_path": "docs/inspiration-analysis/applications/24-structured.md",
+        "original_url": "https://structured.app/",
+        "current_reference_url": "https://structured.app/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://structured.app/"
+        ],
+        "rights_source_urls": [
+          "https://structured-app.notion.site/Terms-and-Conditions-of-the-Structured-App-9febd49e64e747ecbc158758e80b9803?pvs=4"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:21+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://structured.app/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:46:37+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_bf6a9c50313a6fd766cb618e0e364250e06d76dc86d09cc2d0f9abf0a78cd1c6",
+          "session_closed": true,
+          "resolved_url": "https://structured.app/",
+          "ready": "complete",
+          "lang": "en",
+          "links": 24,
+          "forms": 0,
+          "image_tags": 47,
+          "document_box": [
+            390,
+            4428
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:50:23.125Z",
+          "status": 200,
+          "path_without_query": "https://structured.app/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 3,
+            "links_y": 1,
+            "heading": {
+              "tag": "H1",
+              "x": 24,
+              "y": 124,
+              "w": 342,
+              "h": 114,
+              "font": "16.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffa7a0",
+            "root_bg": "#ffa7a0",
+            "running_y": 2,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 4,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 9,
+            "links_y": 6,
+            "heading": {
+              "tag": "H1",
+              "x": 64,
+              "y": 134,
+              "w": 1152,
+              "h": 104,
+              "font": "16.0",
+              "align": "start",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffa7a0",
+            "root_bg": "#ffa7a0",
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R06",
+          "R01"
+        ],
+        "shortlisted_by": [
+          "R06",
+          "R12"
+        ]
+      },
+      "A25": {
+        "registry": "entries",
+        "registry_index": 25,
+        "analysis_path": "docs/inspiration-analysis/applications/25-sunsama.md",
+        "original_url": "https://www.sunsama.com/",
+        "current_reference_url": "https://www.sunsama.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.sunsama.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.sunsama.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:22+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.sunsama.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:56:17.860Z",
+          "status": 200,
+          "path_without_query": "https://www.sunsama.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 68,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 24,
+              "y": 225,
+              "w": 342,
+              "h": 127,
+              "font": "40.0",
+              "align": "center",
+              "fg": "#20222a",
+              "bg": null
+            },
+            "body_bg": "#fbfaf8",
+            "root_bg": null,
+            "running_y": 72,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "SPAN",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 48,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 124,
+              "y": 225,
+              "w": 1032,
+              "h": 136,
+              "font": "64.0",
+              "align": "center",
+              "fg": "#20222a",
+              "bg": null
+            },
+            "body_bg": "#fbfaf8",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R06",
+          "R01"
+        ],
+        "shortlisted_by": [
+          "R06"
+        ]
+      },
+      "A26": {
+        "registry": "entries",
+        "registry_index": 26,
+        "analysis_path": "docs/inspiration-analysis/applications/26-forest.md",
+        "original_url": "https://www.forestapp.cc/",
+        "current_reference_url": "https://www.forestapp.cc/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.forestapp.cc/"
+        ],
+        "rights_source_urls": [
+          "https://forestapp.cc/terms/"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:23+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.forestapp.cc/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:54:35.564Z",
+          "status": 200,
+          "path_without_query": "https://www.forestapp.cc/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 4,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 24,
+              "y": 116,
+              "w": 342,
+              "h": 74,
+              "font": "33.8",
+              "align": "center",
+              "fg": "#fcf6e4",
+              "bg": null
+            },
+            "body_bg": "#051a13",
+            "root_bg": "#114836",
+            "running_y": 18,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 6,
+            "links_y": 6,
+            "heading": {
+              "tag": "H1",
+              "x": 167,
+              "y": 261,
+              "w": 480,
+              "h": 112,
+              "font": "52.0",
+              "align": "start",
+              "fg": "#fcf6e4",
+              "bg": null
+            },
+            "body_bg": "#051a13",
+            "root_bg": "#114836",
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": true
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R21",
+          "R08"
+        ],
+        "shortlisted_by": [
+          "R21"
+        ]
+      },
+      "A27": {
+        "registry": "entries",
+        "registry_index": 27,
+        "analysis_path": "docs/inspiration-analysis/applications/27-motion-planner.md",
+        "original_url": "https://www.usemotion.com/",
+        "current_reference_url": "https://www.usemotion.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.usemotion.com/help/time-management/auto-scheduling/reference-auto-scheduling/what-auto-scheduling-considers"
+        ],
+        "rights_source_urls": [
+          "https://www.usemotion.com/legal/terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:24+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.usemotion.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:00:37.018Z",
+          "status": 200,
+          "path_without_query": "https://www.usemotion.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 4,
+            "links_y": 0,
+            "heading": {
+              "tag": "H1",
+              "x": 56,
+              "y": 224,
+              "w": 278,
+              "h": 137,
+              "font": "31.2",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#010000",
+            "root_bg": null,
+            "running_y": 1,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "LABEL",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 1,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 7,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 248,
+              "y": 224,
+              "w": 783,
+              "h": 387,
+              "font": "88.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#010000",
+            "root_bg": null,
+            "running_y": 1,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R06",
+          "R12"
+        ],
+        "shortlisted_by": [
+          "R06",
+          "R12"
+        ]
+      },
+      "A28": {
+        "registry": "entries",
+        "registry_index": 28,
+        "analysis_path": "docs/inspiration-analysis/applications/28-lifeat.md",
+        "original_url": "https://lifeat.io/",
+        "current_reference_url": "https://lifeat.io/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://lifeat.io/",
+          "https://lifeat.io/pricing"
+        ],
+        "rights_source_urls": [
+          "https://lifeat.io/terms"
+        ],
+        "prior_rights_status": "unresolved",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:25+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://lifeat.io/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:46:43+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_1040f59d129842d3e1c8b86fb492513572af51826fd8161096dea0c72bc5d545",
+          "session_closed": true,
+          "resolved_url": "https://lifeat.io/",
+          "ready": "complete",
+          "lang": null,
+          "links": 204,
+          "forms": 0,
+          "image_tags": 48,
+          "document_box": [
+            390,
+            9221
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T07:01:11.174Z",
+          "status": 200,
+          "path_without_query": "https://lifeat.io/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 474,
+            "dir": "ltr",
+            "lang": null,
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 3,
+            "heading": {
+              "tag": "H2",
+              "x": 30,
+              "y": 115,
+              "w": 331,
+              "h": 72,
+              "font": "28.0",
+              "align": "center",
+              "fg": "#333333",
+              "bg": null
+            },
+            "body_bg": "#f9f7f6",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "BUTTON",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": null,
+            "text_length_band": "300+",
+            "controls_y": 9,
+            "links_y": 6,
+            "heading": {
+              "tag": "H2",
+              "x": 206,
+              "y": 210,
+              "w": 868,
+              "h": 70,
+              "font": "64.0",
+              "align": "center",
+              "fg": "#333333",
+              "bg": null
+            },
+            "body_bg": "#f9f7f6",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R02",
+          "R21"
+        ],
+        "shortlisted_by": []
+      },
+      "A29": {
+        "registry": "entries",
+        "registry_index": 29,
+        "analysis_path": "docs/inspiration-analysis/applications/29-visionos.md",
+        "original_url": "https://developer.apple.com/visionos/",
+        "current_reference_url": "https://developer.apple.com/visionos/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://developer.apple.com/design/human-interface-guidelines/spatial-layout"
+        ],
+        "rights_source_urls": [
+          "https://developer.apple.com/support/downloads/terms/apple-design-resources/Apple-Design-Resources-License-20230621-English.pdf"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:26+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://developer.apple.com/visionos/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:01:20.378Z",
+          "status": 200,
+          "path_without_query": "https://developer.apple.com/visionos/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 6,
+            "links_y": 5,
+            "heading": {
+              "tag": "H2",
+              "x": 16,
+              "y": 60,
+              "w": 84,
+              "h": 24,
+              "font": "19.0",
+              "align": "start",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 22,
+            "links_y": 15,
+            "heading": {
+              "tag": "H2",
+              "x": 150,
+              "y": 58,
+              "w": 93,
+              "h": 24,
+              "font": "21.0",
+              "align": "start",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R10",
+          "R11"
+        ],
+        "shortlisted_by": [
+          "R10"
+        ]
+      },
+      "A30": {
+        "registry": "entries",
+        "registry_index": 30,
+        "analysis_path": "docs/inspiration-analysis/applications/30-spline.md",
+        "original_url": "https://spline.design/",
+        "current_reference_url": "https://spline.design/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://spline.design/"
+        ],
+        "rights_source_urls": [
+          "https://spline.design/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:27+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://spline.design/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:01:27.380Z",
+          "status": 200,
+          "path_without_query": "https://spline.design/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 8,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 32,
+              "y": 161,
+              "w": 327,
+              "h": 88,
+              "font": "36.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#000000",
+            "root_bg": null,
+            "running_y": 1,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 16,
+            "links_y": 9,
+            "heading": {
+              "tag": "H1",
+              "x": 350,
+              "y": 213,
+              "w": 581,
+              "h": 142,
+              "font": "64.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#000000",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R17",
+          "R18"
+        ],
+        "shortlisted_by": [
+          "R18"
+        ]
+      },
+      "A31": {
+        "registry": "entries",
+        "registry_index": 31,
+        "analysis_path": "docs/inspiration-analysis/applications/31-rive.md",
+        "original_url": "https://rive.app/",
+        "current_reference_url": "https://rive.app/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://rive.app/docs/editor/state-machine/state-machine",
+          "https://github.com/rive-app/rive-runtime/blob/main/LICENSE"
+        ],
+        "rights_source_urls": [
+          "https://rive.app/docs/legal/terms-of-service"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:28+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://rive.app/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:01:38.377Z",
+          "status": 200,
+          "path_without_query": "https://rive.app/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 20,
+              "y": 486,
+              "w": 350,
+              "h": 98,
+              "font": "32.0",
+              "align": "start",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#000000",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 23,
+            "links_y": 10,
+            "heading": {
+              "tag": "H1",
+              "x": 40,
+              "y": 446,
+              "w": 560,
+              "h": 147,
+              "font": "48.0",
+              "align": "start",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#000000",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R18",
+          "R08"
+        ],
+        "shortlisted_by": [
+          "R10",
+          "R18"
+        ]
+      },
+      "A32": {
+        "registry": "entries",
+        "registry_index": 32,
+        "analysis_path": "docs/inspiration-analysis/applications/32-monument-valley.md",
+        "original_url": "https://www.monumentvalleygame.com/",
+        "current_reference_url": "https://www.monumentvalleygame.com/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://ustwogames.co.uk/our-games/monument-valley/"
+        ],
+        "rights_source_urls": [
+          "https://apps.apple.com/us/app/monument-valley/id728293409"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:29+00:00",
+          "redirects": [],
+          "status": null,
+          "final_url": null,
+          "content_type": null,
+          "error": "timeout",
+          "followup": {
+            "at": "2026-12-26T02:43:45+00:00",
+            "mode": "retry",
+            "url": "https://www.monumentvalleygame.com/",
+            "redirects": [],
+            "status": null,
+            "final_url": null,
+            "error": "timeout"
+          }
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:15:57.299Z",
+          "status": null,
+          "path_without_query": null,
+          "outcome": "incomplete",
+          "mobile": null,
+          "first_tab": null,
+          "reduced_running_y": null,
+          "desktop_reduced": null,
+          "details_round_trip": false,
+          "error": "net::ERR_CONNECTION_TIMED_OUT"
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R11",
+          "R13"
+        ],
+        "shortlisted_by": [
+          "R11"
+        ]
+      },
+      "A33": {
+        "registry": "entries",
+        "registry_index": 33,
+        "analysis_path": "docs/inspiration-analysis/applications/33-townscaper.md",
+        "original_url": "https://www.townscapergame.com/",
+        "current_reference_url": "https://www.townscapergame.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.townscapergame.com/"
+        ],
+        "rights_source_urls": [
+          "https://apps.apple.com/us/app/townscaper/id1549531491"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:30+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.townscapergame.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:02:26.935Z",
+          "status": 200,
+          "path_without_query": "https://www.townscapergame.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 3,
+            "links_y": 2,
+            "heading": null,
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en-US",
+            "text_length_band": "300+",
+            "controls_y": 6,
+            "links_y": 6,
+            "heading": null,
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 3,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R08",
+          "R11"
+        ],
+        "shortlisted_by": []
+      },
+      "A34": {
+        "registry": "entries",
+        "registry_index": 34,
+        "analysis_path": "docs/inspiration-analysis/applications/34-rooms.md",
+        "original_url": "https://rooms.xyz/",
+        "current_reference_url": "https://rooms.xyz/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://rooms.xyz/help"
+        ],
+        "rights_source_urls": [
+          "https://rooms.xyz/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:32+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://rooms.xyz/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R11",
+          "R17"
+        ],
+        "shortlisted_by": [
+          "R11"
+        ]
+      },
+      "A35": {
+        "registry": "entries",
+        "registry_index": 35,
+        "analysis_path": "docs/inspiration-analysis/applications/35-notion.md",
+        "original_url": "https://notion.so/",
+        "current_reference_url": "https://www.notion.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.notion.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.notion.com/terms",
+          "https://www.notion.com/help/template-gallery-guidelines-and-terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:34+00:00",
+          "redirects": [
+            [
+              301,
+              "https://www.notion.so/"
+            ],
+            [
+              307,
+              "https://www.notion.com/"
+            ]
+          ],
+          "status": 200,
+          "final_url": "https://www.notion.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:02:40.857Z",
+          "status": 200,
+          "path_without_query": "https://www.notion.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en-us",
+            "text_length_band": "300+",
+            "controls_y": 13,
+            "links_y": 4,
+            "heading": {
+              "tag": "H1",
+              "x": 16,
+              "y": 104,
+              "w": 358,
+              "h": 116,
+              "font": "40.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#ffffff",
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en-us",
+            "text_length_band": "300+",
+            "controls_y": 28,
+            "links_y": 10,
+            "heading": {
+              "tag": "H1",
+              "x": 72,
+              "y": 144,
+              "w": 1136,
+              "h": 153,
+              "font": "80.0",
+              "align": "center",
+              "fg": "#000000",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": "#ffffff",
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R03",
+          "R09",
+          "R23"
+        ],
+        "shortlisted_by": [
+          "R09",
+          "R19"
+        ]
+      },
+      "A36": {
+        "registry": "entries",
+        "registry_index": 36,
+        "analysis_path": "docs/inspiration-analysis/applications/36-craft.md",
+        "original_url": "https://www.craft.do/",
+        "current_reference_url": "https://www.craft.do/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.craft.do/"
+        ],
+        "rights_source_urls": [
+          "https://www.craft.do/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:39+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.craft.do/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:03:17.028Z",
+          "status": 200,
+          "path_without_query": "https://www.craft.do/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 22,
+            "links_y": 19,
+            "heading": {
+              "tag": "H1",
+              "x": 36,
+              "y": 112,
+              "w": 318,
+              "h": 144,
+              "font": "48.0",
+              "align": "center",
+              "fg": "#030302",
+              "bg": null
+            },
+            "body_bg": "#fcf9f7",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 10,
+            "links_y": 8,
+            "heading": {
+              "tag": "H1",
+              "x": 307,
+              "y": 102,
+              "w": 666,
+              "h": 132,
+              "font": "66.0",
+              "align": "center",
+              "fg": "#030302",
+              "bg": null
+            },
+            "body_bg": "#fcf9f7",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R23",
+          "R15"
+        ],
+        "shortlisted_by": [
+          "R10",
+          "R15",
+          "R23"
+        ]
+      },
+      "A37": {
+        "registry": "entries",
+        "registry_index": 37,
+        "analysis_path": "docs/inspiration-analysis/applications/37-readwise-reader.md",
+        "original_url": "https://readwise.io/read",
+        "current_reference_url": "https://readwise.io/read",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://readwise.io/read"
+        ],
+        "rights_source_urls": [
+          "https://readwise.io/terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:41+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://readwise.io/read",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:47:01+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_148fa5387d0ee244e7469aaadcd4a96ab48ceb717db7fa18ce7e80aca2d15852",
+          "session_closed": true,
+          "resolved_url": "https://readwise.io/read",
+          "ready": "complete",
+          "lang": null,
+          "links": 22,
+          "forms": 2,
+          "image_tags": 56,
+          "document_box": [
+            390,
+            11894
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:51:53.314Z",
+          "status": 200,
+          "path_without_query": "https://readwise.io/read",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": null,
+            "text_length_band": "300+",
+            "controls_y": 6,
+            "links_y": 3,
+            "heading": {
+              "tag": "H2",
+              "x": 27,
+              "y": 107,
+              "w": 148,
+              "h": 20,
+              "font": "15.0",
+              "align": "left",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#000000",
+            "root_bg": null,
+            "running_y": 6,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 2,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": null,
+            "text_length_band": "300+",
+            "controls_y": 6,
+            "links_y": 3,
+            "heading": {
+              "tag": "H2",
+              "x": 134,
+              "y": 109,
+              "w": 416,
+              "h": 24,
+              "font": "18.0",
+              "align": "left",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#000000",
+            "root_bg": null,
+            "running_y": 2,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R03",
+          "R07",
+          "R23"
+        ],
+        "shortlisted_by": [
+          "R03",
+          "R23"
+        ]
+      },
+      "A38": {
+        "registry": "entries",
+        "registry_index": 38,
+        "analysis_path": "docs/inspiration-analysis/applications/38-goodnotes.md",
+        "original_url": "https://www.goodnotes.com/",
+        "current_reference_url": "https://www.goodnotes.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.goodnotes.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.goodnotes.com/terms-and-conditions"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:42+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.goodnotes.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:52:57.032Z",
+          "status": 200,
+          "path_without_query": "https://www.goodnotes.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 18,
+            "links_y": 15,
+            "heading": {
+              "tag": "H1",
+              "x": 20,
+              "y": 121,
+              "w": 350,
+              "h": 70,
+              "font": "28.0",
+              "align": "center",
+              "fg": "#111213",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 2,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "BUTTON",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 2,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 23,
+            "links_y": 18,
+            "heading": {
+              "tag": "H1",
+              "x": 263,
+              "y": 153,
+              "w": 754,
+              "h": 115,
+              "font": "48.0",
+              "align": "center",
+              "fg": "#111213",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 1,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R03",
+          "R23"
+        ],
+        "shortlisted_by": [
+          "R03",
+          "R23"
+        ]
+      },
+      "A39": {
+        "registry": "entries",
+        "registry_index": 39,
+        "analysis_path": "docs/inspiration-analysis/applications/39-quizlet.md",
+        "original_url": "https://quizlet.com/",
+        "current_reference_url": "https://quizlet.com/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://help.quizlet.com/hc/en-us/articles/360030642972-Studying-with-Test"
+        ],
+        "rights_source_urls": [
+          "https://quizlet.com/tos"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:44+00:00",
+          "redirects": [],
+          "status": 403,
+          "final_url": "https://quizlet.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R05",
+          "R04"
+        ],
+        "shortlisted_by": [
+          "R05"
+        ]
+      },
+      "A40": {
+        "registry": "entries",
+        "registry_index": 40,
+        "analysis_path": "docs/inspiration-analysis/applications/40-kahoot.md",
+        "original_url": "https://kahoot.com/",
+        "current_reference_url": "https://kahoot.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://kahoot.com/"
+        ],
+        "rights_source_urls": [
+          "https://trust.kahoot.com/terms-and-conditions/"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:45+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://kahoot.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:03:36.791Z",
+          "status": 200,
+          "path_without_query": "https://kahoot.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 20,
+            "links_y": 16,
+            "heading": {
+              "tag": "H1",
+              "x": 13,
+              "y": 384,
+              "w": 364,
+              "h": 27,
+              "font": "19.2",
+              "align": "center",
+              "fg": "#333333",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 31,
+            "links_y": 29,
+            "heading": {
+              "tag": "H1",
+              "x": 40,
+              "y": 266,
+              "w": 1200,
+              "h": 54,
+              "font": "38.4",
+              "align": "center",
+              "fg": "#333333",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R09",
+          "R19"
+        ],
+        "shortlisted_by": [
+          "R05",
+          "R09",
+          "R19"
+        ]
+      },
+      "A41": {
+        "registry": "entries",
+        "registry_index": 41,
+        "analysis_path": "docs/inspiration-analysis/applications/41-wayground.md",
+        "original_url": "https://wayground.com/",
+        "current_reference_url": "https://wayground.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://help.wayground.com/support/solutions/articles/158000404956-differentiate-for-every-student-s-needs-with-accommodations-on-wayground",
+          "https://wayground.com/"
+        ],
+        "rights_source_urls": [
+          "https://wayground.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:47+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://wayground.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:04:01.185Z",
+          "status": 200,
+          "path_without_query": "https://wayground.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 6,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 20,
+              "y": 120,
+              "w": 350,
+              "h": 105,
+              "font": "37.0",
+              "align": "center",
+              "fg": "#f3efda",
+              "bg": null
+            },
+            "body_bg": "#3b142a",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 13,
+            "links_y": 10,
+            "heading": {
+              "tag": "H1",
+              "x": 320,
+              "y": 211,
+              "w": 640,
+              "h": 180,
+              "font": "63.0",
+              "align": "center",
+              "fg": "#f3efda",
+              "bg": null
+            },
+            "body_bg": "#3b142a",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R05",
+          "R19"
+        ],
+        "shortlisted_by": [
+          "R05",
+          "R09",
+          "R19"
+        ]
+      },
+      "A42": {
+        "registry": "entries",
+        "registry_index": 42,
+        "analysis_path": "docs/inspiration-analysis/applications/42-moodle.md",
+        "original_url": "https://moodle.org/",
+        "current_reference_url": "https://moodle.org/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://docs.moodle.org/en/Roles_and_permissions"
+        ],
+        "rights_source_urls": [
+          "https://github.com/moodle/moodle/blob/main/COPYING.txt"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:49+00:00",
+          "redirects": [],
+          "status": 403,
+          "final_url": "https://moodle.org/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R09",
+          "R19"
+        ],
+        "shortlisted_by": [
+          "R09",
+          "R14",
+          "R19"
+        ]
+      },
+      "A43": {
+        "registry": "entries",
+        "registry_index": 43,
+        "analysis_path": "docs/inspiration-analysis/applications/43-perplexity.md",
+        "original_url": "https://www.perplexity.ai/",
+        "current_reference_url": "https://www.perplexity.ai/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://www.perplexity.ai/help-center/en/articles/10354917-what-is-an-answer-engine-and-how-does-perplexity-work-as-one"
+        ],
+        "rights_source_urls": [
+          "https://www.perplexity.ai/en-GB/hub/legal/terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:51+00:00",
+          "redirects": [],
+          "status": 403,
+          "final_url": "https://www.perplexity.ai/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R07",
+          "R03"
+        ],
+        "shortlisted_by": [
+          "R07"
+        ]
+      },
+      "A44": {
+        "registry": "entries",
+        "registry_index": 44,
+        "analysis_path": "docs/inspiration-analysis/applications/44-chatgpt.md",
+        "original_url": "https://chatgpt.com/",
+        "current_reference_url": "https://chatgpt.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt"
+        ],
+        "rights_source_urls": [
+          "https://openai.com/policies/terms-of-use/"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:52+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://chatgpt.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R07",
+          "R02"
+        ],
+        "shortlisted_by": [
+          "R07"
+        ]
+      },
+      "A45": {
+        "registry": "entries",
+        "registry_index": 45,
+        "analysis_path": "docs/inspiration-analysis/applications/45-calm.md",
+        "original_url": "https://www.calm.com/",
+        "current_reference_url": "https://www.calm.com/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://support.calm.com/hc/en-us/articles/360000069973-Calm-Breathing-Exercises-How-to-Adjust-Speed-Timers-Haptics-Vibrations"
+        ],
+        "rights_source_urls": [
+          "https://www.calm.com/terms",
+          "https://support.calm.com/hc/en-us/articles/360048659214-Can-I-Submit-Content-or-Ideas-to-Calm-Submissions-Policy"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:53+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.calm.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": {
+          "at": "2026-12-26T02:47:14+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "denial",
+          "evidence_id": "ev_7ed7572510bc41e0a63453cb9206bf6af8fa1fa23b9903fa346da3081c739003",
+          "session_closed": true,
+          "resolved_url": "https://www.calm.com/",
+          "ready": "complete",
+          "lang": "en",
+          "links": 0,
+          "forms": 0,
+          "image_tags": 0,
+          "document_box": [
+            390,
+            844
+          ]
+        },
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R21",
+          "R12"
+        ],
+        "shortlisted_by": [
+          "R21"
+        ]
+      },
+      "A46": {
+        "registry": "entries",
+        "registry_index": 46,
+        "analysis_path": "docs/inspiration-analysis/applications/46-stoic.md",
+        "original_url": "https://www.getstoic.com/",
+        "current_reference_url": "https://www.getstoic.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.getstoic.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.getstoic.com/terms-and-conditions"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:54+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.getstoic.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:04:21.204Z",
+          "status": 200,
+          "path_without_query": "https://www.getstoic.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 7,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 16,
+              "y": 157,
+              "w": 358,
+              "h": 101,
+              "font": "44.5",
+              "align": "center",
+              "fg": "#f4f2ee",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": "#17181c",
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "DIV",
+            "onscreen": true,
+            "logical": false
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 11,
+            "links_y": 10,
+            "heading": {
+              "tag": "H1",
+              "x": 72,
+              "y": 306,
+              "w": 639,
+              "h": 155,
+              "font": "68.0",
+              "align": "left",
+              "fg": "#f4f2ee",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": "#17181c",
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R16",
+          "R21"
+        ],
+        "shortlisted_by": [
+          "R16"
+        ]
+      },
+      "A47": {
+        "registry": "entries",
+        "registry_index": 47,
+        "analysis_path": "docs/inspiration-analysis/applications/47-arc.md",
+        "original_url": "https://arc.net/",
+        "current_reference_url": "https://arc.net/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://arc.net/",
+          "https://start.arc.net/terms-of-use"
+        ],
+        "rights_source_urls": [
+          "https://start.arc.net/terms-of-use"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:55+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://arc.net/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:04:45.292Z",
+          "status": 200,
+          "path_without_query": "https://arc.net/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 1,
+            "links_y": 1,
+            "heading": {
+              "tag": "H1",
+              "x": 49,
+              "y": 256,
+              "w": 291,
+              "h": 97,
+              "font": "48.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#0b0b0b",
+            "root_bg": "#0b0b0b",
+            "running_y": 12,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 3,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 414,
+              "y": 223,
+              "w": 452,
+              "h": 141,
+              "font": "64.6",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#0b0b0b",
+            "root_bg": "#0b0b0b",
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R02",
+          "R03"
+        ],
+        "shortlisted_by": [
+          "R02"
+        ]
+      },
+      "A48": {
+        "registry": "entries",
+        "registry_index": 48,
+        "analysis_path": "docs/inspiration-analysis/applications/48-raycast.md",
+        "original_url": "https://www.raycast.com/",
+        "current_reference_url": "https://www.raycast.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.raycast.com/"
+        ],
+        "rights_source_urls": [
+          "https://www.raycast.com/terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:55+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.raycast.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:05:08.457Z",
+          "status": 200,
+          "path_without_query": "https://www.raycast.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 3,
+            "links_y": 2,
+            "heading": {
+              "tag": "H1",
+              "x": 16,
+              "y": 210,
+              "w": 358,
+              "h": 72,
+              "font": "36.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#07080a",
+            "root_bg": null,
+            "running_y": 1,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 14,
+            "links_y": 13,
+            "heading": {
+              "tag": "H1",
+              "x": 370,
+              "y": 300,
+              "w": 540,
+              "h": 192,
+              "font": "64.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#07080a",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R22",
+          "R12"
+        ],
+        "shortlisted_by": [
+          "R20",
+          "R22"
+        ]
+      },
+      "A49": {
+        "registry": "entries",
+        "registry_index": 49,
+        "analysis_path": "docs/inspiration-analysis/applications/49-mimo.md",
+        "original_url": "https://mimo.org/",
+        "current_reference_url": "https://mimo.org/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://mimo.org/"
+        ],
+        "rights_source_urls": [
+          "https://mimo.org/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:56+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://mimo.org/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:53:37.313Z",
+          "status": 200,
+          "path_without_query": "https://mimo.org/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 4,
+            "heading": {
+              "tag": "H1",
+              "x": 24,
+              "y": 425,
+              "w": 342,
+              "h": 61,
+              "font": "25.3",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#252746",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 13,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 24,
+              "y": 211,
+              "w": 680,
+              "h": 134,
+              "font": "56.0",
+              "align": "left",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#252746",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R14",
+          "R15",
+          "R17"
+        ],
+        "shortlisted_by": [
+          "R14",
+          "R15",
+          "R17"
+        ]
+      },
+      "A50": {
+        "registry": "entries",
+        "registry_index": 50,
+        "analysis_path": "docs/inspiration-analysis/applications/50-figma.md",
+        "original_url": "https://www.figma.com/",
+        "current_reference_url": "https://www.figma.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.figma.com/"
+        ],
+        "rights_source_urls": [
+          "https://help.figma.com/hc/en-us/articles/360042296374-Figma-Community-copyright-and-licensing"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:57+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.figma.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:05:48.056Z",
+          "status": 200,
+          "path_without_query": "https://www.figma.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 9,
+            "links_y": 4,
+            "heading": null,
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 2,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 15,
+            "links_y": 7,
+            "heading": null,
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R10",
+          "R12"
+        ],
+        "shortlisted_by": [
+          "R10"
+        ]
+      },
+      "A51": {
+        "registry": "entries",
+        "registry_index": 51,
+        "analysis_path": "docs/inspiration-analysis/applications/51-lottiefiles.md",
+        "original_url": "https://lottiefiles.com/",
+        "current_reference_url": "https://lottiefiles.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://lottiefiles.com/"
+        ],
+        "rights_source_urls": [
+          "https://lottiefiles.com/page/license"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:58+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://lottiefiles.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T07:06:21.233Z",
+          "status": 200,
+          "path_without_query": "https://lottiefiles.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 6,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 16,
+              "y": 112,
+              "w": 358,
+              "h": 166,
+              "font": "48.0",
+              "align": "start",
+              "fg": null,
+              "bg": null
+            },
+            "body_bg": "#010000",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 20,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 32,
+              "y": 144,
+              "w": 552,
+              "h": 300,
+              "font": "96.0",
+              "align": "start",
+              "fg": null,
+              "bg": null
+            },
+            "body_bg": "#010000",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R18",
+          "R21"
+        ],
+        "shortlisted_by": []
+      },
+      "A52": {
+        "registry": "entries",
+        "registry_index": 52,
+        "analysis_path": "docs/inspiration-analysis/applications/52-habitica.md",
+        "original_url": "https://habitica.com/",
+        "current_reference_url": "https://habitica.com/",
+        "documentary_basis": "alternate_documentation",
+        "evidence_urls": [
+          "https://habitica.com/static/faq"
+        ],
+        "rights_source_urls": [
+          "https://github.com/HabitRPG/habitica/blob/develop/LICENSE"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:58+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://habitica.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:47:20+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_deba6afd46c4470ae3a75f119f4e037e0a39a6871c9500fe95aefa3348bba10b",
+          "session_closed": true,
+          "resolved_url": "https://habitica.com/static/home",
+          "ready": "complete",
+          "lang": null,
+          "links": 37,
+          "forms": 1,
+          "image_tags": 7,
+          "document_box": [
+            390,
+            7392
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T07:07:09.766Z",
+          "status": 200,
+          "path_without_query": "https://habitica.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": null,
+            "text_length_band": "300+",
+            "controls_y": 11,
+            "links_y": 3,
+            "heading": {
+              "tag": "H1",
+              "x": 18,
+              "y": 244,
+              "w": 129,
+              "h": 383,
+              "font": "56.0",
+              "align": "left",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#f9f9f9",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": null,
+            "text_length_band": "300+",
+            "controls_y": 12,
+            "links_y": 4,
+            "heading": {
+              "tag": "H1",
+              "x": 170,
+              "y": 244,
+              "w": 422,
+              "h": 255,
+              "font": "56.0",
+              "align": "left",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#f9f9f9",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R08",
+          "R01"
+        ],
+        "shortlisted_by": [
+          "R08"
+        ]
+      },
+      "A53": {
+        "registry": "entries",
+        "registry_index": 53,
+        "analysis_path": "docs/inspiration-analysis/applications/53-focus-to-do.md",
+        "original_url": "https://www.focustodo.cn/",
+        "current_reference_url": "https://www.focustodo.cn/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.focustodo.cn/"
+        ],
+        "rights_source_urls": [
+          "https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213",
+          "https://www.focustodo.cn/privacy"
+        ],
+        "prior_rights_status": "partial_official_evidence",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:42:59+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.focustodo.cn/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": {
+          "at": "2026-12-26T02:47:33+00:00",
+          "viewport": [
+            390,
+            844
+          ],
+          "outcome": "document_facts",
+          "evidence_id": "ev_4ebcd1b0db65256614d8423f57dcc2aee01b4000cedcd5fa02366011440c03b0",
+          "session_closed": true,
+          "resolved_url": "https://www.focustodo.cn/",
+          "ready": "complete",
+          "lang": "en",
+          "links": 14,
+          "forms": 0,
+          "image_tags": 6,
+          "document_box": [
+            390,
+            4332
+          ]
+        },
+        "browser": {
+          "at": "2026-12-26T06:52:06.679Z",
+          "status": 200,
+          "path_without_query": "https://www.focustodo.cn/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 390,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 5,
+            "heading": {
+              "tag": "H2",
+              "x": 16,
+              "y": 90,
+              "w": 358,
+              "h": 74,
+              "font": "32.0",
+              "align": "center",
+              "fg": "#ffffff",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "A",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1280,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 5,
+            "links_y": 5,
+            "heading": {
+              "tag": "H1",
+              "x": 82,
+              "y": 10,
+              "w": 116,
+              "h": 30,
+              "font": "19.2",
+              "align": "left",
+              "fg": "#525252",
+              "bg": null
+            },
+            "body_bg": "#ffffff",
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R06",
+          "R21"
+        ],
+        "shortlisted_by": [
+          "R12",
+          "R21"
+        ]
+      },
+      "A54": {
+        "registry": "entries",
+        "registry_index": 54,
+        "analysis_path": "docs/inspiration-analysis/applications/54-todoist.md",
+        "original_url": "https://todoist.com/",
+        "current_reference_url": "https://www.todoist.com/",
+        "documentary_basis": "public_text",
+        "evidence_urls": [
+          "https://www.todoist.com/help/todoist/get-started/plan-your-day-with-the-today-view-UVUXaiSs"
+        ],
+        "rights_source_urls": [
+          "https://www.todoist.com/terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:00+00:00",
+          "redirects": [
+            [
+              301,
+              "https://www.todoist.com/"
+            ]
+          ],
+          "status": 200,
+          "final_url": "https://www.todoist.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "public_dom_two_widths",
+        "craft": null,
+        "browser": {
+          "at": "2026-12-26T06:56:37.099Z",
+          "status": 200,
+          "path_without_query": "https://www.todoist.com/",
+          "outcome": "two_samples",
+          "mobile": {
+            "viewport": 390,
+            "scroll_width": 375,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 7,
+            "links_y": 4,
+            "heading": {
+              "tag": "H1",
+              "x": 24,
+              "y": 153,
+              "w": 327,
+              "h": 128,
+              "font": "37.0",
+              "align": "center",
+              "fg": "#25221e",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": false
+          },
+          "first_tab": {
+            "tag": "BUTTON",
+            "onscreen": true,
+            "logical": true
+          },
+          "reduced_running_y": 0,
+          "desktop_reduced": {
+            "viewport": 1280,
+            "scroll_width": 1265,
+            "dir": "ltr",
+            "lang": "en",
+            "text_length_band": "300+",
+            "controls_y": 12,
+            "links_y": 8,
+            "heading": {
+              "tag": "H1",
+              "x": 232,
+              "y": 152,
+              "w": 802,
+              "h": 127,
+              "font": "55.0",
+              "align": "center",
+              "fg": "#25221e",
+              "bg": null
+            },
+            "body_bg": null,
+            "root_bg": null,
+            "running_y": 0,
+            "reduced": true
+          },
+          "details_round_trip": false
+        },
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R01",
+          "R06"
+        ],
+        "shortlisted_by": [
+          "R01"
+        ]
+      },
+      "D01": {
+        "registry": "design_sources",
+        "registry_index": 1,
+        "analysis_path": "docs/inspiration-analysis/design-sources/01-mobbin.md",
+        "original_url": "https://mobbin.com/",
+        "current_reference_url": "https://mobbin.com/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://docs.mobbin.com/overview"
+        ],
+        "rights_source_urls": [
+          "https://mobbin.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "status": null,
+          "reason": "no_custom_get_automated_access_limit"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R01",
+          "R20"
+        ],
+        "shortlisted_by": []
+      },
+      "D02": {
+        "registry": "design_sources",
+        "registry_index": 2,
+        "analysis_path": "docs/inspiration-analysis/design-sources/02-awwwards.md",
+        "original_url": "https://www.awwwards.com/",
+        "current_reference_url": "https://www.awwwards.com/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://www.awwwards.com/terms/"
+        ],
+        "rights_source_urls": [
+          "https://www.awwwards.com/terms/"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:02+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://www.awwwards.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R10",
+          "R01"
+        ],
+        "shortlisted_by": []
+      },
+      "D03": {
+        "registry": "design_sources",
+        "registry_index": 3,
+        "analysis_path": "docs/inspiration-analysis/design-sources/03-refero.md",
+        "original_url": "https://refero.design/",
+        "current_reference_url": "https://refero.design/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://doc.refero.design/legal/terms-of-use"
+        ],
+        "rights_source_urls": [
+          "https://doc.refero.design/legal/terms-of-use"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:03+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://refero.design/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R02",
+          "R05"
+        ],
+        "shortlisted_by": []
+      },
+      "D04": {
+        "registry": "design_sources",
+        "registry_index": 4,
+        "analysis_path": "docs/inspiration-analysis/design-sources/04-recent.md",
+        "original_url": "https://godly.website/",
+        "current_reference_url": "https://recent.design/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://recent.design/info"
+        ],
+        "rights_source_urls": [
+          "https://recent.design/info"
+        ],
+        "prior_rights_status": "unresolved",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:03+00:00",
+          "redirects": [
+            [
+              301,
+              "http://recent.design/?ref=godly"
+            ]
+          ],
+          "status": null,
+          "final_url": null,
+          "content_type": null,
+          "error": "non_https_redirect_stopped",
+          "followup": {
+            "at": "2026-12-26T02:44:27+00:00",
+            "mode": "separate_https",
+            "url": "https://recent.design/?ref=godly",
+            "redirects": [],
+            "status": 200,
+            "final_url": "https://recent.design/?ref=godly"
+          }
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R10",
+          "R21"
+        ],
+        "shortlisted_by": []
+      },
+      "D05": {
+        "registry": "design_sources",
+        "registry_index": 5,
+        "analysis_path": "docs/inspiration-analysis/design-sources/05-land-book.md",
+        "original_url": "https://land-book.com/",
+        "current_reference_url": "https://land-book.com/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://land-book.com/terms-of-service"
+        ],
+        "rights_source_urls": [
+          "https://land-book.com/terms-of-service"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:41:58+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://land-book.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R20",
+          "R01"
+        ],
+        "shortlisted_by": []
+      },
+      "D06": {
+        "registry": "design_sources",
+        "registry_index": 6,
+        "analysis_path": "docs/inspiration-analysis/design-sources/06-dribbble.md",
+        "original_url": "https://dribbble.com/",
+        "current_reference_url": "https://dribbble.com/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://dribbble.com/terms"
+        ],
+        "rights_source_urls": [
+          "https://dribbble.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:04+00:00",
+          "redirects": [],
+          "status": 202,
+          "final_url": "https://dribbble.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R10",
+          "R08"
+        ],
+        "shortlisted_by": []
+      },
+      "D07": {
+        "registry": "design_sources",
+        "registry_index": 7,
+        "analysis_path": "docs/inspiration-analysis/design-sources/07-behance.md",
+        "original_url": "https://www.behance.net/",
+        "current_reference_url": "https://www.behance.net/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance",
+          "https://www.adobe.com/legal/terms-2.html"
+        ],
+        "rights_source_urls": [
+          "https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:05+00:00",
+          "redirects": [],
+          "status": 403,
+          "final_url": "https://www.behance.net/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R17",
+          "R23"
+        ],
+        "shortlisted_by": []
+      },
+      "D08": {
+        "registry": "design_sources",
+        "registry_index": 8,
+        "analysis_path": "docs/inspiration-analysis/design-sources/08-aceternity-ui.md",
+        "original_url": "https://ui.aceternity.com/",
+        "current_reference_url": "https://ui.aceternity.com/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://ui.aceternity.com/licence"
+        ],
+        "rights_source_urls": [
+          "https://ui.aceternity.com/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:05+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://ui.aceternity.com/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R10",
+          "R21"
+        ],
+        "shortlisted_by": []
+      },
+      "D09": {
+        "registry": "design_sources",
+        "registry_index": 9,
+        "analysis_path": "docs/inspiration-analysis/design-sources/09-magic-ui.md",
+        "original_url": "https://magicui.design/",
+        "current_reference_url": "https://magicui.design/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://magicui.design/docs"
+        ],
+        "rights_source_urls": [
+          "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md"
+        ],
+        "prior_rights_status": "scoped_license_identified",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:06+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://magicui.design/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R01",
+          "R08"
+        ],
+        "shortlisted_by": []
+      },
+      "D10": {
+        "registry": "design_sources",
+        "registry_index": 10,
+        "analysis_path": "docs/inspiration-analysis/design-sources/10-21st-dev.md",
+        "original_url": "https://21st.dev/",
+        "current_reference_url": "https://21st.dev/",
+        "documentary_basis": "service_documentation",
+        "evidence_urls": [
+          "https://21st.dev/terms"
+        ],
+        "rights_source_urls": [
+          "https://21st.dev/terms"
+        ],
+        "prior_rights_status": "official_terms_or_rights_evidence_reviewed",
+        "asset_reuse_authorized": false,
+        "http": {
+          "at": "2026-12-26T02:43:06+00:00",
+          "redirects": [],
+          "status": 200,
+          "final_url": "https://21st.dev/",
+          "content_type": "text/html"
+        },
+        "coverage": "documentary_only",
+        "craft": null,
+        "browser": null,
+        "product_runtime": "UNVERIFIED",
+        "proposal_routes": [
+          "R10",
+          "R12"
+        ],
+        "shortlisted_by": []
+      }
+    }
   }
 }

@@ -1,5 +1,46 @@
 # 42 — Moodle
 
+[A42 · سجل الفحص](../ACCESS_LEDGER.md#a42) · 2026-12-26 · [فهرس التطبيقات](../APPLICATION_INDEX.md)
+
+**Additional** · لمسؤول ومعلّم يديران الصلاحيات في مقررات متعددة. [المدخل المسجّل](https://moodle.org/)
+
+## OBSERVED · ما وصل إليه الفحص
+
+- **طلب المدخل** · HTTP 403 · `text/html` · رُفض الطلب.
+- **الدليل النصي** · قرأ قارئ الويب وصف بوابة المجتمع، رغم اختلاف رد خادم المدخل مع عميل HTTP المحلي.
+
+توقف طلب المدخل عند الرفض. قراءة مستند الأدوار مستقلة عن ذلك.
+
+## DOCUMENTED · المبدأ وحدوده
+
+[دليل الأدوار والسياق في MoodleDocs](https://docs.moodle.org/en/Roles_and_permissions)
+
+تصف الوثائق دورًا بصلاحيات تعيّن داخل سياق، ولذلك لا يكفي اسم دور عام لمعرفة ما يحق لصاحبه فعله.
+
+[دليل الحقوق أو حدود الاستعمال](https://github.com/moodle/moodle/blob/main/COPYING.txt) · تصنيف السجل السابق «نطاق محدد». ترخيص GPL للشفرة المشمولة لا يحدد حق إعادة استخدام محتوى مقرر أو علامة Moodle.
+
+## PROPOSED · قرار قابل للاختبار في ASCEND
+
+[R09 الفصول والمؤسسة](../SCREEN_BY_SCREEN_ANALYSIS.md#r09) · [R19 تفاصيل الفصل](../SCREEN_BY_SCREEN_ANALYSIS.md#r19)
+
+اختار تحليل الشاشات المبدأ أيضًا في [R14 دروس المادة](../SCREEN_BY_SCREEN_ANALYSIS.md#r14).
+
+اعرض هوية المساحة قرب «أنشئ واجبًا». إذا كان الحساب طالبًا في فصل ومعلمًا في آخر، استخدم سياق الفصل النشط لكل قراءة وتصدير.
+
+- **الوسيلة** · فحص خادمي وPytest لدورين في مؤسستين. مهارة ascend-toolkit-governance لضبط المصادقة والتفويض. [حالة الترشيح والبدائل والكلفة](../LIBRARY_AND_SKILLS_MAPPING.md).
+- **اختبار قبول مستقبلي** · حتى مع لصق رابط محفوظ لا يرى مدرس الفصل الأول درجات الفصل الثاني. تبديل المساحة يمسح لوحة التفاصيل قبل إحضار البيانات الجديدة.
+- يشمل الاختبار [العربية واللمس ولوحة المفاتيح والبديل الساكن](../ACCESSIBILITY_AND_PERFORMANCE.md). لا يُنقل أصل من المرجع.
+
+## UNVERIFIED · ما بقي مفتوحًا
+
+منع الصلاحيات في مؤسسة فعلية أو الوصول بدور معلم. لم تُختبر وظيفة داخل المنتج أو تُقس مسافات الواجهة وألوانها تحت حمل كامل. لم تُفحص تجربة قارئ شاشة أو هاتف فعلي أو اكتمال RTL أو أداء التحميل. لم يُتحقق من الصوت أو مشهد 3D أو دورة الفراغ والتحميل والخطأ داخل المنتج. [كيف يُقرأ القياس](../METHODOLOGY_AND_EVIDENCE.md).
+
+---
+
+<details>
+<summary>الجولة الأولى عند 9c4e878 · النتائج والحدود التالية تخص تلك الجولة فقط</summary>
+
+
 Review date: 2026-12-26. Scope: public official material only; no sign-in, paid access, account connection or external content reuse.
 
 ## Evidence and access
@@ -37,3 +78,5 @@ No course login, role changes, live grade edits or security tests. Prior 403 doe
 Registry identifies GPL for Moodle source https://github.com/moodle/moodle/blob/main/COPYING.txt; if code were reused, comply with exact version license, notices, source and derivative obligations. Branding/course material separate. No code reuse proposed.
 
 No copied visual assets, product code, audio, video or third-party screenshots. The proposal is conceptual and does not assert that ASCEND currently implements it. All runtime testing requires separate implementation scope and appropriate isolated fixtures.
+
+</details>

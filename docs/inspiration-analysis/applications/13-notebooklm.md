@@ -1,5 +1,56 @@
 # 13. NotebookLM
 
+[A13 · سجل الفحص](../ACCESS_LEDGER.md#a13) · 2026-12-26 · [فهرس التطبيقات](../APPLICATION_INDEX.md)
+
+**AI** · لباحث أو طالب يراجع إجابة على ضوء مصادر مختارة. [العنوان الأصلي](https://notebooklm.google.com/) · [notebook.google.com/](https://notebook.google.com/)
+
+## OBSERVED · ما وصل إليه الفحص
+
+- **طلب المدخل** · 301 → [notebook.google.com](https://notebook.google.com/) · HTTP 200 · `text/html`
+- **الدليل النصي** · أمكن قراءة العرض العام بعد انتقال العنوان. استُخدمت مساعدة المنتج لتوثيق الإحالات.
+- **Craft Anything** · نافذة 390×844، مستند 390×844 بحالة `complete`. 6 رابطًا و0 نموذجًا و3 وسم صورة. هذه أعداد بنيوية فقط.
+
+**Playwright** · عينة من [المسار العام](https://notebook.google.com/trynow) دون حساب.
+
+| النافذة | عرض المستند | أول عنوان مؤهّل ضمن العينة، بالبكسل | عناصر محتملة ضمن النطاق الرأسي | حركات جارية |
+|---|---:|---|---|---:|
+| 390×844 | 390px | `H1` عند (76، 266) بحجم 239×117، خط 48px، محاذاة `center`، لون `#000000` | 5 منها 5 روابط | 0 |
+| 1280×800 مع تقليل الحركة | 1280px | `H1` عند (128، 200) بحجم 398×160، خط 80px، محاذاة `start`، لون `#000000` | 5 منها 5 روابط | 0 |
+
+- الاتجاه المحسوب `ltr`، ولغة الجذر `en-US`. لون خلفية `body` المصرّح به `#ffffff`، ولا يُستنتج منه اللون خلف النص. تساوى عرض المستند مع عرض النافذة الضيقة وقت القياس.
+- انتقل أول Tab إلى `A`، داخل حدود النافذة، وطابق `:focus-visible`.
+- لم تُلتقط حركة جارية على هدف ضمن المجال الرأسي في عينتي العرض الضيق. قد تظل هناك حركة بوسائل أخرى أو في وقت مختلف. لا يحدد العدّ غرض الحركة أو مسارها أو قيمتها التعليمية.
+
+## DOCUMENTED · المبدأ وحدوده
+
+[دليل المحادثة وفتح الإحالة في موضعها، تحت اسم Gemini Notebook](https://support.google.com/gemininotebook/answer/16179559?hl=en) · [مرجع مكمّل](https://support.google.com/gemininotebook/answer/16164461?hl=en)
+
+تتيح الإحالة العودة إلى المقطع الذي يدعم الرد. اختيار المصدر وزيارة الموضع فعلان منفصلان.
+
+[دليل الحقوق أو حدود الاستعمال](https://support.google.com/gemininotebook/answer/17004255?hl=en) · تصنيف السجل السابق «مصدر حقوق». يختلف الإطار حسب نوع الحساب ومصدر المادة. الإحالة إلى ملف لا تعني جواز مشاركته.
+
+## PROPOSED · قرار قابل للاختبار في ASCEND
+
+[R03 المكتبة](../SCREEN_BY_SCREEN_ANALYSIS.md#r03) · [R07 اسأل](../SCREEN_BY_SCREEN_ANALYSIS.md#r07)
+
+اختار تحليل الشاشات المبدأ أيضًا في [R13 خريطة المفاهيم](../SCREEN_BY_SCREEN_ANALYSIS.md#r13).
+
+في سؤال عن سجل المعالج، ضع رقم الصفحة قرب العبارة المدعومة. يعيد إغلاق القارئ الطالب إلى نفس السطر والسؤال. عند ضعف القراءة اذكر ذلك صراحة.
+
+- **الوسيلة** · PDF.js عند فتح المصدر وMiniSearch لفهرس العناوين المأذون فقط. مهارة ascend-learning-engine للتحقق من سند الجواب. [حالة الترشيح والبدائل والكلفة](../LIBRARY_AND_SKILLS_MAPPING.md).
+- **اختبار قبول مستقبلي** · ضع ملفين يحملان الاسم نفسه وصلاحيتين مختلفتين. افتح معرّف الملف والصفحة الصحيحين، ثم اسحب الإذن وتأكد من إزالة المقتطف.
+- يشمل الاختبار [العربية واللمس ولوحة المفاتيح والبديل الساكن](../ACCESSIBILITY_AND_PERFORMANCE.md). لا يُنقل أصل من المرجع.
+
+## UNVERIFIED · ما بقي مفتوحًا
+
+دقة الاستشهاد بملفات خاصة أو توليد ملخصات صوتية. التفاعل مع مدخل عام لا يثبت سلوك المنتج داخليًا. لم تُفحص تجربة قارئ شاشة أو هاتف فعلي أو اكتمال RTL أو أداء التحميل. لم يُتحقق من الصوت أو مشهد 3D أو دورة الفراغ والتحميل والخطأ داخل المنتج. [كيف يُقرأ القياس](../METHODOLOGY_AND_EVIDENCE.md).
+
+---
+
+<details>
+<summary>الجولة الأولى عند 9c4e878 · النتائج والحدود التالية تخص تلك الجولة فقط</summary>
+
+
 **تحقق / verification:** 2026-12-26 · PUBLIC_LANDING_RETRIEVED · product capability DOCUMENTED, not runtime-tested.
 
 ## Evidence and provenance
@@ -50,3 +101,5 @@ Reference only. No permission to reproduce or redistribute interface screenshots
 Neither citations nor generative accuracy tested in the live product. No private source, generated media, account, or free limits inspected.
 
 [Registry evidence](../../../registries/inspiration-library.json) · [Direct HTTP and rights audit](../../inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md)
+
+</details>
