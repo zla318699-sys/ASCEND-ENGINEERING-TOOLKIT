@@ -165,10 +165,10 @@ Results: 60 HTTP 200, one HTTP 202 (Dribbble), three HTTP 403 (Moodle, Perplexit
 
 ## Legal-link corrections and limits
 
-- Finch: the prior guessed legal path https://finchcare.com/terms returned HTTP 404. The official homepage points to https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e; its terms text has not been verified.
+- Finch: the prior guessed legal path https://finchcare.com/terms returned HTTP 404. The official homepage points to https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e; its terms text was subsequently reviewed in the live browser; see Live browser terms review.
 - RemNote: https://www.remnote.com/terms and the homepage-linked https://www.remnote.com/terms_of_service returned HTTP 404 to this client. [Official content guidance](https://help.remnote.com/en/articles/8766549-can-i-sell-content-i-ve-created-in-remnote) was available but is not equivalent to the full service terms. Do not infer asset permissions.
 - Arc: https://arc.net/terms returned HTTP 404 to this client; the prior terms endpoint redirected to Arc's homepage in earlier retrieval. Arc remains a historical reference.
-- Structured: its official homepage points to https://strct.app/tos, which returned HTTP 200 after redirecting to a Notion page. The legal text did not appear in the non-interactive response.
+- Structured: its official homepage points to https://strct.app/tos, which returned HTTP 200 after redirecting to a Notion page. The legal text was subsequently reviewed in the live browser; see Live browser terms review.
 - LifeAt: its homepage confirms https://lifeat.io/terms as its terms link, but the GET returned no substantive terms text. Do not confuse a 200 response with a rights review.
 
 ## Additional official terms review
@@ -229,15 +229,32 @@ Results: 60 HTTP 200, one HTTP 202 (Dribbble), three HTTP 403 (Moodle, Perplexit
 - Finding: Terms reserve service learning material, designs, graphics and software to Mimo or licensors; copying and distributing material beyond the stated service-use license requires prior written consent. Marks are separately reserved.
 - Classification: official_terms_or_rights_evidence_reviewed.
 
+
+## Live browser terms review
+
+### Finch
+
+- Official source: https://befinch.notion.site/Finch-Care-PBC-Terms-of-Service-710ffd2b56ce4bc8ac8063461a3bb96e
+- Evidence: live browser render of official terms, last updated 2025-10-29.
+- Finding: Terms provide a limited personal-use mobile-app license, reserve rights in software and service content, and require express authorization to copy service content or use company trademarks. User content is addressed separately.
+
+### Structured
+
+- Official source: https://structured-app.notion.site/Terms-and-Conditions-of-the-Structured-App-9febd49e64e747ecbc158758e80b9803?pvs=4
+- Evidence: live browser render of terms linked from official structured.app, effective 2024-05-14.
+- Finding: Section 2.4 grants a personal, limited, non-exclusive, non-transferable license to install and use the app as permitted, reserves further usage rights and does not transfer ownership. English page identifies itself as a translation; consult original German and current terms for authoritative interpretation.
+
+LifeAt's terms navigation returned HTTP 429 in the cloud browser; its terms remain unresolved. No access control or challenge was bypassed.
+
 ## Rights review status
 
-- official_terms_or_rights_evidence_reviewed: 48
-- partial_official_evidence: 5
+- official_terms_or_rights_evidence_reviewed: 50
+- partial_official_evidence: 3
 - scoped_license_identified: 9
 - unresolved: 2
 
 Partial and unresolved categories identify evidence gaps; see the registry for each reference. The categories do not grant permission to copy an interface, trademark, screenshot, media, code or user content. Source terms can change; verify the exact rights and version of any asset before reuse. Original ASCEND design only. No implicit authorization to ingest material into an AI pipeline.
 
-Remaining: resolve each partial entry's specific asset rights and the two unresolved rights assessments (LifeAt and Godly/Recent); verify the actual applicable Structured terms text. Review 403 and 202 results in a normal browser where appropriate, without bypassing restrictions; verify behavior beyond the HTTP response. This audit does not certify legal compliance or paid/free plan availability.
+Remaining: resolve each partial entry's specific asset rights and the two unresolved rights assessments (LifeAt and Godly/Recent); verify whether later Structured terms apply and consult the original German text as needed. Review 403 and 202 results in a normal browser where appropriate, without bypassing restrictions; verify behavior beyond the HTTP response. This audit does not certify legal compliance or paid/free plan availability.
 
 The earlier [retrieval audit](SOURCE_AUDIT_2026-12-26.md) and [follow-up](SOURCE_AUDIT_FOLLOWUP_2026-12-26.md) are preserved as historical snapshots; this report supersedes their incomplete HTTP testing status.
