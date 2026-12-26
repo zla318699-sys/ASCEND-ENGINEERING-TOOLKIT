@@ -39,6 +39,15 @@
           "observed_title": "Mental Health App for Meditation & Sleep - Headspace (https://www.headspace.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.headspace.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -88,6 +97,15 @@
             "method": "directly retrieved official terms",
             "finding": "Endel terms identify app software, sound, music, graphics, user interfaces, designs and marks as protected; they restrict using the app/services to develop other services. Do not copy assets or use the service in a prohibited way."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://endel.io/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -127,6 +145,15 @@
           "observed_title": "Apple Fitness+ - Apple (https://www.apple.com/apple-fitness-plus/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.apple.com/apple-fitness-plus/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -166,6 +193,15 @@
           "observed_title": "Things - To-Do List App for Mac & iOS (https://culturedcode.com/things/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://culturedcode.com/things/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -205,6 +241,15 @@
           "observed_title": "Linear – Plan, build, and review software (https://linear.app/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://linear.app/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -259,6 +304,15 @@
             "method": "terms URL identified from publisher's App Store listing; direct retrieval failed",
             "finding": "Finch app listing names this terms URL; page could not be retrieved, so its actual grant and restrictions remain unverified."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://finchcare.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -298,6 +352,15 @@
           "observed_title": "Brilliant | Your Personal Tutor for Math and Coding (https://brilliant.org/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://brilliant.org/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -337,6 +400,15 @@
           "observed_title": "Labster | Virtual Labs That Improve STEM Outcomes (https://www.labster.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.labster.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -381,6 +453,15 @@
           "observed_title": "PhET: Free online physics, chemistry, biology, earth science and math simulations | PhET Simulations (https://phet.colorado.edu/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://phet.colorado.edu/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -420,6 +501,15 @@
           "observed_title": "Cisco Networking Academy: Learn Cybersecurity, Python & More (https://www.netacad.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.netacad.com/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -479,6 +569,15 @@
             "method": "official indexed terms excerpt; direct retrieval minimal",
             "finding": "Indexed terms require respect for third-party copyright, trademarks and proprietary rights; app assets do not receive blanket reuse permission."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.duolingo.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -518,6 +617,15 @@
           "observed_title": "Complete Anatomy - advanced 3D anatomy platform (https://3d4medical.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://3d4medical.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -557,6 +665,15 @@
           "observed_title": "Gemini Notebook (https://notebooklm.google.com/ ; rewritten summary of https://notebook.google.com/)",
           "observed_redirect": "https://notebook.google.com/",
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://notebook.google.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -596,6 +713,15 @@
           "observed_title": "StudyFetch | The Top AI Learning Platform (https://www.studyfetch.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.studyfetch.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -645,6 +771,15 @@
             "method": "directly retrieved official help",
             "finding": "RemNote help addresses user-created content and says publicly shared profile content grants users an irrevocable free-use license. This is not a blanket license for RemNote interface or all user content."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.remnote.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -684,6 +819,15 @@
           "observed_title": "Gizmo - Get addicted to learning (https://gizmo.ai/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://gizmo.ai/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -723,6 +867,15 @@
           "observed_title": "#1 Free Quizlet Alternative with AI Study Tools | Knowt (https://knowt.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://knowt.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -782,6 +935,15 @@
             "method": "official indexed terms excerpt; direct retrieval empty",
             "finding": "Indexed Khan Academy terms discuss evaluation services; Khanmigo-specific content and reuse permissions remain unverified."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.khanacademy.org/khan-labs",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -821,6 +983,15 @@
           "observed_title": "Obsidian - Sharpen your thinking (https://obsidian.md/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://obsidian.md/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -860,6 +1031,15 @@
           "observed_title": "Heptabase (https://heptabase.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://heptabase.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -904,6 +1084,15 @@
           "observed_title": "Allume — dive into big ideas (https://museapp.com/ ; rewritten summary of https://allume.com/)",
           "observed_redirect": "https://allume.com/",
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://allume.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -943,6 +1132,15 @@
           "observed_title": "Milanote - the tool for organizing creative projects (https://milanote.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://milanote.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -982,6 +1180,15 @@
           "observed_title": "Anki - powerful, intelligent flashcards (https://apps.ankiweb.net/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://apps.ankiweb.net/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1003,15 +1210,20 @@
         "retrieved_title": "Structured — Daily Planner (https://structured.app/)",
         "retrieved_lines": 195,
         "canonical_or_specific_url": "https://structured.app/",
-        "rights_status": "unresolved",
+        "rights_status": "partial_official_evidence",
         "legal_sources": [
           {
             "url": "https://structured.app/terms",
             "page_title": "Internal Error ()",
             "retrieved_lines": 0
+          },
+          {
+            "url": "https://strct.app/tos",
+            "page_title": "official homepage footer + direct HTTP GET",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "rights_finding": "Official structured.app homepage links Terms of Service to strct.app/tos; direct GET returns 200 and redirects to the Structured Notion terms page, but its legal text was not available in the non-interactive response. Exact IP reuse rights remain unverified.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://structured.app/",
@@ -1021,6 +1233,21 @@
           "observed_title": "Structured — Daily Planner (https://structured.app/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://structured.app/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "rights_review": {
+            "status": "partial_official_evidence",
+            "url": "https://strct.app/tos",
+            "finding": "Official structured.app homepage links Terms of Service to strct.app/tos; direct GET returns 200 and redirects to the Structured Notion terms page, but its legal text was not available in the non-interactive response. Exact IP reuse rights remain unverified.",
+            "method": "official homepage footer + direct HTTP GET"
+          }
         }
       }
     },
@@ -1060,6 +1287,15 @@
           "observed_title": "Sunsama — Orchestrate your entire day from a single app (https://www.sunsama.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.sunsama.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1099,6 +1335,15 @@
           "observed_title": "Forest — The #1 Focus App for Time Well Spent (https://www.forestapp.cc/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.forestapp.cc/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1138,6 +1383,15 @@
           "observed_title": "The AI Powered SuperApp for Work | Motion (https://www.usemotion.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.usemotion.com/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1165,9 +1419,14 @@
             "url": "https://lifeat.io/terms",
             "page_title": "Terms of use (https://lifeat.io/terms)",
             "retrieved_lines": 0
+          },
+          {
+            "url": "https://lifeat.io/terms",
+            "page_title": "direct HTTP GET, text unavailable",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "rights_finding": "The production terms URL returned HTTP 200 but did not expose substantive terms text to the non-interactive HTTP client. Older v1 page likewise insufficient. IP reuse permissions remain unresolved.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://lifeat.io/",
@@ -1177,6 +1436,21 @@
           "observed_title": "LifeAt: Your immersive workspace for deep focus, task management, and well being (https://lifeat.io/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://lifeat.io/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "rights_review": {
+            "status": "unresolved",
+            "url": "https://lifeat.io/terms",
+            "finding": "The production terms URL returned HTTP 200 but did not expose substantive terms text to the non-interactive HTTP client. Older v1 page likewise insufficient. IP reuse permissions remain unresolved.",
+            "method": "direct HTTP GET, text unavailable"
+          }
         }
       }
     },
@@ -1216,6 +1490,15 @@
           "observed_title": "visionOS - Apple Developer (https://developer.apple.com/visionos/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://developer.apple.com/visionos/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1255,6 +1538,15 @@
           "observed_title": "Spline - Free 3D Design Tool in Your Browser (https://spline.design/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://spline.design/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1299,6 +1591,15 @@
           "observed_title": "Rive: agent-native 2D and 3D engine for games, apps, and UI (https://rive.app/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://rive.app/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1343,6 +1644,15 @@
           "observed_title": "The Monument Valley game series from ustwo games (https://www.monumentvalleygame.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.monumentvalleygame.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1387,6 +1697,15 @@
           "observed_title": "Townscaper (https://www.townscapergame.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.townscapergame.com/",
+          "error": null,
+          "content_type": "text/html;charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1426,6 +1745,15 @@
           "observed_title": "Rooms® (https://rooms.xyz/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://rooms.xyz/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1475,6 +1803,15 @@
             "method": "official indexed Master Subscription Agreement; direct retrieval failed",
             "finding": "The agreement distinguishes organization use and personal-use terms. Its scope does not establish rights to copy Notion UI or user templates."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.notion.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1524,6 +1861,15 @@
             "method": "official indexed service terms; direct retrieval minimal",
             "finding": "Indexed terms govern the service and include feedback and user-content provisions. Full asset reuse rights remain unverified."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.craft.do/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1563,6 +1909,15 @@
           "observed_title": "Readwise Reader | The first read-it-later app built for power readers. (https://readwise.io/read)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://readwise.io/read",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1602,6 +1957,15 @@
           "observed_title": "Goodnotes | Notes Reimagined | Note-Taking App (https://www.goodnotes.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.goodnotes.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1623,7 +1987,7 @@
         "retrieved_title": "Internal Error ()",
         "retrieved_lines": null,
         "canonical_or_specific_url": "https://quizlet.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://quizlet.com/tos",
@@ -1639,9 +2003,14 @@
             "url": "https://quizlet.com/tos",
             "page_title": "Supplemental official evidence",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://quizlet.com/tos",
+            "page_title": "direct HTTP GET terms",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Copyright help and indexed service terms warn that content may carry third-party rights or additional terms. No right to copy Quizlet UI or third-party sets established.",
+        "rights_finding": "Production terms retrieved HTTP 200. Premium content access is limited to personal educational use; redistribution and sharing of that content are restricted, and user submissions must respect third-party rights.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://quizlet.com/",
@@ -1655,6 +2024,21 @@
             "url": "https://help.quizlet.com/hc/en-ca/articles/360029925172-Copyright-basics",
             "method": "directly retrieved official help; official terms available through search index only",
             "finding": "Copyright help and indexed service terms warn that content may carry third-party rights or additional terms. No right to copy Quizlet UI or third-party sets established."
+          }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://quizlet.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "rights_review": {
+            "status": "official_terms_or_rights_evidence_reviewed",
+            "url": "https://quizlet.com/tos",
+            "finding": "Production terms retrieved HTTP 200. Premium content access is limited to personal educational use; redistribution and sharing of that content are restricted, and user submissions must respect third-party rights.",
+            "method": "direct HTTP GET terms"
           }
         }
       }
@@ -1695,6 +2079,15 @@
           "observed_title": "Kahoot! | Learning games | Make learning awesome! (https://kahoot.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://kahoot.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1739,6 +2132,15 @@
           "observed_title": "wayground.com (https://wayground.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://wayground.com/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1783,6 +2185,15 @@
           "observed_title": "Home | Moodle.org (https://moodle.org/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 403,
+          "final_url": "https://moodle.org/",
+          "error": "HTTPError",
+          "content_type": null,
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 403; request refused; not evidence that site is broken"
         }
       }
     },
@@ -1822,6 +2233,15 @@
           "observed_title": "Perplexity (https://www.perplexity.ai/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 403,
+          "final_url": "https://www.perplexity.ai/",
+          "error": "HTTPError",
+          "content_type": null,
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 403; request refused; not evidence that site is broken"
         }
       }
     },
@@ -1861,6 +2281,15 @@
           "observed_title": "ChatGPT: Chat, Work, Create & Code with AI (https://chatgpt.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://chatgpt.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1882,15 +2311,20 @@
         "retrieved_title": "Internal Error ()",
         "retrieved_lines": null,
         "canonical_or_specific_url": "https://www.calm.com/",
-        "rights_status": "unresolved",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.calm.com/terms",
             "page_title": "Internal Error ()",
             "retrieved_lines": 0
+          },
+          {
+            "url": "https://www.calm.com/terms",
+            "page_title": "direct HTTP GET production terms",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "rights_finding": "Production Calm terms retrieved with HTTP 200. Calm and licensors retain rights in service and media; license is limited to personal non-commercial use absent written permission. Other jurisdiction-specific terms may apply.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.calm.com/",
@@ -1900,6 +2334,21 @@
           "observed_title": "Internal Error ()",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.calm.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "rights_review": {
+            "status": "official_terms_or_rights_evidence_reviewed",
+            "url": "https://www.calm.com/terms",
+            "finding": "Production Calm terms retrieved with HTTP 200. Calm and licensors retain rights in service and media; license is limited to personal non-commercial use absent written permission. Other jurisdiction-specific terms may apply.",
+            "method": "direct HTTP GET production terms"
+          }
         }
       }
     },
@@ -1939,6 +2388,15 @@
           "observed_title": "Stoic — AI Journal for Daily Reflection (https://www.getstoic.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.getstoic.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -1983,6 +2441,15 @@
           "observed_title": "Thank you for using Arc (https://arc.net/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://arc.net/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2022,6 +2489,15 @@
           "observed_title": "Raycast - Your shortcut to everything (https://www.raycast.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.raycast.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2061,6 +2537,15 @@
           "observed_title": "Learn to Code in Python, JavaScript, HTML, CSS, & more | Mimo (https://mimo.org/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://mimo.org/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2105,6 +2590,15 @@
           "observed_title": "Figma: The collaborative canvas for design, code, and AI (https://www.figma.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.figma.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2159,6 +2653,15 @@
             "method": "directly retrieved Lottie Simple License FL 9.13.21",
             "finding": "Covered public animation files may be used commercially, modified, displayed and distributed subject to the same license terms; attribution is optional but encouraged. No compilation to replicate or develop a competing service. Verify the exact asset, version and third-party rights; no blanket permission for premium or differently licensed assets."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://lottiefiles.com/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2198,6 +2701,15 @@
           "observed_title": "Habitica - Gamify Your Life (https://habitica.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://habitica.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2237,6 +2749,15 @@
           "observed_title": "Focus To-Do - Pomodoro Technique & Tasks (https://www.focustodo.cn/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.focustodo.cn/",
+          "error": null,
+          "content_type": "text/html;charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2276,6 +2797,15 @@
           "observed_title": "Todoist | A To-Do List to Organize Your Work & Life (https://todoist.com/ ; rewritten summary of https://www.todoist.com/)",
           "observed_redirect": "https://www.todoist.com/",
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.todoist.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     }
@@ -2310,6 +2840,15 @@
           "observed_title": "Mobbin — UI & UX design inspiration for mobile & web apps (https://mobbin.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://mobbin.com/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2342,6 +2881,15 @@
           "observed_title": "Internal Error ()",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://www.awwwards.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2384,20 +2932,29 @@
             "method": "directly retrieved official Refero terms",
             "finding": "Refero permits specified reference/inspiration and internal research uses but does not grant third-party rights; forbids unauthorized scraping, standalone dataset redistribution, competing service and model training/fine-tuning. Check clauses and plan limits before use."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://refero.design/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
     {
-      "url": "https://godly.website/",
+      "url": "https://recent.design/",
       "status": "retrieval_error; unresolved",
       "verification": {
         "review_date": "2026-12-26",
         "original_url": "https://godly.website/",
-        "observed_redirect": null,
+        "observed_redirect": "https://recent.design/?ref=godly",
         "link_status": "retrieval_error",
         "retrieved_title": "Internal Error ()",
         "retrieved_lines": null,
-        "canonical_or_specific_url": "https://godly.website/",
+        "canonical_or_specific_url": "https://recent.design/",
         "rights_status": "unresolved",
         "legal_sources": [
           {
@@ -2414,9 +2971,14 @@
             "url": "https://godly.design/",
             "page_title": "Additional official indexed or retrieved evidence; see finding",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://recent.design/info",
+            "page_title": "direct HTTP GET redirect and official Recent information page",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Alternate godly.design retrieved; equivalence to original and rights unconfirmed.",
+        "rights_finding": "Direct GET of godly.website redirects to recent.design/?ref=godly with HTTP 200; Recent's official info says it takes the place of Godly. Original catalog reference preserved; new canonical URL recorded. Reuse terms still unresolved.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://godly.website/",
@@ -2426,6 +2988,21 @@
           "observed_title": "Internal Error ()",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://recent.design/?ref=godly",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "rights_review": {
+            "status": "unresolved",
+            "url": "https://recent.design/info",
+            "finding": "Direct GET of godly.website redirects to recent.design/?ref=godly with HTTP 200; Recent's official info says it takes the place of Godly. Original catalog reference preserved; new canonical URL recorded. Reuse terms still unresolved.",
+            "method": "direct HTTP GET redirect and official Recent information page"
+          }
         }
       }
     },
@@ -2440,7 +3017,7 @@
         "retrieved_title": "Internal Error ()",
         "retrieved_lines": null,
         "canonical_or_specific_url": "https://land-book.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://land-book.com/terms-of-service",
@@ -2456,9 +3033,14 @@
             "url": "https://land-book.com/terms-of-service",
             "page_title": "Supplemental official evidence",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://land-book.com/terms-of-service",
+            "page_title": "direct HTTP GET terms",
+            "retrieved_lines": null
           }
         ],
-        "rights_finding": "Indexed terms require rights or permission for author submissions and prohibit use of Landbook content/data for machine learning, AI training or commercial reuse without written consent. Do not assume permission to copy images or feed content into AI workflows.",
+        "rights_finding": "Production terms retrieved HTTP 200. Original creators retain submitted rights; Landbook claims its own brand and database rights and requires written consent for specified machine learning, AI training and commercial reuse.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://land-book.com/",
@@ -2472,6 +3054,21 @@
             "url": "https://land-book.com/terms-of-service",
             "method": "official indexed terms; direct retrieval failed",
             "finding": "Indexed terms require rights or permission for author submissions and prohibit use of Landbook content/data for machine learning, AI training or commercial reuse without written consent. Do not assume permission to copy images or feed content into AI workflows."
+          }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://land-book.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "rights_review": {
+            "status": "official_terms_or_rights_evidence_reviewed",
+            "url": "https://land-book.com/terms-of-service",
+            "finding": "Production terms retrieved HTTP 200. Original creators retain submitted rights; Landbook claims its own brand and database rights and requires written consent for specified machine learning, AI training and commercial reuse.",
+            "method": "direct HTTP GET terms"
           }
         }
       }
@@ -2505,6 +3102,15 @@
           "observed_title": "Browse thousands of images for design inspiration | Dribbble (https://dribbble.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 202,
+          "final_url": "https://dribbble.com/",
+          "error": null,
+          "content_type": "text/html; charset=UTF-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 202; response accepted, usable content unverified"
         }
       }
     },
@@ -2537,6 +3143,15 @@
           "observed_title": "Internal Error ()",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 403,
+          "final_url": "https://www.behance.net/",
+          "error": "HTTPError",
+          "content_type": null,
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 403; request refused; not evidence that site is broken"
         }
       }
     },
@@ -2569,6 +3184,15 @@
           "observed_title": "Aceternity UI — React & Tailwind CSS Component Library (https://ui.aceternity.com/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://ui.aceternity.com/",
+          "error": null,
+          "content_type": "text/html",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2606,6 +3230,15 @@
           "observed_title": "Magic UI (https://magicui.design/)",
           "observed_redirect": null,
           "rights_review": null
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://magicui.design/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     },
@@ -2648,6 +3281,15 @@
             "method": "directly retrieved official terms",
             "finding": "Marketplace terms limit unauthorized redistribution and distinguish underlying component rights from marketplace content rights; inspect each component's exact license separately."
           }
+        },
+        "direct_http_2026_12_26": {
+          "method": "GET",
+          "status": 200,
+          "final_url": "https://21st.dev/",
+          "error": null,
+          "content_type": "text/html; charset=utf-8",
+          "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
         }
       }
     }
@@ -2666,13 +3308,11 @@
     "reference_count": 64,
     "followup_report": "docs/inspiration/SOURCE_AUDIT_FOLLOWUP_2026-12-26.md",
     "current_summary": {
-      "content_retrieved": 51,
-      "official_terms_or_rights_evidence_reviewed": 29,
-      "partial_official_evidence": 23,
+      "official_terms_or_rights_evidence_reviewed": 32,
+      "partial_official_evidence": 22,
       "scoped_license_identified": 8,
-      "minimal_or_empty": 7,
-      "unresolved": 4,
-      "retrieval_error": 6
-    }
+      "unresolved": 2
+    },
+    "direct_http_report": "docs/inspiration/DIRECT_HTTP_AND_RIGHTS_AUDIT_2026-12-26.md"
   }
 }
