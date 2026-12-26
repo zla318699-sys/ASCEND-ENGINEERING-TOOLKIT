@@ -2951,6 +2951,11 @@
             "url": "https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213",
             "page_title": "Official App Store listing, trademark attribution; full service terms not verified",
             "retrieved_lines": null
+          },
+          {
+            "url": "https://www.focustodo.cn/contact-us",
+            "page_title": "Developer official contact page; not a reuse license",
+            "retrieved_lines": null
           }
         ],
         "rights_finding": "Privacy policy only, not a reuse license.",
@@ -2975,8 +2980,8 @@
         },
         "latest_audit": {
           "source": "https://apps.apple.com/eg/app/focus-to-do-focus-timer-tasks/id966057213",
-          "retrieval": "official App Store listing",
-          "finding": "The listing identifies the developer and notes the Pomodoro trademark belongs to Francesco Cirillo; it does not provide a blanket content or interface reuse license. Developer terms remain unverified."
+          "retrieval": "official App Store listing and developer contact page",
+          "finding": "The App Store lists Shenzhen Tomato Software Technology Co., Ltd. as developer and displays copyright © 2015 SuperElement Inc. The listing also notes the Pomodoro trademark owner. No general license to reuse the interface or content was established; the developer's official contact page is https://www.focustodo.cn/contact-us."
         }
       }
     },
