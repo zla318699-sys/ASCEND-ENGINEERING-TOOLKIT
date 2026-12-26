@@ -127,7 +127,7 @@
         "retrieved_title": "Apple Fitness+ - Apple (https://www.apple.com/apple-fitness-plus/)",
         "retrieved_lines": 381,
         "canonical_or_specific_url": "https://www.apple.com/apple-fitness-plus/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
@@ -135,7 +135,7 @@
             "retrieved_lines": 374
           }
         ],
-        "rights_finding": "No substantive reuse terms obtained; no rights authorization.",
+        "rights_finding": "US Apple Media Services terms reserve Apple/licensor content and technology rights and limit service materials to personal, noncommercial use except as allowed by the agreement. Fitness+ may have additional regional and product-specific terms.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.apple.com/apple-fitness-plus/",
@@ -153,7 +153,13 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "additional_rights_review": {
+            "url": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
+            "finding": "US Apple Media Services terms reserve Apple/licensor content and technology rights and limit service materials to personal, noncommercial use except as allowed by the agreement. Fitness+ may have additional regional and product-specific terms.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -334,7 +340,7 @@
         "retrieved_title": "Brilliant | Your Personal Tutor for Math and Coding (https://brilliant.org/)",
         "retrieved_lines": 526,
         "canonical_or_specific_url": "https://brilliant.org/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://brilliant.org/terms-of-use/",
@@ -342,7 +348,7 @@
             "retrieved_lines": 255
           }
         ],
-        "rights_finding": "User submissions require underlying rights.",
+        "rights_finding": "Terms reserve site materials and design elements; copying and distribution require written authorization except as otherwise permitted, and downloaded software is limited to personal noncommercial use under stated terms.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://brilliant.org/",
@@ -360,7 +366,13 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "additional_rights_review": {
+            "url": "https://brilliant.org/terms-of-use/",
+            "finding": "Terms reserve site materials and design elements; copying and distribution require written authorization except as otherwise permitted, and downloaded software is limited to personal noncommercial use under stated terms.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -382,7 +394,7 @@
         "retrieved_title": "Labster | Virtual Labs That Improve STEM Outcomes (https://www.labster.com/)",
         "retrieved_lines": 263,
         "canonical_or_specific_url": "https://www.labster.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.labster.com/terms-of-service-and-use",
@@ -390,7 +402,7 @@
             "retrieved_lines": 244
           }
         ],
-        "rights_finding": "Third-party IP infringement prohibited.",
+        "rights_finding": "Terms reserve rights in simulations and other service materials except express licenses; user/instructor content and third-party software can have different rights.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.labster.com/",
@@ -408,7 +420,13 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "additional_rights_review": {
+            "url": "https://www.labster.com/terms-of-service-and-use",
+            "finding": "Terms reserve rights in simulations and other service materials except express licenses; user/instructor content and third-party software can have different rights.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -1317,7 +1335,7 @@
         "retrieved_title": "Forest — The #1 Focus App for Time Well Spent (https://www.forestapp.cc/)",
         "retrieved_lines": 547,
         "canonical_or_specific_url": "https://www.forestapp.cc/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://forestapp.cc/terms/",
@@ -1325,7 +1343,7 @@
             "retrieved_lines": 67
           }
         ],
-        "rights_finding": "Copyright complaint process; no asset grant.",
+        "rights_finding": "Terms address user-content infringement and copyright complaints. No permission to reuse app graphics or branding identified.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.forestapp.cc/",
@@ -1343,7 +1361,13 @@
           "error": null,
           "content_type": "text/html",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "additional_rights_review": {
+            "url": "https://forestapp.cc/terms/",
+            "finding": "Terms address user-content infringement and copyright complaints. No permission to reuse app graphics or branding identified.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -1939,7 +1963,7 @@
         "retrieved_title": "Goodnotes | Notes Reimagined | Note-Taking App (https://www.goodnotes.com/)",
         "retrieved_lines": 387,
         "canonical_or_specific_url": "https://www.goodnotes.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://www.goodnotes.com/terms-and-conditions",
@@ -1947,7 +1971,7 @@
             "retrieved_lines": 483
           }
         ],
-        "rights_finding": "User content ownership addressed; no service design grant.",
+        "rights_finding": "Terms address user-content ownership and an Apple-platform application license subject to App Store rules; templates and third-party material require separate review.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.goodnotes.com/",
@@ -1965,7 +1989,13 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "additional_rights_review": {
+            "url": "https://www.goodnotes.com/terms-and-conditions",
+            "finding": "Terms address user-content ownership and an Apple-platform application license subject to App Store rules; templates and third-party material require separate review.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -2061,7 +2091,7 @@
         "retrieved_title": "Kahoot! | Learning games | Make learning awesome! (https://kahoot.com/)",
         "retrieved_lines": 287,
         "canonical_or_specific_url": "https://kahoot.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://trust.kahoot.com/terms-and-conditions/",
@@ -2069,7 +2099,7 @@
             "retrieved_lines": 287
           }
         ],
-        "rights_finding": "User content must have underlying rights.",
+        "rights_finding": "Terms distinguish user content and creator marketplace content, retaining rights with users while licensing certain uses to Kahoot. Those provisions do not grant ASCEND a blanket right to copy.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://kahoot.com/",
@@ -2087,7 +2117,13 @@
           "error": null,
           "content_type": "text/html; charset=UTF-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "additional_rights_review": {
+            "url": "https://trust.kahoot.com/terms-and-conditions/",
+            "finding": "Terms distinguish user content and creator marketplace content, retaining rights with users while licensing certain uses to Kahoot. Those provisions do not grant ASCEND a blanket right to copy.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -2263,7 +2299,7 @@
         "retrieved_title": "ChatGPT: Chat, Work, Create & Code with AI (https://chatgpt.com/)",
         "retrieved_lines": 66,
         "canonical_or_specific_url": "https://chatgpt.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://openai.com/terms",
@@ -2271,7 +2307,7 @@
             "retrieved_lines": 278
           }
         ],
-        "rights_finding": "OpenAI terms retrieved; output rights do not license UI.",
+        "rights_finding": "OpenAI terms reserve ownership of the services to OpenAI and affiliates; separate output and branding terms do not automatically license the interface.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://chatgpt.com/",
@@ -2289,7 +2325,13 @@
           "error": null,
           "content_type": "text/html; charset=utf-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 200; no guarantee of full content or product functionality"
+          "interpretation": "HTTP 200; no guarantee of full content or product functionality",
+          "additional_rights_review": {
+            "url": "https://openai.com/policies/terms-of-use/",
+            "finding": "OpenAI terms reserve ownership of the services to OpenAI and affiliates; separate output and branding terms do not automatically license the interface.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -3084,7 +3126,7 @@
         "retrieved_title": "Browse thousands of images for design inspiration | Dribbble (https://dribbble.com/)",
         "retrieved_lines": 340,
         "canonical_or_specific_url": "https://dribbble.com/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://dribbble.com/terms",
@@ -3092,7 +3134,7 @@
             "retrieved_lines": 353
           }
         ],
-        "rights_finding": "User and project rights differentiated; no blanket shots license.",
+        "rights_finding": "Terms distinguish user content, designer pre-existing IP and deliverables under specific project agreements. General browsing is not a blanket license for displayed work.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://dribbble.com/",
@@ -3110,7 +3152,13 @@
           "error": null,
           "content_type": "text/html; charset=UTF-8",
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 202; response accepted, usable content unverified"
+          "interpretation": "HTTP 202; response accepted, usable content unverified",
+          "additional_rights_review": {
+            "url": "https://dribbble.com/terms",
+            "finding": "Terms distinguish user content, designer pre-existing IP and deliverables under specific project agreements. General browsing is not a blanket license for displayed work.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -3125,7 +3173,7 @@
         "retrieved_title": "Internal Error ()",
         "retrieved_lines": null,
         "canonical_or_specific_url": "https://www.behance.net/",
-        "rights_status": "partial_official_evidence",
+        "rights_status": "official_terms_or_rights_evidence_reviewed",
         "legal_sources": [
           {
             "url": "https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance",
@@ -3133,7 +3181,7 @@
             "retrieved_lines": 46
           }
         ],
-        "rights_finding": "Creator copyright guidance; individual permissions required.",
+        "rights_finding": "Official copyright guidance covers rights in work posted by creators. Assess the individual creator's explicit license or obtain permission.",
         "reuse_policy": "Inspiration only; no code/assets/screenshots copied or approved; exact resource license and clearance required.",
         "followup_2026_12_26": {
           "original_url_checked": "https://www.behance.net/",
@@ -3151,7 +3199,13 @@
           "error": "HTTPError",
           "content_type": null,
           "client": "Python urllib via network proxy; 18-second timeout; unauthenticated",
-          "interpretation": "HTTP 403; request refused; not evidence that site is broken"
+          "interpretation": "HTTP 403; request refused; not evidence that site is broken",
+          "additional_rights_review": {
+            "url": "https://help.behance.net/hc/en-us/articles/204485044-Guide-Copyright-And-Posting-Content-On-Behance",
+            "finding": "Official copyright guidance covers rights in work posted by creators. Assess the individual creator's explicit license or obtain permission.",
+            "method": "direct HTTP GET official source, 200",
+            "status": 200
+          }
         }
       }
     },
@@ -3308,8 +3362,8 @@
     "reference_count": 64,
     "followup_report": "docs/inspiration/SOURCE_AUDIT_FOLLOWUP_2026-12-26.md",
     "current_summary": {
-      "official_terms_or_rights_evidence_reviewed": 32,
-      "partial_official_evidence": 22,
+      "official_terms_or_rights_evidence_reviewed": 41,
+      "partial_official_evidence": 13,
       "scoped_license_identified": 8,
       "unresolved": 2
     },
