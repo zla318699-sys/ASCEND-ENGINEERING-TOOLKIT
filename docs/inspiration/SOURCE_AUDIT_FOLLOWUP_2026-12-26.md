@@ -5,11 +5,11 @@ Review date: 2026-12-26. Existing PR #4 review; 54 products + 10 design sources.
 ## Current classification
 
 - content_retrieved: 51
-- official_terms_or_rights_evidence_reviewed: 28
+- official_terms_or_rights_evidence_reviewed: 29
 - partial_official_evidence: 23
 - scoped_license_identified: 8
 - minimal_or_empty: 7
-- unresolved: 5
+- unresolved: 4
 - retrieval_error: 6
 
 Rights categories capture the strength of the evidence, not approval to copy, redistribute or ingest material. Some classifications reflect the earlier audit; follow-up findings below do not mean all legal terms have been fully reviewed. Official indexed snippets are distinguishable from directly retrieved pages.
@@ -82,6 +82,16 @@ Rights categories capture the strength of the evidence, not approval to copy, re
 - Finding: Marketplace terms limit unauthorized redistribution and distinguish underlying component rights from marketplace content rights; inspect each component's exact license separately.
 - Status: official_terms_or_rights_evidence_reviewed.
 
+### Refero
+
+- Evidence: [official terms](https://doc.refero.design/legal/terms-of-use); method: directly retrieved official Refero terms.
+- Finding: Refero permits specified reference/inspiration and internal research uses but does not grant third-party rights; forbids unauthorized scraping, standalone dataset redistribution, competing service and model training/fine-tuning. Check clauses and plan limits before use.
+- Status: official_terms_or_rights_evidence_reviewed.
+
+### Calm — limited additional evidence
+
+- An accessible [Calm terms page on a development CDN](https://www-cdn-dev-7.aws-dev-7.useast1.calm.com/terms?category=Mental+Health) describes personal noncommercial access and reserves service rights. Its authority as the currently applicable production version is unconfirmed, so the main app's status remains unresolved; do not rely on it to approve reuse.
+
 ## Original URL retrieval results
 
 | # | Reference | Requested URL | Retrieval | Lines | Redirect reported | Rights status |
@@ -142,7 +152,7 @@ Rights categories capture the strength of the evidence, not approval to copy, re
 | 54 | Todoist | https://todoist.com/ | content_retrieved | 609 | https://www.todoist.com/ | official_terms_or_rights_evidence_reviewed |
 | 55 | https://mobbin.com/ | https://mobbin.com/ | content_retrieved | 545 | none reported | official_terms_or_rights_evidence_reviewed |
 | 56 | https://www.awwwards.com/ | https://www.awwwards.com/ | retrieval_error | unavailable | none reported | official_terms_or_rights_evidence_reviewed |
-| 57 | https://refero.design/ | https://refero.design/ | minimal_or_empty | 0 | none reported | unresolved |
+| 57 | https://refero.design/ | https://refero.design/ | minimal_or_empty | 0 | none reported | official_terms_or_rights_evidence_reviewed |
 | 58 | https://godly.website/ | https://godly.website/ | retrieval_error | unavailable | none reported | unresolved |
 | 59 | https://land-book.com/ | https://land-book.com/ | retrieval_error | unavailable | none reported | partial_official_evidence |
 | 60 | https://dribbble.com/ | https://dribbble.com/ | content_retrieved | 331 | none reported | partial_official_evidence |
